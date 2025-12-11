@@ -291,21 +291,21 @@ class ActionSystem:
 
         changes = self._apply_base_effects("job_search", state)
 
-        # ========== BALANCED SUCCESS CALCULATION ==========
+        # ========== TUNED SUCCESS CALCULATION ==========
         # Target: 40-50% failure rate for average agents
 
-        # Base chance (18%)
+        # Base chance (25%)
         success_chance = config.JOB_SEARCH_BASE_CHANCE
 
-        # Skill helps significantly (up to +25%)
-        skill_factor = (state.skill / 100) * config.JOB_SEARCH_SKILL_FACTOR
-        success_chance += skill_factor
+        # Skill helps directly: skill * 0.003 (skill 20 = +6%, skill 40 = +12%)
+        skill_bonus = state.skill * config.JOB_SEARCH_SKILL_FACTOR
+        success_chance += skill_bonus
 
-        # Reputation is important (up to +30%)
+        # Reputation is important (up to +25%)
         reputation_factor = (state.reputation / 100) * config.JOB_SEARCH_REPUTATION_FACTOR
         success_chance += reputation_factor
 
-        # Ambition/effort bonus (up to +8%)
+        # Ambition/effort bonus
         ambition_bonus = self.personality.ambition * config.JOB_SEARCH_AMBITION_FACTOR
         success_chance += ambition_bonus
 
@@ -313,7 +313,12 @@ class ActionSystem:
         if state.is_in_debt:
             success_chance += config.JOB_SEARCH_DESPERATION_BONUS
 
-        # Penalties
+        # PITY BONUS: after 3+ consecutive job search failures
+        if state.days_unemployed >= 3:
+            pity_multiplier = min(1.0, (state.days_unemployed - 2) * 0.05)
+            success_chance += config.JOB_SEARCH_PITY_BONUS * pity_multiplier
+
+        # Penalties (reduced)
         if state.is_severely_in_debt:
             success_chance -= config.JOB_SEARCH_SEVERE_DEBT_PENALTY
         elif state.is_in_debt:
@@ -323,21 +328,21 @@ class ActionSystem:
         if state.has_quit_recently:
             success_chance -= config.QUIT_JOB_FUTURE_SEARCH_PENALTY
         if state.times_quit > 0:
-            success_chance -= min(0.1, state.times_quit * 0.03)
+            success_chance -= min(0.08, state.times_quit * 0.02)
 
         # Bad reputation penalty
         if state.has_bad_reputation:
-            success_chance *= 0.5
+            success_chance *= 0.6  # Less harsh
 
         # Floor at small chance (everyone can try)
-        success_chance = max(0.05, min(0.75, success_chance))
+        success_chance = max(0.08, min(0.80, success_chance))
 
         special_event = None
-        emotional_weight = -0.15  # Searching is stressful
+        emotional_weight = -0.08  # TUNED: less stressful
 
-        # Long unemployment compounds stress
-        if state.days_unemployed > 10:
-            emotional_weight -= 0.1
+        # Long unemployment compounds stress (less harsh)
+        if state.days_unemployed > 15:
+            emotional_weight -= 0.05
 
         if random.random() < success_chance:
             # Got a job! Level depends on skill and reputation
