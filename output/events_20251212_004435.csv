@@ -1,0 +1,3677 @@
+agent_id,agent_name,day,event_type,description,emotional_weight
+0,Emery,4,action,Searched for jobs - success!,0.8
+0,Emery,4,job_change,Found a job as worker!,1.0
+0,Emery,8,action,Searched for jobs - success!,0.8
+0,Emery,8,job_change,Found a job as worker!,1.0
+0,Emery,8,mood_swing,Feeling extremely happy!,0.7
+0,Emery,9,mood_swing,Feeling extremely happy!,0.7
+0,Emery,10,mood_swing,Feeling extremely happy!,0.7
+0,Emery,11,action,Searched for jobs - success!,0.8
+0,Emery,11,job_change,Found a job as worker!,1.0
+0,Emery,11,mood_swing,Feeling extremely happy!,0.7
+0,Emery,12,mood_swing,Feeling extremely happy!,0.7
+0,Emery,13,mood_swing,Feeling extremely happy!,0.7
+0,Emery,14,mood_swing,Feeling extremely happy!,0.7
+0,Emery,15,mood_swing,Feeling extremely happy!,0.7
+0,Emery,16,mood_swing,Feeling extremely happy!,0.7
+0,Emery,17,mood_swing,Feeling extremely happy!,0.7
+0,Emery,19,mood_swing,Feeling extremely happy!,0.7
+0,Emery,20,mood_swing,Feeling extremely happy!,0.7
+0,Emery,23,mood_swing,Feeling extremely happy!,0.7
+0,Emery,24,mood_swing,Feeling extremely happy!,0.7
+0,Emery,35,action,Searched for jobs - success!,0.8
+0,Emery,35,job_change,Found a job as worker!,1.0
+0,Emery,45,action,Searched for jobs - success!,0.8
+0,Emery,45,job_change,Found a job as worker!,1.0
+0,Emery,50,action,Searched for jobs - success!,0.8
+0,Emery,50,job_change,Found a job as worker!,1.0
+0,Emery,53,action,Searched for jobs - success!,0.8
+0,Emery,53,job_change,Found a job as worker!,1.0
+0,Emery,53,mood_swing,Feeling extremely happy!,0.7
+0,Emery,54,mood_swing,Feeling extremely happy!,0.7
+0,Emery,55,mood_swing,Feeling extremely happy!,0.7
+0,Emery,56,mood_swing,Feeling extremely happy!,0.7
+0,Emery,57,mood_swing,Feeling extremely happy!,0.7
+0,Emery,58,mood_swing,Feeling extremely happy!,0.7
+0,Emery,60,mood_swing,Feeling extremely happy!,0.7
+0,Emery,62,mood_swing,Feeling extremely happy!,0.7
+0,Emery,63,mood_swing,Feeling extremely happy!,0.7
+0,Emery,64,action,Searched for jobs - success!,0.8
+0,Emery,64,job_change,Found a job as worker!,1.0
+0,Emery,64,mood_swing,Feeling extremely happy!,0.7
+0,Emery,65,mood_swing,Feeling extremely happy!,0.7
+0,Emery,66,mood_swing,Feeling extremely happy!,0.7
+0,Emery,67,mood_swing,Feeling extremely happy!,0.7
+0,Emery,70,action,Searched for jobs - success!,0.8
+0,Emery,70,job_change,Found a job as worker!,1.0
+0,Emery,76,mood_swing,Feeling extremely happy!,0.7
+0,Emery,77,mood_swing,Feeling extremely happy!,0.7
+0,Emery,78,mood_swing,Feeling extremely happy!,0.7
+0,Emery,79,mood_swing,Feeling extremely happy!,0.7
+0,Emery,81,mood_swing,Feeling extremely happy!,0.7
+0,Emery,85,action,Searched for jobs - success!,0.8
+0,Emery,85,job_change,Found a job as worker!,1.0
+0,Emery,89,action,Searched for jobs - success!,0.8
+0,Emery,89,job_change,Found a job as worker!,1.0
+0,Emery,96,action,Searched for jobs - success!,0.8
+0,Emery,96,job_change,Found a job as worker!,1.0
+1,Val,5,action,Searched for jobs - success!,0.8
+1,Val,5,job_change,Found a job as worker!,1.0
+1,Val,5,mood_swing,Feeling extremely happy!,0.7
+1,Val,6,mood_swing,Feeling extremely happy!,0.7
+1,Val,8,mood_swing,Feeling extremely happy!,0.7
+1,Val,10,action,Searched for jobs - success!,0.8
+1,Val,10,job_change,Found a job as worker!,1.0
+1,Val,14,mood_swing,Feeling extremely happy!,0.7
+1,Val,15,mood_swing,Feeling extremely happy!,0.7
+1,Val,16,mood_swing,Feeling extremely happy!,0.7
+1,Val,17,mood_swing,Feeling extremely happy!,0.7
+1,Val,18,mood_swing,Feeling extremely happy!,0.7
+1,Val,19,mood_swing,Feeling extremely happy!,0.7
+1,Val,21,mood_swing,Feeling extremely happy!,0.7
+1,Val,22,mood_swing,Feeling extremely happy!,0.7
+1,Val,23,mood_swing,Feeling extremely happy!,0.7
+1,Val,25,mood_swing,Feeling extremely happy!,0.7
+1,Val,26,action,Searched for jobs - success!,0.8
+1,Val,26,job_change,Found a job as worker!,1.0
+1,Val,26,mood_swing,Feeling extremely happy!,0.7
+1,Val,27,mood_swing,Feeling extremely happy!,0.7
+1,Val,28,mood_swing,Feeling extremely happy!,0.7
+1,Val,29,mood_swing,Feeling extremely happy!,0.7
+1,Val,30,mood_swing,Feeling extremely happy!,0.7
+1,Val,31,action,Searched for jobs - success!,0.8
+1,Val,31,job_change,Found a job as worker!,1.0
+1,Val,31,mood_swing,Feeling extremely happy!,0.7
+1,Val,32,mood_swing,Feeling extremely happy!,0.7
+1,Val,33,mood_swing,Feeling extremely happy!,0.7
+1,Val,34,mood_swing,Feeling extremely happy!,0.7
+1,Val,35,mood_swing,Feeling extremely happy!,0.7
+1,Val,36,mood_swing,Feeling extremely happy!,0.7
+1,Val,37,mood_swing,Feeling extremely happy!,0.7
+1,Val,38,mood_swing,Feeling extremely happy!,0.7
+1,Val,39,action,Searched for jobs - success!,0.8
+1,Val,39,job_change,Found a job as worker!,1.0
+1,Val,39,mood_swing,Feeling extremely happy!,0.7
+1,Val,40,mood_swing,Feeling extremely happy!,0.7
+1,Val,41,mood_swing,Feeling extremely happy!,0.7
+1,Val,42,mood_swing,Feeling extremely happy!,0.7
+1,Val,54,action,Searched for jobs - success!,0.8
+1,Val,54,job_change,Found a job as worker!,1.0
+1,Val,55,mood_swing,Feeling extremely happy!,0.7
+1,Val,56,mood_swing,Feeling extremely happy!,0.7
+1,Val,57,mood_swing,Feeling extremely happy!,0.7
+1,Val,58,mood_swing,Feeling extremely happy!,0.7
+1,Val,59,mood_swing,Feeling extremely happy!,0.7
+1,Val,60,mood_swing,Feeling extremely happy!,0.7
+1,Val,61,mood_swing,Feeling extremely happy!,0.7
+1,Val,62,mood_swing,Feeling extremely happy!,0.7
+1,Val,63,mood_swing,Feeling extremely happy!,0.7
+1,Val,65,mood_swing,Feeling extremely happy!,0.7
+1,Val,66,mood_swing,Feeling extremely happy!,0.7
+1,Val,67,action,Searched for jobs - success!,0.8
+1,Val,67,job_change,Found a job as worker!,1.0
+1,Val,67,mood_swing,Feeling extremely happy!,0.7
+1,Val,68,mood_swing,Feeling extremely happy!,0.7
+1,Val,70,mood_swing,Feeling extremely happy!,0.7
+1,Val,72,mood_swing,Feeling extremely happy!,0.7
+1,Val,73,mood_swing,Feeling extremely happy!,0.7
+1,Val,74,mood_swing,Feeling extremely happy!,0.7
+1,Val,75,mood_swing,Feeling extremely happy!,0.7
+1,Val,79,mood_swing,Feeling extremely happy!,0.7
+1,Val,81,mood_swing,Feeling extremely happy!,0.7
+1,Val,82,mood_swing,Feeling extremely happy!,0.7
+1,Val,84,action,Searched for jobs - success!,0.8
+1,Val,84,job_change,Found a job as worker!,1.0
+1,Val,84,mood_swing,Feeling extremely happy!,0.7
+1,Val,85,mood_swing,Feeling extremely happy!,0.7
+1,Val,86,mood_swing,Feeling extremely happy!,0.7
+1,Val,87,mood_swing,Feeling extremely happy!,0.7
+1,Val,88,mood_swing,Feeling extremely happy!,0.7
+1,Val,90,action,Searched for jobs - success!,0.8
+1,Val,90,job_change,Found a job as worker!,1.0
+1,Val,90,mood_swing,Feeling extremely happy!,0.7
+1,Val,91,mood_swing,Feeling extremely happy!,0.7
+1,Val,92,mood_swing,Feeling extremely happy!,0.7
+1,Val,93,mood_swing,Feeling extremely happy!,0.7
+1,Val,94,mood_swing,Feeling extremely happy!,0.7
+1,Val,95,mood_swing,Feeling extremely happy!,0.7
+1,Val,96,mood_swing,Feeling extremely happy!,0.7
+1,Val,98,mood_swing,Feeling extremely happy!,0.7
+1,Val,99,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,3,action,Searched for jobs - success!,0.8
+2,Sophie,3,job_change,Found a job as worker!,1.0
+2,Sophie,9,action,Searched for jobs - success!,0.8
+2,Sophie,9,job_change,Found a job as worker!,1.0
+2,Sophie,9,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,10,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,11,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,13,action,Searched for jobs - success!,0.8
+2,Sophie,13,job_change,Found a job as worker!,1.0
+2,Sophie,13,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,14,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,20,action,Searched for jobs - success!,0.8
+2,Sophie,20,job_change,Found a job as worker!,1.0
+2,Sophie,22,action,Searched for jobs - success!,0.8
+2,Sophie,22,job_change,Found a job as worker!,1.0
+2,Sophie,22,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,23,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,24,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,25,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,27,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,29,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,30,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,31,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,32,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,34,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,35,action,Searched for jobs - success!,0.8
+2,Sophie,35,job_change,Found a job as worker!,1.0
+2,Sophie,35,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,36,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,37,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,38,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,39,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,40,action,Searched for jobs - success!,0.8
+2,Sophie,40,job_change,Found a job as worker!,1.0
+2,Sophie,40,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,41,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,42,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,43,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,44,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,45,action,Searched for jobs - success!,0.8
+2,Sophie,45,job_change,Found a job as worker!,1.0
+2,Sophie,45,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,46,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,47,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,48,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,51,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,52,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,53,action,Searched for jobs - success!,0.8
+2,Sophie,53,job_change,Found a job as worker!,1.0
+2,Sophie,53,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,54,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,55,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,56,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,57,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,58,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,59,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,60,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,61,action,Searched for jobs - success!,0.8
+2,Sophie,61,job_change,Found a job as worker!,1.0
+2,Sophie,61,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,62,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,65,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,66,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,68,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,69,action,Searched for jobs - success!,0.8
+2,Sophie,69,job_change,Found a job as worker!,1.0
+2,Sophie,69,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,70,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,73,action,Searched for jobs - success!,0.8
+2,Sophie,73,job_change,Found a job as worker!,1.0
+2,Sophie,74,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,76,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,78,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,79,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,80,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,84,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,85,action,Searched for jobs - success!,0.8
+2,Sophie,85,job_change,Found a job as worker!,1.0
+2,Sophie,85,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,86,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,87,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,88,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,89,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,90,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,91,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,93,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,94,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,95,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,96,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,97,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,98,action,Searched for jobs - success!,0.8
+2,Sophie,98,job_change,Found a job as worker!,1.0
+2,Sophie,98,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,99,mood_swing,Feeling extremely happy!,0.7
+2,Sophie,100,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,4,action,Searched for jobs - success!,0.8
+3,Amelia,4,job_change,Found a job as worker!,1.0
+3,Amelia,4,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,5,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,6,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,7,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,8,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,9,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,10,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,16,action,Searched for jobs - success!,0.8
+3,Amelia,16,job_change,Found a job as worker!,1.0
+3,Amelia,17,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,18,action,Searched for jobs - success!,0.8
+3,Amelia,18,job_change,Found a job as worker!,1.0
+3,Amelia,18,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,19,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,20,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,21,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,22,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,24,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,25,action,Searched for jobs - success!,0.8
+3,Amelia,25,job_change,Found a job as worker!,1.0
+3,Amelia,25,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,26,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,27,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,28,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,29,action,Searched for jobs - success!,0.8
+3,Amelia,29,job_change,Found a job as worker!,1.0
+3,Amelia,29,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,30,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,31,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,32,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,33,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,34,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,35,action,Searched for jobs - success!,0.8
+3,Amelia,35,job_change,Found a job as worker!,1.0
+3,Amelia,35,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,36,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,37,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,38,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,39,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,40,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,41,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,42,action,Searched for jobs - success!,0.8
+3,Amelia,42,job_change,Found a job as worker!,1.0
+3,Amelia,42,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,43,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,44,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,45,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,46,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,47,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,48,action,Searched for jobs - success!,0.8
+3,Amelia,48,job_change,Found a job as worker!,1.0
+3,Amelia,48,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,49,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,53,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,55,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,57,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,60,action,Searched for jobs - success!,0.8
+3,Amelia,60,job_change,Found a job as worker!,1.0
+3,Amelia,62,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,63,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,64,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,65,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,66,action,Searched for jobs - success!,0.8
+3,Amelia,66,job_change,Found a job as worker!,1.0
+3,Amelia,66,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,67,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,68,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,69,action,Searched for jobs - success!,0.8
+3,Amelia,69,job_change,Found a job as worker!,1.0
+3,Amelia,69,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,70,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,71,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,73,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,74,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,77,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,78,mood_swing,Feeling extremely happy!,0.7
+3,Amelia,95,action,Searched for jobs - success!,0.8
+3,Amelia,95,job_change,Found a job as worker!,1.0
+3,Amelia,99,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,5,action,Searched for jobs - success!,0.8
+4,Taylor,5,job_change,Found a job as worker!,1.0
+4,Taylor,11,action,Searched for jobs - success!,0.8
+4,Taylor,11,job_change,Found a job as worker!,1.0
+4,Taylor,14,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,15,action,Searched for jobs - success!,0.8
+4,Taylor,15,job_change,Found a job as worker!,1.0
+4,Taylor,15,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,16,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,17,action,Searched for jobs - success!,0.8
+4,Taylor,17,job_change,Found a job as worker!,1.0
+4,Taylor,17,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,18,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,19,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,20,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,22,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,26,action,Searched for jobs - success!,0.8
+4,Taylor,26,job_change,Found a job as worker!,1.0
+4,Taylor,29,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,31,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,33,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,34,action,Searched for jobs - success!,0.8
+4,Taylor,34,job_change,Found a job as worker!,1.0
+4,Taylor,34,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,35,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,36,action,Searched for jobs - success!,0.8
+4,Taylor,36,job_change,Found a job as worker!,1.0
+4,Taylor,36,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,37,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,39,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,41,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,42,action,Searched for jobs - success!,0.8
+4,Taylor,42,job_change,Found a job as worker!,1.0
+4,Taylor,42,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,43,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,44,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,45,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,46,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,47,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,48,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,49,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,51,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,52,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,53,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,55,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,60,action,Searched for jobs - success!,0.8
+4,Taylor,60,job_change,Found a job as worker!,1.0
+4,Taylor,70,action,Searched for jobs - success!,0.8
+4,Taylor,70,job_change,Found a job as worker!,1.0
+4,Taylor,72,action,Searched for jobs - success!,0.8
+4,Taylor,72,job_change,Found a job as worker!,1.0
+4,Taylor,77,action,Searched for jobs - success!,0.8
+4,Taylor,77,job_change,Found a job as worker!,1.0
+4,Taylor,90,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,91,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,93,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,95,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,96,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,97,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,98,mood_swing,Feeling extremely happy!,0.7
+4,Taylor,99,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,6,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,7,action,Searched for jobs - success!,0.8
+5,Charlotte,7,job_change,Found a job as worker!,1.0
+5,Charlotte,7,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,8,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,9,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,10,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,11,action,Searched for jobs - success!,0.8
+5,Charlotte,11,job_change,Found a job as worker!,1.0
+5,Charlotte,11,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,12,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,13,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,14,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,15,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,16,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,18,action,Searched for jobs - success!,0.8
+5,Charlotte,18,job_change,Found a job as worker!,1.0
+5,Charlotte,18,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,20,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,21,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,22,action,Searched for jobs - success!,0.8
+5,Charlotte,22,job_change,Found a job as worker!,1.0
+5,Charlotte,22,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,23,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,24,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,25,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,27,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,28,action,Searched for jobs - success!,0.8
+5,Charlotte,28,job_change,Found a job as worker!,1.0
+5,Charlotte,28,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,29,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,30,action,Searched for jobs - success!,0.8
+5,Charlotte,30,job_change,Found a job as worker!,1.0
+5,Charlotte,30,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,31,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,32,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,33,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,35,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,36,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,37,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,38,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,39,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,40,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,42,action,Searched for jobs - success!,0.8
+5,Charlotte,42,job_change,Found a job as worker!,1.0
+5,Charlotte,42,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,43,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,46,action,Searched for jobs - success!,0.8
+5,Charlotte,46,job_change,Found a job as worker!,1.0
+5,Charlotte,46,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,47,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,48,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,49,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,50,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,51,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,52,action,Searched for jobs - success!,0.8
+5,Charlotte,52,job_change,Found a job as worker!,1.0
+5,Charlotte,52,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,54,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,55,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,57,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,58,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,59,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,60,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,61,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,62,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,63,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,65,action,Searched for jobs - success!,0.8
+5,Charlotte,65,job_change,Found a job as worker!,1.0
+5,Charlotte,65,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,66,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,67,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,68,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,69,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,70,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,71,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,72,action,Searched for jobs - success!,0.8
+5,Charlotte,72,job_change,Found a job as worker!,1.0
+5,Charlotte,72,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,73,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,74,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,75,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,77,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,78,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,79,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,80,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,82,mood_swing,Feeling extremely happy!,0.7
+5,Charlotte,94,action,Searched for jobs - success!,0.8
+5,Charlotte,94,job_change,Found a job as worker!,1.0
+6,Sage,5,action,Searched for jobs - success!,0.8
+6,Sage,5,job_change,Found a job as worker!,1.0
+6,Sage,6,mood_swing,Feeling extremely happy!,0.7
+6,Sage,7,mood_swing,Feeling extremely happy!,0.7
+6,Sage,8,mood_swing,Feeling extremely happy!,0.7
+6,Sage,9,mood_swing,Feeling extremely happy!,0.7
+6,Sage,10,mood_swing,Feeling extremely happy!,0.7
+6,Sage,11,mood_swing,Feeling extremely happy!,0.7
+6,Sage,12,action,Searched for jobs - success!,0.8
+6,Sage,12,job_change,Found a job as worker!,1.0
+6,Sage,12,mood_swing,Feeling extremely happy!,0.7
+6,Sage,13,mood_swing,Feeling extremely happy!,0.7
+6,Sage,14,mood_swing,Feeling extremely happy!,0.7
+6,Sage,15,mood_swing,Feeling extremely happy!,0.7
+6,Sage,16,mood_swing,Feeling extremely happy!,0.7
+6,Sage,17,mood_swing,Feeling extremely happy!,0.7
+6,Sage,19,action,Searched for jobs - success!,0.8
+6,Sage,19,job_change,Found a job as worker!,1.0
+6,Sage,19,mood_swing,Feeling extremely happy!,0.7
+6,Sage,20,mood_swing,Feeling extremely happy!,0.7
+6,Sage,21,mood_swing,Feeling extremely happy!,0.7
+6,Sage,22,mood_swing,Feeling extremely happy!,0.7
+6,Sage,23,mood_swing,Feeling extremely happy!,0.7
+6,Sage,24,action,Searched for jobs - success!,0.8
+6,Sage,24,job_change,Found a job as worker!,1.0
+6,Sage,24,mood_swing,Feeling extremely happy!,0.7
+6,Sage,25,mood_swing,Feeling extremely happy!,0.7
+6,Sage,26,mood_swing,Feeling extremely happy!,0.7
+6,Sage,27,mood_swing,Feeling extremely happy!,0.7
+6,Sage,28,mood_swing,Feeling extremely happy!,0.7
+6,Sage,29,mood_swing,Feeling extremely happy!,0.7
+6,Sage,30,mood_swing,Feeling extremely happy!,0.7
+6,Sage,31,mood_swing,Feeling extremely happy!,0.7
+6,Sage,32,action,Searched for jobs - success!,0.8
+6,Sage,32,job_change,Found a job as worker!,1.0
+6,Sage,32,mood_swing,Feeling extremely happy!,0.7
+6,Sage,33,mood_swing,Feeling extremely happy!,0.7
+6,Sage,34,mood_swing,Feeling extremely happy!,0.7
+6,Sage,35,mood_swing,Feeling extremely happy!,0.7
+6,Sage,36,action,Searched for jobs - success!,0.8
+6,Sage,36,job_change,Found a job as worker!,1.0
+6,Sage,36,mood_swing,Feeling extremely happy!,0.7
+6,Sage,37,mood_swing,Feeling extremely happy!,0.7
+6,Sage,39,mood_swing,Feeling extremely happy!,0.7
+6,Sage,40,mood_swing,Feeling extremely happy!,0.7
+6,Sage,41,mood_swing,Feeling extremely happy!,0.7
+6,Sage,42,action,Searched for jobs - success!,0.8
+6,Sage,42,job_change,Found a job as worker!,1.0
+6,Sage,42,mood_swing,Feeling extremely happy!,0.7
+6,Sage,43,mood_swing,Feeling extremely happy!,0.7
+6,Sage,45,mood_swing,Feeling extremely happy!,0.7
+6,Sage,46,mood_swing,Feeling extremely happy!,0.7
+6,Sage,52,mood_swing,Feeling extremely happy!,0.7
+6,Sage,55,action,Searched for jobs - success!,0.8
+6,Sage,55,job_change,Found a job as worker!,1.0
+6,Sage,55,mood_swing,Feeling extremely happy!,0.7
+6,Sage,56,mood_swing,Feeling extremely happy!,0.7
+6,Sage,58,mood_swing,Feeling extremely happy!,0.7
+6,Sage,59,mood_swing,Feeling extremely happy!,0.7
+6,Sage,60,mood_swing,Feeling extremely happy!,0.7
+6,Sage,61,mood_swing,Feeling extremely happy!,0.7
+6,Sage,62,mood_swing,Feeling extremely happy!,0.7
+6,Sage,63,mood_swing,Feeling extremely happy!,0.7
+6,Sage,66,action,Searched for jobs - success!,0.8
+6,Sage,66,job_change,Found a job as worker!,1.0
+6,Sage,67,mood_swing,Feeling extremely happy!,0.7
+6,Sage,69,mood_swing,Feeling extremely happy!,0.7
+6,Sage,70,mood_swing,Feeling extremely happy!,0.7
+6,Sage,73,mood_swing,Feeling extremely happy!,0.7
+6,Sage,74,mood_swing,Feeling extremely happy!,0.7
+6,Sage,76,action,Searched for jobs - success!,0.8
+6,Sage,76,job_change,Found a job as worker!,1.0
+6,Sage,76,mood_swing,Feeling extremely happy!,0.7
+6,Sage,77,mood_swing,Feeling extremely happy!,0.7
+6,Sage,80,mood_swing,Feeling extremely happy!,0.7
+6,Sage,81,action,Searched for jobs - success!,0.8
+6,Sage,81,job_change,Found a job as worker!,1.0
+6,Sage,81,mood_swing,Feeling extremely happy!,0.7
+6,Sage,82,mood_swing,Feeling extremely happy!,0.7
+6,Sage,84,action,Searched for jobs - success!,0.8
+6,Sage,84,job_change,Found a job as worker!,1.0
+6,Sage,84,mood_swing,Feeling extremely happy!,0.7
+6,Sage,85,mood_swing,Feeling extremely happy!,0.7
+6,Sage,86,mood_swing,Feeling extremely happy!,0.7
+6,Sage,87,mood_swing,Feeling extremely happy!,0.7
+6,Sage,88,mood_swing,Feeling extremely happy!,0.7
+6,Sage,89,mood_swing,Feeling extremely happy!,0.7
+6,Sage,90,mood_swing,Feeling extremely happy!,0.7
+6,Sage,91,mood_swing,Feeling extremely happy!,0.7
+6,Sage,92,mood_swing,Feeling extremely happy!,0.7
+6,Sage,93,mood_swing,Feeling extremely happy!,0.7
+6,Sage,94,mood_swing,Feeling extremely happy!,0.7
+6,Sage,95,mood_swing,Feeling extremely happy!,0.7
+6,Sage,96,mood_swing,Feeling extremely happy!,0.7
+6,Sage,97,mood_swing,Feeling extremely happy!,0.7
+6,Sage,98,mood_swing,Feeling extremely happy!,0.7
+6,Sage,99,mood_swing,Feeling extremely happy!,0.7
+6,Sage,100,mood_swing,Feeling extremely happy!,0.7
+7,William,3,mood_swing,Feeling extremely happy!,0.7
+7,William,4,mood_swing,Feeling extremely happy!,0.7
+7,William,5,mood_swing,Feeling extremely happy!,0.7
+7,William,6,mood_swing,Feeling extremely happy!,0.7
+7,William,7,mood_swing,Feeling extremely happy!,0.7
+7,William,9,mood_swing,Feeling extremely happy!,0.7
+7,William,10,mood_swing,Feeling extremely happy!,0.7
+7,William,11,action,Searched for jobs - success!,0.8
+7,William,11,job_change,Found a job as worker!,1.0
+7,William,11,mood_swing,Feeling extremely happy!,0.7
+7,William,12,mood_swing,Feeling extremely happy!,0.7
+7,William,13,mood_swing,Feeling extremely happy!,0.7
+7,William,14,mood_swing,Feeling extremely happy!,0.7
+7,William,15,mood_swing,Feeling extremely happy!,0.7
+7,William,16,mood_swing,Feeling extremely happy!,0.7
+7,William,17,mood_swing,Feeling extremely happy!,0.7
+7,William,18,action,Searched for jobs - success!,0.8
+7,William,18,job_change,Found a job as worker!,1.0
+7,William,18,mood_swing,Feeling extremely happy!,0.7
+7,William,19,mood_swing,Feeling extremely happy!,0.7
+7,William,20,mood_swing,Feeling extremely happy!,0.7
+7,William,21,mood_swing,Feeling extremely happy!,0.7
+7,William,22,action,Searched for jobs - success!,0.8
+7,William,22,job_change,Found a job as worker!,1.0
+7,William,22,mood_swing,Feeling extremely happy!,0.7
+7,William,23,mood_swing,Feeling extremely happy!,0.7
+7,William,24,mood_swing,Feeling extremely happy!,0.7
+7,William,28,mood_swing,Feeling extremely happy!,0.7
+7,William,29,mood_swing,Feeling extremely happy!,0.7
+7,William,30,action,Searched for jobs - success!,0.8
+7,William,30,job_change,Found a job as worker!,1.0
+7,William,30,mood_swing,Feeling extremely happy!,0.7
+7,William,31,mood_swing,Feeling extremely happy!,0.7
+7,William,32,mood_swing,Feeling extremely happy!,0.7
+7,William,33,action,Searched for jobs - success!,0.8
+7,William,33,job_change,Found a job as worker!,1.0
+7,William,33,mood_swing,Feeling extremely happy!,0.7
+7,William,34,mood_swing,Feeling extremely happy!,0.7
+7,William,35,mood_swing,Feeling extremely happy!,0.7
+7,William,36,mood_swing,Feeling extremely happy!,0.7
+7,William,38,mood_swing,Feeling extremely happy!,0.7
+7,William,40,mood_swing,Feeling extremely happy!,0.7
+7,William,43,mood_swing,Feeling extremely happy!,0.7
+7,William,44,mood_swing,Feeling extremely happy!,0.7
+7,William,45,action,Searched for jobs - success!,0.8
+7,William,45,job_change,Found a job as worker!,1.0
+7,William,45,mood_swing,Feeling extremely happy!,0.7
+7,William,46,mood_swing,Feeling extremely happy!,0.7
+7,William,47,mood_swing,Feeling extremely happy!,0.7
+7,William,48,mood_swing,Feeling extremely happy!,0.7
+7,William,49,mood_swing,Feeling extremely happy!,0.7
+7,William,50,mood_swing,Feeling extremely happy!,0.7
+7,William,51,mood_swing,Feeling extremely happy!,0.7
+7,William,52,action,Searched for jobs - success!,0.8
+7,William,52,job_change,Found a job as worker!,1.0
+7,William,52,mood_swing,Feeling extremely happy!,0.7
+7,William,53,mood_swing,Feeling extremely happy!,0.7
+7,William,54,mood_swing,Feeling extremely happy!,0.7
+7,William,55,mood_swing,Feeling extremely happy!,0.7
+7,William,56,mood_swing,Feeling extremely happy!,0.7
+7,William,57,mood_swing,Feeling extremely happy!,0.7
+7,William,58,mood_swing,Feeling extremely happy!,0.7
+7,William,59,mood_swing,Feeling extremely happy!,0.7
+7,William,60,mood_swing,Feeling extremely happy!,0.7
+7,William,62,mood_swing,Feeling extremely happy!,0.7
+7,William,70,action,Searched for jobs - success!,0.8
+7,William,70,job_change,Found a job as worker!,1.0
+7,William,88,mood_swing,Feeling extremely happy!,0.7
+7,William,90,mood_swing,Feeling extremely happy!,0.7
+7,William,91,mood_swing,Feeling extremely happy!,0.7
+7,William,92,mood_swing,Feeling extremely happy!,0.7
+7,William,93,mood_swing,Feeling extremely happy!,0.7
+7,William,94,mood_swing,Feeling extremely happy!,0.7
+7,William,95,action,Searched for jobs - success!,0.8
+7,William,95,job_change,Found a job as worker!,1.0
+7,William,95,mood_swing,Feeling extremely happy!,0.7
+7,William,96,mood_swing,Feeling extremely happy!,0.7
+7,William,98,mood_swing,Feeling extremely happy!,0.7
+7,William,99,action,Searched for jobs - success!,0.8
+7,William,99,job_change,Found a job as worker!,1.0
+7,William,99,mood_swing,Feeling extremely happy!,0.7
+7,William,100,mood_swing,Feeling extremely happy!,0.7
+8,David,8,action,Searched for jobs - success!,0.8
+8,David,8,job_change,Found a job as worker!,1.0
+8,David,10,action,Searched for jobs - success!,0.8
+8,David,10,job_change,Found a job as worker!,1.0
+8,David,19,action,Searched for jobs - success!,0.8
+8,David,19,job_change,Found a job as worker!,1.0
+8,David,40,mood_swing,Feeling extremely happy!,0.7
+8,David,41,mood_swing,Feeling extremely happy!,0.7
+8,David,42,action,Searched for jobs - success!,0.8
+8,David,42,job_change,Found a job as worker!,1.0
+8,David,42,mood_swing,Feeling extremely happy!,0.7
+8,David,43,mood_swing,Feeling extremely happy!,0.7
+8,David,44,action,Searched for jobs - success!,0.8
+8,David,44,job_change,Found a job as worker!,1.0
+8,David,44,mood_swing,Feeling extremely happy!,0.7
+8,David,45,mood_swing,Feeling extremely happy!,0.7
+8,David,46,mood_swing,Feeling extremely happy!,0.7
+8,David,47,mood_swing,Feeling extremely happy!,0.7
+8,David,48,action,Searched for jobs - success!,0.8
+8,David,48,job_change,Found a job as worker!,1.0
+8,David,48,mood_swing,Feeling extremely happy!,0.7
+8,David,49,mood_swing,Feeling extremely happy!,0.7
+8,David,50,mood_swing,Feeling extremely happy!,0.7
+8,David,51,mood_swing,Feeling extremely happy!,0.7
+8,David,52,mood_swing,Feeling extremely happy!,0.7
+8,David,53,mood_swing,Feeling extremely happy!,0.7
+8,David,55,action,Searched for jobs - success!,0.8
+8,David,55,job_change,Found a job as worker!,1.0
+8,David,60,action,Searched for jobs - success!,0.8
+8,David,60,job_change,Found a job as worker!,1.0
+8,David,60,mood_swing,Feeling extremely happy!,0.7
+8,David,62,action,Searched for jobs - success!,0.8
+8,David,62,job_change,Found a job as worker!,1.0
+8,David,62,mood_swing,Feeling extremely happy!,0.7
+8,David,63,mood_swing,Feeling extremely happy!,0.7
+8,David,64,mood_swing,Feeling extremely happy!,0.7
+8,David,65,mood_swing,Feeling extremely happy!,0.7
+8,David,66,mood_swing,Feeling extremely happy!,0.7
+8,David,67,mood_swing,Feeling extremely happy!,0.7
+8,David,68,mood_swing,Feeling extremely happy!,0.7
+8,David,69,mood_swing,Feeling extremely happy!,0.7
+8,David,70,mood_swing,Feeling extremely happy!,0.7
+8,David,71,mood_swing,Feeling extremely happy!,0.7
+8,David,73,action,Searched for jobs - success!,0.8
+8,David,73,job_change,Found a job as worker!,1.0
+8,David,73,mood_swing,Feeling extremely happy!,0.7
+8,David,74,mood_swing,Feeling extremely happy!,0.7
+8,David,75,mood_swing,Feeling extremely happy!,0.7
+8,David,77,mood_swing,Feeling extremely happy!,0.7
+8,David,79,mood_swing,Feeling extremely happy!,0.7
+8,David,80,action,Searched for jobs - success!,0.8
+8,David,80,job_change,Found a job as worker!,1.0
+8,David,80,mood_swing,Feeling extremely happy!,0.7
+8,David,81,mood_swing,Feeling extremely happy!,0.7
+8,David,84,action,Searched for jobs - success!,0.8
+8,David,84,job_change,Found a job as worker!,1.0
+8,David,84,mood_swing,Feeling extremely happy!,0.7
+8,David,85,mood_swing,Feeling extremely happy!,0.7
+8,David,86,mood_swing,Feeling extremely happy!,0.7
+8,David,87,mood_swing,Feeling extremely happy!,0.7
+8,David,89,mood_swing,Feeling extremely happy!,0.7
+8,David,91,mood_swing,Feeling extremely happy!,0.7
+8,David,92,mood_swing,Feeling extremely happy!,0.7
+8,David,93,mood_swing,Feeling extremely happy!,0.7
+8,David,94,action,Searched for jobs - success!,0.8
+8,David,94,job_change,Found a job as worker!,1.0
+8,David,94,mood_swing,Feeling extremely happy!,0.7
+8,David,95,mood_swing,Feeling extremely happy!,0.7
+8,David,96,mood_swing,Feeling extremely happy!,0.7
+8,David,97,mood_swing,Feeling extremely happy!,0.7
+8,David,99,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,2,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,4,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,5,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,6,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,8,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,9,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,10,action,Searched for jobs - success!,0.8
+9,Lucas,10,job_change,Found a job as worker!,1.0
+9,Lucas,10,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,11,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,12,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,13,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,14,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,23,action,Searched for jobs - success!,0.8
+9,Lucas,23,job_change,Found a job as worker!,1.0
+9,Lucas,30,action,Searched for jobs - success!,0.8
+9,Lucas,30,job_change,Found a job as worker!,1.0
+9,Lucas,36,action,Searched for jobs - success!,0.8
+9,Lucas,36,job_change,Found a job as worker!,1.0
+9,Lucas,41,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,42,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,50,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,51,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,53,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,54,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,55,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,56,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,57,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,58,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,59,action,Searched for jobs - success!,0.8
+9,Lucas,59,job_change,Found a job as worker!,1.0
+9,Lucas,59,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,60,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,61,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,62,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,63,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,64,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,65,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,66,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,69,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,70,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,71,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,72,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,73,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,77,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,78,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,80,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,84,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,85,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,86,action,Searched for jobs - success!,0.8
+9,Lucas,86,job_change,Found a job as worker!,1.0
+9,Lucas,86,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,87,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,88,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,89,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,90,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,92,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,93,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,94,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,95,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,97,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,98,mood_swing,Feeling extremely happy!,0.7
+9,Lucas,99,mood_swing,Feeling extremely happy!,0.7
+10,James,3,mood_swing,Feeling extremely happy!,0.7
+10,James,6,mood_swing,Feeling extremely happy!,0.7
+10,James,7,action,Searched for jobs - success!,0.8
+10,James,7,job_change,Found a job as worker!,1.0
+10,James,7,mood_swing,Feeling extremely happy!,0.7
+10,James,8,mood_swing,Feeling extremely happy!,0.7
+10,James,10,mood_swing,Feeling extremely happy!,0.7
+10,James,11,mood_swing,Feeling extremely happy!,0.7
+10,James,12,mood_swing,Feeling extremely happy!,0.7
+10,James,13,mood_swing,Feeling extremely happy!,0.7
+10,James,16,mood_swing,Feeling extremely happy!,0.7
+10,James,17,mood_swing,Feeling extremely happy!,0.7
+10,James,21,action,Searched for jobs - success!,0.8
+10,James,21,job_change,Found a job as worker!,1.0
+10,James,21,mood_swing,Feeling extremely happy!,0.7
+10,James,22,mood_swing,Feeling extremely happy!,0.7
+10,James,23,mood_swing,Feeling extremely happy!,0.7
+10,James,24,action,Searched for jobs - success!,0.8
+10,James,24,job_change,Found a job as worker!,1.0
+10,James,24,mood_swing,Feeling extremely happy!,0.7
+10,James,25,mood_swing,Feeling extremely happy!,0.7
+10,James,26,mood_swing,Feeling extremely happy!,0.7
+10,James,27,mood_swing,Feeling extremely happy!,0.7
+10,James,28,mood_swing,Feeling extremely happy!,0.7
+10,James,29,mood_swing,Feeling extremely happy!,0.7
+10,James,30,mood_swing,Feeling extremely happy!,0.7
+10,James,31,mood_swing,Feeling extremely happy!,0.7
+10,James,32,mood_swing,Feeling extremely happy!,0.7
+10,James,33,mood_swing,Feeling extremely happy!,0.7
+10,James,35,mood_swing,Feeling extremely happy!,0.7
+10,James,36,mood_swing,Feeling extremely happy!,0.7
+10,James,37,mood_swing,Feeling extremely happy!,0.7
+10,James,38,action,Searched for jobs - success!,0.8
+10,James,38,job_change,Found a job as worker!,1.0
+10,James,38,mood_swing,Feeling extremely happy!,0.7
+10,James,39,mood_swing,Feeling extremely happy!,0.7
+10,James,40,mood_swing,Feeling extremely happy!,0.7
+10,James,41,mood_swing,Feeling extremely happy!,0.7
+10,James,42,mood_swing,Feeling extremely happy!,0.7
+10,James,43,mood_swing,Feeling extremely happy!,0.7
+10,James,44,mood_swing,Feeling extremely happy!,0.7
+10,James,46,action,Searched for jobs - success!,0.8
+10,James,46,job_change,Found a job as worker!,1.0
+10,James,46,mood_swing,Feeling extremely happy!,0.7
+10,James,47,mood_swing,Feeling extremely happy!,0.7
+10,James,48,action,Searched for jobs - success!,0.8
+10,James,48,job_change,Found a job as worker!,1.0
+10,James,48,mood_swing,Feeling extremely happy!,0.7
+10,James,49,mood_swing,Feeling extremely happy!,0.7
+10,James,50,mood_swing,Feeling extremely happy!,0.7
+10,James,51,action,Searched for jobs - success!,0.8
+10,James,51,job_change,Found a job as worker!,1.0
+10,James,51,mood_swing,Feeling extremely happy!,0.7
+10,James,52,mood_swing,Feeling extremely happy!,0.7
+10,James,53,mood_swing,Feeling extremely happy!,0.7
+10,James,54,mood_swing,Feeling extremely happy!,0.7
+10,James,55,mood_swing,Feeling extremely happy!,0.7
+10,James,56,mood_swing,Feeling extremely happy!,0.7
+10,James,57,mood_swing,Feeling extremely happy!,0.7
+10,James,58,mood_swing,Feeling extremely happy!,0.7
+10,James,59,mood_swing,Feeling extremely happy!,0.7
+10,James,60,mood_swing,Feeling extremely happy!,0.7
+10,James,61,mood_swing,Feeling extremely happy!,0.7
+10,James,62,mood_swing,Feeling extremely happy!,0.7
+10,James,63,mood_swing,Feeling extremely happy!,0.7
+10,James,64,action,Searched for jobs - success!,0.8
+10,James,64,job_change,Found a job as worker!,1.0
+10,James,64,mood_swing,Feeling extremely happy!,0.7
+10,James,65,mood_swing,Feeling extremely happy!,0.7
+10,James,66,mood_swing,Feeling extremely happy!,0.7
+10,James,67,mood_swing,Feeling extremely happy!,0.7
+10,James,68,mood_swing,Feeling extremely happy!,0.7
+10,James,69,mood_swing,Feeling extremely happy!,0.7
+10,James,71,mood_swing,Feeling extremely happy!,0.7
+10,James,73,mood_swing,Feeling extremely happy!,0.7
+10,James,74,mood_swing,Feeling extremely happy!,0.7
+10,James,75,mood_swing,Feeling extremely happy!,0.7
+10,James,76,mood_swing,Feeling extremely happy!,0.7
+10,James,77,action,Searched for jobs - success!,0.8
+10,James,77,job_change,Found a job as worker!,1.0
+10,James,77,mood_swing,Feeling extremely happy!,0.7
+10,James,78,mood_swing,Feeling extremely happy!,0.7
+10,James,79,mood_swing,Feeling extremely happy!,0.7
+10,James,80,mood_swing,Feeling extremely happy!,0.7
+10,James,81,mood_swing,Feeling extremely happy!,0.7
+10,James,82,mood_swing,Feeling extremely happy!,0.7
+10,James,83,mood_swing,Feeling extremely happy!,0.7
+10,James,84,mood_swing,Feeling extremely happy!,0.7
+10,James,85,mood_swing,Feeling extremely happy!,0.7
+10,James,86,mood_swing,Feeling extremely happy!,0.7
+10,James,87,mood_swing,Feeling extremely happy!,0.7
+10,James,89,mood_swing,Feeling extremely happy!,0.7
+10,James,90,mood_swing,Feeling extremely happy!,0.7
+10,James,93,action,Searched for jobs - success!,0.8
+10,James,93,job_change,Found a job as worker!,1.0
+10,James,96,mood_swing,Feeling extremely happy!,0.7
+10,James,97,mood_swing,Feeling extremely happy!,0.7
+10,James,98,mood_swing,Feeling extremely happy!,0.7
+10,James,100,mood_swing,Feeling extremely happy!,0.7
+11,Casey,8,action,Searched for jobs - success!,0.8
+11,Casey,8,job_change,Found a job as worker!,1.0
+11,Casey,23,mood_swing,Feeling extremely happy!,0.7
+11,Casey,27,action,Searched for jobs - success!,0.8
+11,Casey,27,job_change,Found a job as worker!,1.0
+11,Casey,46,action,Searched for jobs - success!,0.8
+11,Casey,46,job_change,Found a job as worker!,1.0
+11,Casey,52,mood_swing,Feeling extremely happy!,0.7
+11,Casey,53,mood_swing,Feeling extremely happy!,0.7
+11,Casey,55,action,Searched for jobs - success!,0.8
+11,Casey,55,job_change,Found a job as worker!,1.0
+11,Casey,55,mood_swing,Feeling extremely happy!,0.7
+11,Casey,56,mood_swing,Feeling extremely happy!,0.7
+11,Casey,57,mood_swing,Feeling extremely happy!,0.7
+11,Casey,58,mood_swing,Feeling extremely happy!,0.7
+11,Casey,59,mood_swing,Feeling extremely happy!,0.7
+11,Casey,68,mood_swing,Feeling extremely happy!,0.7
+11,Casey,69,mood_swing,Feeling extremely happy!,0.7
+11,Casey,73,action,Searched for jobs - success!,0.8
+11,Casey,73,job_change,Found a job as worker!,1.0
+11,Casey,81,action,Searched for jobs - success!,0.8
+11,Casey,81,job_change,Found a job as worker!,1.0
+11,Casey,99,action,Searched for jobs - success!,0.8
+11,Casey,99,job_change,Found a job as worker!,1.0
+12,Casey,4,action,Searched for jobs - success!,0.8
+12,Casey,4,job_change,Found a job as worker!,1.0
+12,Casey,6,mood_swing,Feeling extremely happy!,0.7
+12,Casey,7,mood_swing,Feeling extremely happy!,0.7
+12,Casey,8,mood_swing,Feeling extremely happy!,0.7
+12,Casey,9,mood_swing,Feeling extremely happy!,0.7
+12,Casey,10,mood_swing,Feeling extremely happy!,0.7
+12,Casey,11,mood_swing,Feeling extremely happy!,0.7
+12,Casey,12,action,Searched for jobs - success!,0.8
+12,Casey,12,job_change,Found a job as worker!,1.0
+12,Casey,12,mood_swing,Feeling extremely happy!,0.7
+12,Casey,13,mood_swing,Feeling extremely happy!,0.7
+12,Casey,14,mood_swing,Feeling extremely happy!,0.7
+12,Casey,15,mood_swing,Feeling extremely happy!,0.7
+12,Casey,16,mood_swing,Feeling extremely happy!,0.7
+12,Casey,17,mood_swing,Feeling extremely happy!,0.7
+12,Casey,18,mood_swing,Feeling extremely happy!,0.7
+12,Casey,19,mood_swing,Feeling extremely happy!,0.7
+12,Casey,20,mood_swing,Feeling extremely happy!,0.7
+12,Casey,21,mood_swing,Feeling extremely happy!,0.7
+12,Casey,22,mood_swing,Feeling extremely happy!,0.7
+12,Casey,23,mood_swing,Feeling extremely happy!,0.7
+12,Casey,25,mood_swing,Feeling extremely happy!,0.7
+12,Casey,26,mood_swing,Feeling extremely happy!,0.7
+12,Casey,27,action,Searched for jobs - success!,0.8
+12,Casey,27,job_change,Found a job as worker!,1.0
+12,Casey,27,mood_swing,Feeling extremely happy!,0.7
+12,Casey,28,mood_swing,Feeling extremely happy!,0.7
+12,Casey,29,mood_swing,Feeling extremely happy!,0.7
+12,Casey,30,mood_swing,Feeling extremely happy!,0.7
+12,Casey,31,action,Searched for jobs - success!,0.8
+12,Casey,31,job_change,Found a job as worker!,1.0
+12,Casey,31,mood_swing,Feeling extremely happy!,0.7
+12,Casey,32,mood_swing,Feeling extremely happy!,0.7
+12,Casey,33,mood_swing,Feeling extremely happy!,0.7
+12,Casey,35,mood_swing,Feeling extremely happy!,0.7
+12,Casey,36,action,Searched for jobs - success!,0.8
+12,Casey,36,job_change,Found a job as worker!,1.0
+12,Casey,36,mood_swing,Feeling extremely happy!,0.7
+12,Casey,37,mood_swing,Feeling extremely happy!,0.7
+12,Casey,38,mood_swing,Feeling extremely happy!,0.7
+12,Casey,39,mood_swing,Feeling extremely happy!,0.7
+12,Casey,40,mood_swing,Feeling extremely happy!,0.7
+12,Casey,41,mood_swing,Feeling extremely happy!,0.7
+12,Casey,42,mood_swing,Feeling extremely happy!,0.7
+12,Casey,43,mood_swing,Feeling extremely happy!,0.7
+12,Casey,44,mood_swing,Feeling extremely happy!,0.7
+12,Casey,48,action,Searched for jobs - success!,0.8
+12,Casey,48,job_change,Found a job as worker!,1.0
+12,Casey,48,mood_swing,Feeling extremely happy!,0.7
+12,Casey,49,mood_swing,Feeling extremely happy!,0.7
+12,Casey,50,mood_swing,Feeling extremely happy!,0.7
+12,Casey,51,action,Searched for jobs - success!,0.8
+12,Casey,51,job_change,Found a job as worker!,1.0
+12,Casey,51,mood_swing,Feeling extremely happy!,0.7
+12,Casey,52,mood_swing,Feeling extremely happy!,0.7
+12,Casey,54,action,Searched for jobs - success!,0.8
+12,Casey,54,job_change,Found a job as worker!,1.0
+12,Casey,54,mood_swing,Feeling extremely happy!,0.7
+12,Casey,55,mood_swing,Feeling extremely happy!,0.7
+12,Casey,56,mood_swing,Feeling extremely happy!,0.7
+12,Casey,57,mood_swing,Feeling extremely happy!,0.7
+12,Casey,58,action,Searched for jobs - success!,0.8
+12,Casey,58,job_change,Found a job as worker!,1.0
+12,Casey,58,mood_swing,Feeling extremely happy!,0.7
+12,Casey,59,mood_swing,Feeling extremely happy!,0.7
+12,Casey,60,mood_swing,Feeling extremely happy!,0.7
+12,Casey,61,mood_swing,Feeling extremely happy!,0.7
+12,Casey,62,mood_swing,Feeling extremely happy!,0.7
+12,Casey,63,mood_swing,Feeling extremely happy!,0.7
+12,Casey,64,action,Searched for jobs - success!,0.8
+12,Casey,64,job_change,Found a job as worker!,1.0
+12,Casey,64,mood_swing,Feeling extremely happy!,0.7
+12,Casey,65,mood_swing,Feeling extremely happy!,0.7
+12,Casey,66,mood_swing,Feeling extremely happy!,0.7
+12,Casey,67,mood_swing,Feeling extremely happy!,0.7
+12,Casey,68,mood_swing,Feeling extremely happy!,0.7
+12,Casey,71,action,Searched for jobs - success!,0.8
+12,Casey,71,job_change,Found a job as worker!,1.0
+12,Casey,75,mood_swing,Feeling extremely happy!,0.7
+12,Casey,76,mood_swing,Feeling extremely happy!,0.7
+12,Casey,77,mood_swing,Feeling extremely happy!,0.7
+12,Casey,78,mood_swing,Feeling extremely happy!,0.7
+12,Casey,79,mood_swing,Feeling extremely happy!,0.7
+12,Casey,80,action,Searched for jobs - success!,0.8
+12,Casey,80,job_change,Found a job as worker!,1.0
+12,Casey,80,mood_swing,Feeling extremely happy!,0.7
+12,Casey,81,mood_swing,Feeling extremely happy!,0.7
+12,Casey,82,mood_swing,Feeling extremely happy!,0.7
+12,Casey,84,action,Searched for jobs - success!,0.8
+12,Casey,84,job_change,Found a job as worker!,1.0
+12,Casey,84,mood_swing,Feeling extremely happy!,0.7
+12,Casey,85,mood_swing,Feeling extremely happy!,0.7
+12,Casey,86,mood_swing,Feeling extremely happy!,0.7
+12,Casey,88,action,Searched for jobs - success!,0.8
+12,Casey,88,job_change,Found a job as worker!,1.0
+12,Casey,88,mood_swing,Feeling extremely happy!,0.7
+12,Casey,89,mood_swing,Feeling extremely happy!,0.7
+12,Casey,90,mood_swing,Feeling extremely happy!,0.7
+12,Casey,91,mood_swing,Feeling extremely happy!,0.7
+12,Casey,92,mood_swing,Feeling extremely happy!,0.7
+12,Casey,93,mood_swing,Feeling extremely happy!,0.7
+12,Casey,94,mood_swing,Feeling extremely happy!,0.7
+12,Casey,95,mood_swing,Feeling extremely happy!,0.7
+12,Casey,96,mood_swing,Feeling extremely happy!,0.7
+12,Casey,97,mood_swing,Feeling extremely happy!,0.7
+12,Casey,98,mood_swing,Feeling extremely happy!,0.7
+12,Casey,99,mood_swing,Feeling extremely happy!,0.7
+13,Emma,4,mood_swing,Feeling extremely happy!,0.7
+13,Emma,7,action,Searched for jobs - success!,0.8
+13,Emma,7,job_change,Found a job as worker!,1.0
+13,Emma,7,mood_swing,Feeling extremely happy!,0.7
+13,Emma,8,mood_swing,Feeling extremely happy!,0.7
+13,Emma,9,mood_swing,Feeling extremely happy!,0.7
+13,Emma,14,mood_swing,Feeling extremely happy!,0.7
+13,Emma,17,mood_swing,Feeling extremely happy!,0.7
+13,Emma,18,mood_swing,Feeling extremely happy!,0.7
+13,Emma,20,action,Searched for jobs - success!,0.8
+13,Emma,20,job_change,Found a job as worker!,1.0
+13,Emma,20,mood_swing,Feeling extremely happy!,0.7
+13,Emma,29,action,Searched for jobs - success!,0.8
+13,Emma,29,job_change,Found a job as worker!,1.0
+13,Emma,46,action,Searched for jobs - success!,0.8
+13,Emma,46,job_change,Found a job as worker!,1.0
+13,Emma,52,action,Searched for jobs - success!,0.8
+13,Emma,52,job_change,Found a job as worker!,1.0
+13,Emma,64,action,Searched for jobs - success!,0.8
+13,Emma,64,job_change,Found a job as worker!,1.0
+13,Emma,64,mood_swing,Feeling extremely happy!,0.7
+13,Emma,69,mood_swing,Feeling extremely happy!,0.7
+13,Emma,71,mood_swing,Feeling extremely happy!,0.7
+13,Emma,72,action,Searched for jobs - success!,0.8
+13,Emma,72,job_change,Found a job as worker!,1.0
+13,Emma,72,mood_swing,Feeling extremely happy!,0.7
+13,Emma,73,mood_swing,Feeling extremely happy!,0.7
+13,Emma,74,mood_swing,Feeling extremely happy!,0.7
+13,Emma,75,mood_swing,Feeling extremely happy!,0.7
+13,Emma,76,mood_swing,Feeling extremely happy!,0.7
+13,Emma,78,mood_swing,Feeling extremely happy!,0.7
+13,Emma,83,mood_swing,Feeling extremely happy!,0.7
+13,Emma,84,action,Searched for jobs - success!,0.8
+13,Emma,84,job_change,Found a job as worker!,1.0
+13,Emma,84,mood_swing,Feeling extremely happy!,0.7
+13,Emma,85,mood_swing,Feeling extremely happy!,0.7
+13,Emma,86,mood_swing,Feeling extremely happy!,0.7
+13,Emma,87,mood_swing,Feeling extremely happy!,0.7
+13,Emma,88,mood_swing,Feeling extremely happy!,0.7
+13,Emma,100,action,Searched for jobs - success!,0.8
+13,Emma,100,job_change,Found a job as worker!,1.0
+14,Gray,1,action,Searched for jobs - success!,0.8
+14,Gray,1,job_change,Found a job as worker!,1.0
+14,Gray,4,mood_swing,Feeling extremely happy!,0.7
+14,Gray,5,action,Searched for jobs - success!,0.8
+14,Gray,5,job_change,Found a job as worker!,1.0
+14,Gray,5,mood_swing,Feeling extremely happy!,0.7
+14,Gray,6,mood_swing,Feeling extremely happy!,0.7
+14,Gray,7,mood_swing,Feeling extremely happy!,0.7
+14,Gray,8,mood_swing,Feeling extremely happy!,0.7
+14,Gray,9,mood_swing,Feeling extremely happy!,0.7
+14,Gray,10,action,Searched for jobs - success!,0.8
+14,Gray,10,job_change,Found a job as worker!,1.0
+14,Gray,10,mood_swing,Feeling extremely happy!,0.7
+14,Gray,11,mood_swing,Feeling extremely happy!,0.7
+14,Gray,12,action,Searched for jobs - success!,0.8
+14,Gray,12,job_change,Found a job as worker!,1.0
+14,Gray,12,mood_swing,Feeling extremely happy!,0.7
+14,Gray,14,mood_swing,Feeling extremely happy!,0.7
+14,Gray,15,mood_swing,Feeling extremely happy!,0.7
+14,Gray,16,mood_swing,Feeling extremely happy!,0.7
+14,Gray,17,mood_swing,Feeling extremely happy!,0.7
+14,Gray,18,mood_swing,Feeling extremely happy!,0.7
+14,Gray,20,mood_swing,Feeling extremely happy!,0.7
+14,Gray,21,mood_swing,Feeling extremely happy!,0.7
+14,Gray,23,mood_swing,Feeling extremely happy!,0.7
+14,Gray,24,mood_swing,Feeling extremely happy!,0.7
+14,Gray,25,mood_swing,Feeling extremely happy!,0.7
+14,Gray,26,mood_swing,Feeling extremely happy!,0.7
+14,Gray,27,action,Searched for jobs - success!,0.8
+14,Gray,27,job_change,Found a job as worker!,1.0
+14,Gray,27,mood_swing,Feeling extremely happy!,0.7
+14,Gray,28,mood_swing,Feeling extremely happy!,0.7
+14,Gray,29,action,Searched for jobs - success!,0.8
+14,Gray,29,job_change,Found a job as worker!,1.0
+14,Gray,29,mood_swing,Feeling extremely happy!,0.7
+14,Gray,30,mood_swing,Feeling extremely happy!,0.7
+14,Gray,31,mood_swing,Feeling extremely happy!,0.7
+14,Gray,32,action,Searched for jobs - success!,0.8
+14,Gray,32,job_change,Found a job as worker!,1.0
+14,Gray,32,mood_swing,Feeling extremely happy!,0.7
+14,Gray,33,mood_swing,Feeling extremely happy!,0.7
+14,Gray,36,action,Searched for jobs - success!,0.8
+14,Gray,36,job_change,Found a job as worker!,1.0
+14,Gray,40,mood_swing,Feeling extremely happy!,0.7
+14,Gray,45,action,Searched for jobs - success!,0.8
+14,Gray,45,job_change,Found a job as worker!,1.0
+14,Gray,49,mood_swing,Feeling extremely happy!,0.7
+14,Gray,52,mood_swing,Feeling extremely happy!,0.7
+14,Gray,53,mood_swing,Feeling extremely happy!,0.7
+14,Gray,54,mood_swing,Feeling extremely happy!,0.7
+14,Gray,56,mood_swing,Feeling extremely happy!,0.7
+14,Gray,57,action,Searched for jobs - success!,0.8
+14,Gray,57,job_change,Found a job as worker!,1.0
+14,Gray,57,mood_swing,Feeling extremely happy!,0.7
+14,Gray,58,mood_swing,Feeling extremely happy!,0.7
+14,Gray,60,action,Searched for jobs - success!,0.8
+14,Gray,60,job_change,Found a job as worker!,1.0
+14,Gray,60,mood_swing,Feeling extremely happy!,0.7
+14,Gray,61,mood_swing,Feeling extremely happy!,0.7
+14,Gray,63,mood_swing,Feeling extremely happy!,0.7
+14,Gray,64,mood_swing,Feeling extremely happy!,0.7
+14,Gray,66,mood_swing,Feeling extremely happy!,0.7
+14,Gray,67,mood_swing,Feeling extremely happy!,0.7
+14,Gray,68,mood_swing,Feeling extremely happy!,0.7
+14,Gray,69,mood_swing,Feeling extremely happy!,0.7
+14,Gray,70,mood_swing,Feeling extremely happy!,0.7
+14,Gray,71,mood_swing,Feeling extremely happy!,0.7
+14,Gray,72,mood_swing,Feeling extremely happy!,0.7
+14,Gray,74,mood_swing,Feeling extremely happy!,0.7
+14,Gray,76,mood_swing,Feeling extremely happy!,0.7
+14,Gray,77,action,Searched for jobs - success!,0.8
+14,Gray,77,job_change,Found a job as worker!,1.0
+14,Gray,77,mood_swing,Feeling extremely happy!,0.7
+14,Gray,78,mood_swing,Feeling extremely happy!,0.7
+14,Gray,79,mood_swing,Feeling extremely happy!,0.7
+14,Gray,80,mood_swing,Feeling extremely happy!,0.7
+14,Gray,81,mood_swing,Feeling extremely happy!,0.7
+14,Gray,82,action,Searched for jobs - success!,0.8
+14,Gray,82,job_change,Found a job as worker!,1.0
+14,Gray,82,mood_swing,Feeling extremely happy!,0.7
+14,Gray,83,mood_swing,Feeling extremely happy!,0.7
+14,Gray,84,mood_swing,Feeling extremely happy!,0.7
+14,Gray,85,mood_swing,Feeling extremely happy!,0.7
+14,Gray,86,mood_swing,Feeling extremely happy!,0.7
+14,Gray,92,mood_swing,Feeling extremely happy!,0.7
+14,Gray,93,mood_swing,Feeling extremely happy!,0.7
+14,Gray,95,mood_swing,Feeling extremely happy!,0.7
+14,Gray,96,mood_swing,Feeling extremely happy!,0.7
+14,Gray,97,action,Searched for jobs - success!,0.8
+14,Gray,97,job_change,Found a job as worker!,1.0
+14,Gray,97,mood_swing,Feeling extremely happy!,0.7
+14,Gray,98,mood_swing,Feeling extremely happy!,0.7
+14,Gray,99,mood_swing,Feeling extremely happy!,0.7
+14,Gray,100,mood_swing,Feeling extremely happy!,0.7
+15,Blake,6,action,Searched for jobs - success!,0.8
+15,Blake,6,job_change,Found a job as worker!,1.0
+15,Blake,12,mood_swing,Feeling extremely happy!,0.7
+15,Blake,13,mood_swing,Feeling extremely happy!,0.7
+15,Blake,14,mood_swing,Feeling extremely happy!,0.7
+15,Blake,15,mood_swing,Feeling extremely happy!,0.7
+15,Blake,16,mood_swing,Feeling extremely happy!,0.7
+15,Blake,18,action,Searched for jobs - success!,0.8
+15,Blake,18,job_change,Found a job as worker!,1.0
+15,Blake,18,mood_swing,Feeling extremely happy!,0.7
+15,Blake,19,mood_swing,Feeling extremely happy!,0.7
+15,Blake,20,mood_swing,Feeling extremely happy!,0.7
+15,Blake,21,mood_swing,Feeling extremely happy!,0.7
+15,Blake,22,action,Searched for jobs - success!,0.8
+15,Blake,22,job_change,Found a job as worker!,1.0
+15,Blake,22,mood_swing,Feeling extremely happy!,0.7
+15,Blake,23,mood_swing,Feeling extremely happy!,0.7
+15,Blake,24,mood_swing,Feeling extremely happy!,0.7
+15,Blake,25,mood_swing,Feeling extremely happy!,0.7
+15,Blake,26,mood_swing,Feeling extremely happy!,0.7
+15,Blake,27,mood_swing,Feeling extremely happy!,0.7
+15,Blake,28,action,Searched for jobs - success!,0.8
+15,Blake,28,job_change,Found a job as worker!,1.0
+15,Blake,28,mood_swing,Feeling extremely happy!,0.7
+15,Blake,29,mood_swing,Feeling extremely happy!,0.7
+15,Blake,30,mood_swing,Feeling extremely happy!,0.7
+15,Blake,32,mood_swing,Feeling extremely happy!,0.7
+15,Blake,33,action,Searched for jobs - success!,0.8
+15,Blake,33,job_change,Found a job as worker!,1.0
+15,Blake,33,mood_swing,Feeling extremely happy!,0.7
+15,Blake,34,mood_swing,Feeling extremely happy!,0.7
+15,Blake,35,mood_swing,Feeling extremely happy!,0.7
+15,Blake,36,mood_swing,Feeling extremely happy!,0.7
+15,Blake,37,mood_swing,Feeling extremely happy!,0.7
+15,Blake,38,action,Searched for jobs - success!,0.8
+15,Blake,38,job_change,Found a job as worker!,1.0
+15,Blake,38,mood_swing,Feeling extremely happy!,0.7
+15,Blake,39,mood_swing,Feeling extremely happy!,0.7
+15,Blake,40,mood_swing,Feeling extremely happy!,0.7
+15,Blake,41,mood_swing,Feeling extremely happy!,0.7
+15,Blake,44,action,Searched for jobs - success!,0.8
+15,Blake,44,job_change,Found a job as worker!,1.0
+15,Blake,44,mood_swing,Feeling extremely happy!,0.7
+15,Blake,45,mood_swing,Feeling extremely happy!,0.7
+15,Blake,46,mood_swing,Feeling extremely happy!,0.7
+15,Blake,47,mood_swing,Feeling extremely happy!,0.7
+15,Blake,49,action,Searched for jobs - success!,0.8
+15,Blake,49,job_change,Found a job as worker!,1.0
+15,Blake,49,mood_swing,Feeling extremely happy!,0.7
+15,Blake,50,mood_swing,Feeling extremely happy!,0.7
+15,Blake,51,mood_swing,Feeling extremely happy!,0.7
+15,Blake,53,mood_swing,Feeling extremely happy!,0.7
+15,Blake,55,action,Searched for jobs - success!,0.8
+15,Blake,55,job_change,Found a job as worker!,1.0
+15,Blake,55,mood_swing,Feeling extremely happy!,0.7
+15,Blake,56,mood_swing,Feeling extremely happy!,0.7
+15,Blake,57,mood_swing,Feeling extremely happy!,0.7
+15,Blake,58,mood_swing,Feeling extremely happy!,0.7
+15,Blake,59,mood_swing,Feeling extremely happy!,0.7
+15,Blake,60,mood_swing,Feeling extremely happy!,0.7
+15,Blake,61,mood_swing,Feeling extremely happy!,0.7
+15,Blake,62,mood_swing,Feeling extremely happy!,0.7
+15,Blake,63,action,Searched for jobs - success!,0.8
+15,Blake,63,job_change,Found a job as worker!,1.0
+15,Blake,63,mood_swing,Feeling extremely happy!,0.7
+15,Blake,64,mood_swing,Feeling extremely happy!,0.7
+15,Blake,65,mood_swing,Feeling extremely happy!,0.7
+15,Blake,66,mood_swing,Feeling extremely happy!,0.7
+15,Blake,67,mood_swing,Feeling extremely happy!,0.7
+15,Blake,68,mood_swing,Feeling extremely happy!,0.7
+15,Blake,69,mood_swing,Feeling extremely happy!,0.7
+15,Blake,70,action,Searched for jobs - success!,0.8
+15,Blake,70,job_change,Found a job as worker!,1.0
+15,Blake,70,mood_swing,Feeling extremely happy!,0.7
+15,Blake,71,mood_swing,Feeling extremely happy!,0.7
+15,Blake,72,action,Searched for jobs - success!,0.8
+15,Blake,72,job_change,Found a job as worker!,1.0
+15,Blake,72,mood_swing,Feeling extremely happy!,0.7
+15,Blake,73,mood_swing,Feeling extremely happy!,0.7
+15,Blake,74,mood_swing,Feeling extremely happy!,0.7
+15,Blake,75,mood_swing,Feeling extremely happy!,0.7
+15,Blake,76,mood_swing,Feeling extremely happy!,0.7
+15,Blake,77,mood_swing,Feeling extremely happy!,0.7
+15,Blake,78,mood_swing,Feeling extremely happy!,0.7
+15,Blake,79,mood_swing,Feeling extremely happy!,0.7
+15,Blake,80,mood_swing,Feeling extremely happy!,0.7
+15,Blake,81,mood_swing,Feeling extremely happy!,0.7
+15,Blake,82,mood_swing,Feeling extremely happy!,0.7
+15,Blake,83,mood_swing,Feeling extremely happy!,0.7
+15,Blake,85,mood_swing,Feeling extremely happy!,0.7
+15,Blake,86,mood_swing,Feeling extremely happy!,0.7
+15,Blake,88,mood_swing,Feeling extremely happy!,0.7
+15,Blake,89,mood_swing,Feeling extremely happy!,0.7
+15,Blake,90,mood_swing,Feeling extremely happy!,0.7
+15,Blake,91,mood_swing,Feeling extremely happy!,0.7
+15,Blake,92,action,Searched for jobs - success!,0.8
+15,Blake,92,job_change,Found a job as worker!,1.0
+15,Blake,92,mood_swing,Feeling extremely happy!,0.7
+15,Blake,93,mood_swing,Feeling extremely happy!,0.7
+15,Blake,94,mood_swing,Feeling extremely happy!,0.7
+15,Blake,95,mood_swing,Feeling extremely happy!,0.7
+15,Blake,96,action,Searched for jobs - success!,0.8
+15,Blake,96,job_change,Found a job as worker!,1.0
+15,Blake,96,mood_swing,Feeling extremely happy!,0.7
+15,Blake,97,mood_swing,Feeling extremely happy!,0.7
+15,Blake,98,mood_swing,Feeling extremely happy!,0.7
+16,Kai,4,action,Searched for jobs - success!,0.8
+16,Kai,4,job_change,Found a job as worker!,1.0
+16,Kai,5,mood_swing,Feeling extremely happy!,0.7
+16,Kai,7,mood_swing,Feeling extremely happy!,0.7
+16,Kai,9,action,Searched for jobs - success!,0.8
+16,Kai,9,job_change,Found a job as worker!,1.0
+16,Kai,10,mood_swing,Feeling extremely happy!,0.7
+16,Kai,11,mood_swing,Feeling extremely happy!,0.7
+16,Kai,12,mood_swing,Feeling extremely happy!,0.7
+16,Kai,13,mood_swing,Feeling extremely happy!,0.7
+16,Kai,15,mood_swing,Feeling extremely happy!,0.7
+16,Kai,19,mood_swing,Feeling extremely happy!,0.7
+16,Kai,20,mood_swing,Feeling extremely happy!,0.7
+16,Kai,21,mood_swing,Feeling extremely happy!,0.7
+16,Kai,22,mood_swing,Feeling extremely happy!,0.7
+16,Kai,23,mood_swing,Feeling extremely happy!,0.7
+16,Kai,24,mood_swing,Feeling extremely happy!,0.7
+16,Kai,25,mood_swing,Feeling extremely happy!,0.7
+16,Kai,31,action,Searched for jobs - success!,0.8
+16,Kai,31,job_change,Found a job as worker!,1.0
+16,Kai,35,action,Searched for jobs - success!,0.8
+16,Kai,35,job_change,Found a job as worker!,1.0
+16,Kai,39,mood_swing,Feeling extremely happy!,0.7
+16,Kai,40,mood_swing,Feeling extremely happy!,0.7
+16,Kai,41,mood_swing,Feeling extremely happy!,0.7
+16,Kai,42,mood_swing,Feeling extremely happy!,0.7
+16,Kai,52,action,Searched for jobs - success!,0.8
+16,Kai,52,job_change,Found a job as worker!,1.0
+16,Kai,52,mood_swing,Feeling extremely happy!,0.7
+16,Kai,53,mood_swing,Feeling extremely happy!,0.7
+16,Kai,54,mood_swing,Feeling extremely happy!,0.7
+16,Kai,56,mood_swing,Feeling extremely happy!,0.7
+16,Kai,59,mood_swing,Feeling extremely happy!,0.7
+16,Kai,60,mood_swing,Feeling extremely happy!,0.7
+16,Kai,61,mood_swing,Feeling extremely happy!,0.7
+16,Kai,62,mood_swing,Feeling extremely happy!,0.7
+16,Kai,63,mood_swing,Feeling extremely happy!,0.7
+16,Kai,64,action,Searched for jobs - success!,0.8
+16,Kai,64,job_change,Found a job as worker!,1.0
+16,Kai,64,mood_swing,Feeling extremely happy!,0.7
+16,Kai,65,mood_swing,Feeling extremely happy!,0.7
+16,Kai,66,mood_swing,Feeling extremely happy!,0.7
+16,Kai,67,mood_swing,Feeling extremely happy!,0.7
+16,Kai,68,mood_swing,Feeling extremely happy!,0.7
+16,Kai,69,action,Searched for jobs - success!,0.8
+16,Kai,69,job_change,Found a job as worker!,1.0
+16,Kai,69,mood_swing,Feeling extremely happy!,0.7
+16,Kai,70,mood_swing,Feeling extremely happy!,0.7
+16,Kai,71,mood_swing,Feeling extremely happy!,0.7
+16,Kai,72,mood_swing,Feeling extremely happy!,0.7
+16,Kai,73,action,Searched for jobs - success!,0.8
+16,Kai,73,job_change,Found a job as worker!,1.0
+16,Kai,73,mood_swing,Feeling extremely happy!,0.7
+16,Kai,74,mood_swing,Feeling extremely happy!,0.7
+16,Kai,75,mood_swing,Feeling extremely happy!,0.7
+16,Kai,76,mood_swing,Feeling extremely happy!,0.7
+16,Kai,77,mood_swing,Feeling extremely happy!,0.7
+16,Kai,78,mood_swing,Feeling extremely happy!,0.7
+16,Kai,79,action,Searched for jobs - success!,0.8
+16,Kai,79,job_change,Found a job as worker!,1.0
+16,Kai,79,mood_swing,Feeling extremely happy!,0.7
+16,Kai,80,mood_swing,Feeling extremely happy!,0.7
+16,Kai,81,mood_swing,Feeling extremely happy!,0.7
+16,Kai,87,action,Searched for jobs - success!,0.8
+16,Kai,87,job_change,Found a job as worker!,1.0
+16,Kai,90,mood_swing,Feeling extremely happy!,0.7
+16,Kai,92,mood_swing,Feeling extremely happy!,0.7
+16,Kai,93,mood_swing,Feeling extremely happy!,0.7
+16,Kai,94,mood_swing,Feeling extremely happy!,0.7
+16,Kai,95,mood_swing,Feeling extremely happy!,0.7
+16,Kai,96,mood_swing,Feeling extremely happy!,0.7
+16,Kai,97,action,Searched for jobs - success!,0.8
+16,Kai,97,job_change,Found a job as worker!,1.0
+16,Kai,97,mood_swing,Feeling extremely happy!,0.7
+16,Kai,98,mood_swing,Feeling extremely happy!,0.7
+16,Kai,99,mood_swing,Feeling extremely happy!,0.7
+16,Kai,100,mood_swing,Feeling extremely happy!,0.7
+17,Ava,1,action,Searched for jobs - success!,0.8
+17,Ava,1,job_change,Found a job as worker!,1.0
+17,Ava,4,mood_swing,Feeling extremely happy!,0.7
+17,Ava,5,mood_swing,Feeling extremely happy!,0.7
+17,Ava,6,mood_swing,Feeling extremely happy!,0.7
+17,Ava,10,mood_swing,Feeling extremely happy!,0.7
+17,Ava,12,mood_swing,Feeling extremely happy!,0.7
+17,Ava,13,mood_swing,Feeling extremely happy!,0.7
+17,Ava,14,action,Searched for jobs - success!,0.8
+17,Ava,14,job_change,Found a job as worker!,1.0
+17,Ava,14,mood_swing,Feeling extremely happy!,0.7
+17,Ava,15,mood_swing,Feeling extremely happy!,0.7
+17,Ava,16,mood_swing,Feeling extremely happy!,0.7
+17,Ava,17,mood_swing,Feeling extremely happy!,0.7
+17,Ava,18,mood_swing,Feeling extremely happy!,0.7
+17,Ava,19,action,Searched for jobs - success!,0.8
+17,Ava,19,job_change,Found a job as worker!,1.0
+17,Ava,19,mood_swing,Feeling extremely happy!,0.7
+17,Ava,20,mood_swing,Feeling extremely happy!,0.7
+17,Ava,21,mood_swing,Feeling extremely happy!,0.7
+17,Ava,22,mood_swing,Feeling extremely happy!,0.7
+17,Ava,23,mood_swing,Feeling extremely happy!,0.7
+17,Ava,24,mood_swing,Feeling extremely happy!,0.7
+17,Ava,25,mood_swing,Feeling extremely happy!,0.7
+17,Ava,26,action,Searched for jobs - success!,0.8
+17,Ava,26,job_change,Found a job as worker!,1.0
+17,Ava,26,mood_swing,Feeling extremely happy!,0.7
+17,Ava,27,mood_swing,Feeling extremely happy!,0.7
+17,Ava,28,mood_swing,Feeling extremely happy!,0.7
+17,Ava,29,mood_swing,Feeling extremely happy!,0.7
+17,Ava,30,mood_swing,Feeling extremely happy!,0.7
+17,Ava,31,mood_swing,Feeling extremely happy!,0.7
+17,Ava,32,mood_swing,Feeling extremely happy!,0.7
+17,Ava,33,mood_swing,Feeling extremely happy!,0.7
+17,Ava,34,mood_swing,Feeling extremely happy!,0.7
+17,Ava,35,mood_swing,Feeling extremely happy!,0.7
+17,Ava,36,mood_swing,Feeling extremely happy!,0.7
+17,Ava,37,mood_swing,Feeling extremely happy!,0.7
+17,Ava,39,mood_swing,Feeling extremely happy!,0.7
+17,Ava,40,mood_swing,Feeling extremely happy!,0.7
+17,Ava,41,action,Searched for jobs - success!,0.8
+17,Ava,41,job_change,Found a job as worker!,1.0
+17,Ava,41,mood_swing,Feeling extremely happy!,0.7
+17,Ava,42,mood_swing,Feeling extremely happy!,0.7
+17,Ava,43,mood_swing,Feeling extremely happy!,0.7
+17,Ava,44,mood_swing,Feeling extremely happy!,0.7
+17,Ava,45,mood_swing,Feeling extremely happy!,0.7
+17,Ava,46,mood_swing,Feeling extremely happy!,0.7
+17,Ava,48,action,Searched for jobs - success!,0.8
+17,Ava,48,job_change,Found a job as worker!,1.0
+17,Ava,48,mood_swing,Feeling extremely happy!,0.7
+17,Ava,49,mood_swing,Feeling extremely happy!,0.7
+17,Ava,50,mood_swing,Feeling extremely happy!,0.7
+17,Ava,51,mood_swing,Feeling extremely happy!,0.7
+17,Ava,59,mood_swing,Feeling extremely happy!,0.7
+17,Ava,60,action,Searched for jobs - success!,0.8
+17,Ava,60,job_change,Found a job as worker!,1.0
+17,Ava,60,mood_swing,Feeling extremely happy!,0.7
+17,Ava,61,mood_swing,Feeling extremely happy!,0.7
+17,Ava,63,mood_swing,Feeling extremely happy!,0.7
+17,Ava,64,mood_swing,Feeling extremely happy!,0.7
+17,Ava,65,mood_swing,Feeling extremely happy!,0.7
+17,Ava,66,mood_swing,Feeling extremely happy!,0.7
+17,Ava,67,mood_swing,Feeling extremely happy!,0.7
+17,Ava,68,mood_swing,Feeling extremely happy!,0.7
+17,Ava,69,mood_swing,Feeling extremely happy!,0.7
+17,Ava,70,mood_swing,Feeling extremely happy!,0.7
+17,Ava,71,action,Searched for jobs - success!,0.8
+17,Ava,71,job_change,Found a job as worker!,1.0
+17,Ava,71,mood_swing,Feeling extremely happy!,0.7
+17,Ava,72,mood_swing,Feeling extremely happy!,0.7
+17,Ava,73,mood_swing,Feeling extremely happy!,0.7
+17,Ava,74,mood_swing,Feeling extremely happy!,0.7
+17,Ava,75,mood_swing,Feeling extremely happy!,0.7
+17,Ava,76,mood_swing,Feeling extremely happy!,0.7
+17,Ava,77,mood_swing,Feeling extremely happy!,0.7
+17,Ava,78,mood_swing,Feeling extremely happy!,0.7
+17,Ava,79,mood_swing,Feeling extremely happy!,0.7
+17,Ava,80,mood_swing,Feeling extremely happy!,0.7
+17,Ava,81,mood_swing,Feeling extremely happy!,0.7
+17,Ava,82,mood_swing,Feeling extremely happy!,0.7
+17,Ava,83,action,Searched for jobs - success!,0.8
+17,Ava,83,job_change,Found a job as worker!,1.0
+17,Ava,83,mood_swing,Feeling extremely happy!,0.7
+17,Ava,84,mood_swing,Feeling extremely happy!,0.7
+17,Ava,85,mood_swing,Feeling extremely happy!,0.7
+17,Ava,86,mood_swing,Feeling extremely happy!,0.7
+17,Ava,87,mood_swing,Feeling extremely happy!,0.7
+17,Ava,88,mood_swing,Feeling extremely happy!,0.7
+17,Ava,92,mood_swing,Feeling extremely happy!,0.7
+17,Ava,93,mood_swing,Feeling extremely happy!,0.7
+17,Ava,94,mood_swing,Feeling extremely happy!,0.7
+17,Ava,95,action,Searched for jobs - success!,0.8
+17,Ava,95,job_change,Found a job as worker!,1.0
+17,Ava,95,mood_swing,Feeling extremely happy!,0.7
+17,Ava,96,mood_swing,Feeling extremely happy!,0.7
+17,Ava,97,mood_swing,Feeling extremely happy!,0.7
+17,Ava,98,mood_swing,Feeling extremely happy!,0.7
+17,Ava,99,mood_swing,Feeling extremely happy!,0.7
+17,Ava,100,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,7,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,9,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,13,action,Searched for jobs - success!,0.8
+18,Marcus,13,job_change,Found a job as worker!,1.0
+18,Marcus,22,action,Searched for jobs - success!,0.8
+18,Marcus,22,job_change,Found a job as worker!,1.0
+18,Marcus,27,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,28,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,29,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,30,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,31,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,32,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,33,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,36,action,Searched for jobs - success!,0.8
+18,Marcus,36,job_change,Found a job as worker!,1.0
+18,Marcus,36,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,37,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,39,action,Searched for jobs - success!,0.8
+18,Marcus,39,job_change,Found a job as worker!,1.0
+18,Marcus,39,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,40,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,41,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,42,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,43,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,45,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,46,action,Searched for jobs - success!,0.8
+18,Marcus,46,job_change,Found a job as worker!,1.0
+18,Marcus,46,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,50,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,51,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,52,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,59,action,Searched for jobs - success!,0.8
+18,Marcus,59,job_change,Found a job as worker!,1.0
+18,Marcus,59,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,60,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,61,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,62,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,63,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,64,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,65,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,66,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,67,action,Searched for jobs - success!,0.8
+18,Marcus,67,job_change,Found a job as worker!,1.0
+18,Marcus,67,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,68,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,69,action,Searched for jobs - success!,0.8
+18,Marcus,69,job_change,Found a job as worker!,1.0
+18,Marcus,69,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,70,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,71,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,72,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,74,action,Searched for jobs - success!,0.8
+18,Marcus,74,job_change,Found a job as worker!,1.0
+18,Marcus,76,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,80,action,Searched for jobs - success!,0.8
+18,Marcus,80,job_change,Found a job as worker!,1.0
+18,Marcus,80,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,81,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,82,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,84,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,87,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,88,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,90,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,91,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,92,action,Searched for jobs - success!,0.8
+18,Marcus,92,job_change,Found a job as worker!,1.0
+18,Marcus,92,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,93,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,94,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,95,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,96,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,98,mood_swing,Feeling extremely happy!,0.7
+18,Marcus,99,mood_swing,Feeling extremely happy!,0.7
+19,Indigo,17,action,Searched for jobs - success!,0.8
+19,Indigo,17,job_change,Found a job as worker!,1.0
+19,Indigo,32,action,Searched for jobs - success!,0.8
+19,Indigo,32,job_change,Found a job as worker!,1.0
+19,Indigo,38,action,Searched for jobs - success!,0.8
+19,Indigo,38,job_change,Found a job as worker!,1.0
+19,Indigo,43,action,Searched for jobs - success!,0.8
+19,Indigo,43,job_change,Found a job as worker!,1.0
+19,Indigo,49,action,Searched for jobs - success!,0.8
+19,Indigo,49,job_change,Found a job as worker!,1.0
+19,Indigo,58,action,Searched for jobs - success!,0.8
+19,Indigo,58,job_change,Found a job as worker!,1.0
+19,Indigo,68,action,Searched for jobs - success!,0.8
+19,Indigo,68,job_change,Found a job as worker!,1.0
+19,Indigo,75,action,Searched for jobs - success!,0.8
+19,Indigo,75,job_change,Found a job as worker!,1.0
+19,Indigo,83,mood_swing,Feeling extremely happy!,0.7
+19,Indigo,84,mood_swing,Feeling extremely happy!,0.7
+19,Indigo,86,mood_swing,Feeling extremely happy!,0.7
+19,Indigo,88,mood_swing,Feeling extremely happy!,0.7
+19,Indigo,98,mood_swing,Feeling extremely happy!,0.7
+19,Indigo,99,mood_swing,Feeling extremely happy!,0.7
+19,Indigo,100,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,8,action,Searched for jobs - success!,0.8
+20,Jordan,8,job_change,Found a job as worker!,1.0
+20,Jordan,11,action,Searched for jobs - success!,0.8
+20,Jordan,11,job_change,Found a job as worker!,1.0
+20,Jordan,19,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,24,action,Searched for jobs - success!,0.8
+20,Jordan,24,job_change,Found a job as worker!,1.0
+20,Jordan,29,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,31,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,32,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,34,action,Searched for jobs - success!,0.8
+20,Jordan,34,job_change,Found a job as worker!,1.0
+20,Jordan,34,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,35,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,36,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,37,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,38,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,39,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,40,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,41,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,42,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,43,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,44,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,45,action,Searched for jobs - success!,0.8
+20,Jordan,45,job_change,Found a job as worker!,1.0
+20,Jordan,45,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,46,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,47,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,48,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,50,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,51,action,Searched for jobs - success!,0.8
+20,Jordan,51,job_change,Found a job as worker!,1.0
+20,Jordan,51,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,52,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,53,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,54,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,55,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,57,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,58,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,60,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,61,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,62,action,Searched for jobs - success!,0.8
+20,Jordan,62,job_change,Found a job as worker!,1.0
+20,Jordan,62,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,63,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,64,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,65,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,66,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,67,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,68,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,69,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,71,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,73,action,Searched for jobs - success!,0.8
+20,Jordan,73,job_change,Found a job as worker!,1.0
+20,Jordan,74,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,75,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,76,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,77,action,Searched for jobs - success!,0.8
+20,Jordan,77,job_change,Found a job as worker!,1.0
+20,Jordan,77,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,78,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,79,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,80,action,Searched for jobs - success!,0.8
+20,Jordan,80,job_change,Found a job as worker!,1.0
+20,Jordan,80,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,81,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,82,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,83,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,84,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,85,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,86,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,87,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,88,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,89,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,90,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,91,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,93,action,Searched for jobs - success!,0.8
+20,Jordan,93,job_change,Found a job as worker!,1.0
+20,Jordan,93,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,94,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,95,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,96,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,97,mood_swing,Feeling extremely happy!,0.7
+20,Jordan,99,mood_swing,Feeling extremely happy!,0.7
+21,Logan,1,action,Searched for jobs - success!,0.8
+21,Logan,1,job_change,Found a job as worker!,1.0
+21,Logan,7,action,Searched for jobs - success!,0.8
+21,Logan,7,job_change,Found a job as worker!,1.0
+21,Logan,11,action,Searched for jobs - success!,0.8
+21,Logan,11,job_change,Found a job as worker!,1.0
+21,Logan,20,mood_swing,Feeling extremely happy!,0.7
+21,Logan,21,mood_swing,Feeling extremely happy!,0.7
+21,Logan,25,action,Searched for jobs - success!,0.8
+21,Logan,25,job_change,Found a job as worker!,1.0
+21,Logan,35,action,Searched for jobs - success!,0.8
+21,Logan,35,job_change,Found a job as worker!,1.0
+21,Logan,39,action,Searched for jobs - success!,0.8
+21,Logan,39,job_change,Found a job as worker!,1.0
+21,Logan,44,action,Searched for jobs - success!,0.8
+21,Logan,44,job_change,Found a job as worker!,1.0
+21,Logan,48,mood_swing,Feeling extremely happy!,0.7
+21,Logan,49,mood_swing,Feeling extremely happy!,0.7
+21,Logan,50,mood_swing,Feeling extremely happy!,0.7
+21,Logan,51,mood_swing,Feeling extremely happy!,0.7
+21,Logan,52,mood_swing,Feeling extremely happy!,0.7
+21,Logan,53,mood_swing,Feeling extremely happy!,0.7
+21,Logan,54,action,Searched for jobs - success!,0.8
+21,Logan,54,job_change,Found a job as worker!,1.0
+21,Logan,54,mood_swing,Feeling extremely happy!,0.7
+21,Logan,55,mood_swing,Feeling extremely happy!,0.7
+21,Logan,56,mood_swing,Feeling extremely happy!,0.7
+21,Logan,57,mood_swing,Feeling extremely happy!,0.7
+21,Logan,58,mood_swing,Feeling extremely happy!,0.7
+21,Logan,59,mood_swing,Feeling extremely happy!,0.7
+21,Logan,63,action,Searched for jobs - success!,0.8
+21,Logan,63,job_change,Found a job as worker!,1.0
+21,Logan,65,mood_swing,Feeling extremely happy!,0.7
+21,Logan,66,mood_swing,Feeling extremely happy!,0.7
+21,Logan,68,mood_swing,Feeling extremely happy!,0.7
+21,Logan,69,mood_swing,Feeling extremely happy!,0.7
+21,Logan,70,mood_swing,Feeling extremely happy!,0.7
+21,Logan,71,mood_swing,Feeling extremely happy!,0.7
+21,Logan,72,mood_swing,Feeling extremely happy!,0.7
+21,Logan,74,action,Searched for jobs - success!,0.8
+21,Logan,74,job_change,Found a job as worker!,1.0
+21,Logan,74,mood_swing,Feeling extremely happy!,0.7
+21,Logan,75,mood_swing,Feeling extremely happy!,0.7
+21,Logan,76,mood_swing,Feeling extremely happy!,0.7
+21,Logan,77,mood_swing,Feeling extremely happy!,0.7
+21,Logan,78,action,Searched for jobs - success!,0.8
+21,Logan,78,job_change,Found a job as worker!,1.0
+21,Logan,78,mood_swing,Feeling extremely happy!,0.7
+21,Logan,79,mood_swing,Feeling extremely happy!,0.7
+21,Logan,80,mood_swing,Feeling extremely happy!,0.7
+21,Logan,81,mood_swing,Feeling extremely happy!,0.7
+21,Logan,82,action,Searched for jobs - success!,0.8
+21,Logan,82,job_change,Found a job as worker!,1.0
+21,Logan,82,mood_swing,Feeling extremely happy!,0.7
+21,Logan,83,mood_swing,Feeling extremely happy!,0.7
+21,Logan,84,mood_swing,Feeling extremely happy!,0.7
+21,Logan,85,mood_swing,Feeling extremely happy!,0.7
+21,Logan,86,mood_swing,Feeling extremely happy!,0.7
+21,Logan,87,action,Searched for jobs - success!,0.8
+21,Logan,87,job_change,Found a job as worker!,1.0
+21,Logan,87,mood_swing,Feeling extremely happy!,0.7
+21,Logan,88,mood_swing,Feeling extremely happy!,0.7
+21,Logan,89,mood_swing,Feeling extremely happy!,0.7
+21,Logan,90,mood_swing,Feeling extremely happy!,0.7
+22,Mia,4,mood_swing,Feeling extremely happy!,0.7
+22,Mia,5,mood_swing,Feeling extremely happy!,0.7
+22,Mia,6,mood_swing,Feeling extremely happy!,0.7
+22,Mia,7,action,Searched for jobs - success!,0.8
+22,Mia,7,job_change,Found a job as worker!,1.0
+22,Mia,7,mood_swing,Feeling extremely happy!,0.7
+22,Mia,8,mood_swing,Feeling extremely happy!,0.7
+22,Mia,9,mood_swing,Feeling extremely happy!,0.7
+22,Mia,11,action,Searched for jobs - success!,0.8
+22,Mia,11,job_change,Found a job as worker!,1.0
+22,Mia,11,mood_swing,Feeling extremely happy!,0.7
+22,Mia,12,mood_swing,Feeling extremely happy!,0.7
+22,Mia,13,mood_swing,Feeling extremely happy!,0.7
+22,Mia,14,mood_swing,Feeling extremely happy!,0.7
+22,Mia,15,mood_swing,Feeling extremely happy!,0.7
+22,Mia,17,mood_swing,Feeling extremely happy!,0.7
+22,Mia,19,action,Searched for jobs - success!,0.8
+22,Mia,19,job_change,Found a job as worker!,1.0
+22,Mia,20,mood_swing,Feeling extremely happy!,0.7
+22,Mia,21,mood_swing,Feeling extremely happy!,0.7
+22,Mia,22,mood_swing,Feeling extremely happy!,0.7
+22,Mia,23,mood_swing,Feeling extremely happy!,0.7
+22,Mia,24,mood_swing,Feeling extremely happy!,0.7
+22,Mia,25,mood_swing,Feeling extremely happy!,0.7
+22,Mia,26,mood_swing,Feeling extremely happy!,0.7
+22,Mia,27,mood_swing,Feeling extremely happy!,0.7
+22,Mia,28,mood_swing,Feeling extremely happy!,0.7
+22,Mia,29,mood_swing,Feeling extremely happy!,0.7
+22,Mia,30,mood_swing,Feeling extremely happy!,0.7
+22,Mia,32,mood_swing,Feeling extremely happy!,0.7
+22,Mia,34,action,Searched for jobs - success!,0.8
+22,Mia,34,job_change,Found a job as worker!,1.0
+22,Mia,34,mood_swing,Feeling extremely happy!,0.7
+22,Mia,36,mood_swing,Feeling extremely happy!,0.7
+22,Mia,37,mood_swing,Feeling extremely happy!,0.7
+22,Mia,39,mood_swing,Feeling extremely happy!,0.7
+22,Mia,40,mood_swing,Feeling extremely happy!,0.7
+22,Mia,42,mood_swing,Feeling extremely happy!,0.7
+22,Mia,45,action,Searched for jobs - success!,0.8
+22,Mia,45,job_change,Found a job as worker!,1.0
+22,Mia,48,mood_swing,Feeling extremely happy!,0.7
+22,Mia,50,mood_swing,Feeling extremely happy!,0.7
+22,Mia,51,mood_swing,Feeling extremely happy!,0.7
+22,Mia,52,mood_swing,Feeling extremely happy!,0.7
+22,Mia,53,mood_swing,Feeling extremely happy!,0.7
+22,Mia,54,action,Searched for jobs - success!,0.8
+22,Mia,54,job_change,Found a job as worker!,1.0
+22,Mia,54,mood_swing,Feeling extremely happy!,0.7
+22,Mia,55,mood_swing,Feeling extremely happy!,0.7
+22,Mia,56,mood_swing,Feeling extremely happy!,0.7
+22,Mia,57,mood_swing,Feeling extremely happy!,0.7
+22,Mia,58,mood_swing,Feeling extremely happy!,0.7
+22,Mia,59,mood_swing,Feeling extremely happy!,0.7
+22,Mia,60,mood_swing,Feeling extremely happy!,0.7
+22,Mia,61,mood_swing,Feeling extremely happy!,0.7
+22,Mia,62,mood_swing,Feeling extremely happy!,0.7
+22,Mia,64,mood_swing,Feeling extremely happy!,0.7
+22,Mia,66,mood_swing,Feeling extremely happy!,0.7
+22,Mia,69,action,Searched for jobs - success!,0.8
+22,Mia,69,job_change,Found a job as worker!,1.0
+22,Mia,69,mood_swing,Feeling extremely happy!,0.7
+22,Mia,70,mood_swing,Feeling extremely happy!,0.7
+22,Mia,73,mood_swing,Feeling extremely happy!,0.7
+22,Mia,74,mood_swing,Feeling extremely happy!,0.7
+22,Mia,76,mood_swing,Feeling extremely happy!,0.7
+22,Mia,77,action,Searched for jobs - success!,0.8
+22,Mia,77,job_change,Found a job as worker!,1.0
+22,Mia,77,mood_swing,Feeling extremely happy!,0.7
+22,Mia,78,mood_swing,Feeling extremely happy!,0.7
+22,Mia,79,mood_swing,Feeling extremely happy!,0.7
+22,Mia,81,mood_swing,Feeling extremely happy!,0.7
+22,Mia,82,mood_swing,Feeling extremely happy!,0.7
+22,Mia,84,action,Searched for jobs - success!,0.8
+22,Mia,84,job_change,Found a job as worker!,1.0
+22,Mia,84,mood_swing,Feeling extremely happy!,0.7
+22,Mia,86,mood_swing,Feeling extremely happy!,0.7
+22,Mia,87,mood_swing,Feeling extremely happy!,0.7
+22,Mia,88,mood_swing,Feeling extremely happy!,0.7
+22,Mia,89,mood_swing,Feeling extremely happy!,0.7
+22,Mia,91,mood_swing,Feeling extremely happy!,0.7
+22,Mia,92,mood_swing,Feeling extremely happy!,0.7
+22,Mia,94,mood_swing,Feeling extremely happy!,0.7
+22,Mia,95,action,Searched for jobs - success!,0.8
+22,Mia,95,job_change,Found a job as worker!,1.0
+22,Mia,95,mood_swing,Feeling extremely happy!,0.7
+22,Mia,96,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,4,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,7,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,8,action,Searched for jobs - success!,0.8
+23,Rowan,8,job_change,Found a job as worker!,1.0
+23,Rowan,8,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,9,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,10,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,11,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,12,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,22,action,Searched for jobs - success!,0.8
+23,Rowan,22,job_change,Found a job as worker!,1.0
+23,Rowan,29,action,Searched for jobs - success!,0.8
+23,Rowan,29,job_change,Found a job as worker!,1.0
+23,Rowan,29,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,30,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,31,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,32,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,33,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,34,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,35,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,36,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,37,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,38,action,Searched for jobs - success!,0.8
+23,Rowan,38,job_change,Found a job as worker!,1.0
+23,Rowan,38,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,39,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,40,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,41,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,46,action,Searched for jobs - success!,0.8
+23,Rowan,46,job_change,Found a job as worker!,1.0
+23,Rowan,47,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,48,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,50,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,51,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,52,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,54,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,55,action,Searched for jobs - success!,0.8
+23,Rowan,55,job_change,Found a job as worker!,1.0
+23,Rowan,55,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,56,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,57,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,59,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,61,action,Searched for jobs - success!,0.8
+23,Rowan,61,job_change,Found a job as worker!,1.0
+23,Rowan,63,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,65,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,66,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,67,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,69,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,70,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,71,action,Searched for jobs - success!,0.8
+23,Rowan,71,job_change,Found a job as worker!,1.0
+23,Rowan,71,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,72,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,73,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,75,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,76,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,77,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,78,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,79,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,80,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,83,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,84,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,85,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,86,action,Searched for jobs - success!,0.8
+23,Rowan,86,job_change,Found a job as worker!,1.0
+23,Rowan,86,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,87,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,88,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,89,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,90,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,91,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,92,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,93,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,94,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,95,action,Searched for jobs - success!,0.8
+23,Rowan,95,job_change,Found a job as worker!,1.0
+23,Rowan,95,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,96,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,97,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,98,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,99,action,Searched for jobs - success!,0.8
+23,Rowan,99,job_change,Found a job as worker!,1.0
+23,Rowan,99,mood_swing,Feeling extremely happy!,0.7
+23,Rowan,100,mood_swing,Feeling extremely happy!,0.7
+24,Nico,5,action,Searched for jobs - success!,0.8
+24,Nico,5,job_change,Found a job as worker!,1.0
+24,Nico,5,mood_swing,Feeling extremely happy!,0.7
+24,Nico,6,mood_swing,Feeling extremely happy!,0.7
+24,Nico,8,mood_swing,Feeling extremely happy!,0.7
+24,Nico,9,mood_swing,Feeling extremely happy!,0.7
+24,Nico,15,action,Searched for jobs - success!,0.8
+24,Nico,15,job_change,Found a job as worker!,1.0
+24,Nico,20,mood_swing,Feeling extremely happy!,0.7
+24,Nico,21,action,Searched for jobs - success!,0.8
+24,Nico,21,job_change,Found a job as worker!,1.0
+24,Nico,21,mood_swing,Feeling extremely happy!,0.7
+24,Nico,22,mood_swing,Feeling extremely happy!,0.7
+24,Nico,23,mood_swing,Feeling extremely happy!,0.7
+24,Nico,24,mood_swing,Feeling extremely happy!,0.7
+24,Nico,25,mood_swing,Feeling extremely happy!,0.7
+24,Nico,26,mood_swing,Feeling extremely happy!,0.7
+24,Nico,27,mood_swing,Feeling extremely happy!,0.7
+24,Nico,34,action,Searched for jobs - success!,0.8
+24,Nico,34,job_change,Found a job as worker!,1.0
+24,Nico,34,mood_swing,Feeling extremely happy!,0.7
+24,Nico,35,mood_swing,Feeling extremely happy!,0.7
+24,Nico,36,mood_swing,Feeling extremely happy!,0.7
+24,Nico,37,mood_swing,Feeling extremely happy!,0.7
+24,Nico,38,mood_swing,Feeling extremely happy!,0.7
+24,Nico,39,mood_swing,Feeling extremely happy!,0.7
+24,Nico,40,mood_swing,Feeling extremely happy!,0.7
+24,Nico,41,mood_swing,Feeling extremely happy!,0.7
+24,Nico,42,mood_swing,Feeling extremely happy!,0.7
+24,Nico,43,mood_swing,Feeling extremely happy!,0.7
+24,Nico,44,mood_swing,Feeling extremely happy!,0.7
+24,Nico,45,mood_swing,Feeling extremely happy!,0.7
+24,Nico,46,mood_swing,Feeling extremely happy!,0.7
+24,Nico,47,mood_swing,Feeling extremely happy!,0.7
+24,Nico,48,mood_swing,Feeling extremely happy!,0.7
+24,Nico,49,mood_swing,Feeling extremely happy!,0.7
+24,Nico,50,action,Searched for jobs - success!,0.8
+24,Nico,50,job_change,Found a job as worker!,1.0
+24,Nico,50,mood_swing,Feeling extremely happy!,0.7
+24,Nico,51,mood_swing,Feeling extremely happy!,0.7
+24,Nico,52,mood_swing,Feeling extremely happy!,0.7
+24,Nico,57,action,Searched for jobs - success!,0.8
+24,Nico,57,job_change,Found a job as worker!,1.0
+24,Nico,60,mood_swing,Feeling extremely happy!,0.7
+24,Nico,62,mood_swing,Feeling extremely happy!,0.7
+24,Nico,63,mood_swing,Feeling extremely happy!,0.7
+24,Nico,64,mood_swing,Feeling extremely happy!,0.7
+24,Nico,65,mood_swing,Feeling extremely happy!,0.7
+24,Nico,66,mood_swing,Feeling extremely happy!,0.7
+24,Nico,67,mood_swing,Feeling extremely happy!,0.7
+24,Nico,68,mood_swing,Feeling extremely happy!,0.7
+24,Nico,69,mood_swing,Feeling extremely happy!,0.7
+24,Nico,72,action,Searched for jobs - success!,0.8
+24,Nico,72,job_change,Found a job as worker!,1.0
+24,Nico,74,mood_swing,Feeling extremely happy!,0.7
+24,Nico,75,mood_swing,Feeling extremely happy!,0.7
+24,Nico,76,mood_swing,Feeling extremely happy!,0.7
+24,Nico,77,mood_swing,Feeling extremely happy!,0.7
+24,Nico,78,mood_swing,Feeling extremely happy!,0.7
+24,Nico,79,action,Searched for jobs - success!,0.8
+24,Nico,79,job_change,Found a job as worker!,1.0
+24,Nico,79,mood_swing,Feeling extremely happy!,0.7
+24,Nico,80,mood_swing,Feeling extremely happy!,0.7
+24,Nico,81,mood_swing,Feeling extremely happy!,0.7
+24,Nico,82,mood_swing,Feeling extremely happy!,0.7
+24,Nico,83,mood_swing,Feeling extremely happy!,0.7
+24,Nico,84,mood_swing,Feeling extremely happy!,0.7
+24,Nico,85,mood_swing,Feeling extremely happy!,0.7
+24,Nico,86,mood_swing,Feeling extremely happy!,0.7
+24,Nico,87,action,Searched for jobs - success!,0.8
+24,Nico,87,job_change,Found a job as worker!,1.0
+24,Nico,87,mood_swing,Feeling extremely happy!,0.7
+24,Nico,88,mood_swing,Feeling extremely happy!,0.7
+24,Nico,89,mood_swing,Feeling extremely happy!,0.7
+24,Nico,90,mood_swing,Feeling extremely happy!,0.7
+24,Nico,91,action,Searched for jobs - success!,0.8
+24,Nico,91,job_change,Found a job as worker!,1.0
+24,Nico,91,mood_swing,Feeling extremely happy!,0.7
+24,Nico,92,mood_swing,Feeling extremely happy!,0.7
+24,Nico,93,action,Searched for jobs - success!,0.8
+24,Nico,93,job_change,Found a job as worker!,1.0
+24,Nico,93,mood_swing,Feeling extremely happy!,0.7
+24,Nico,94,mood_swing,Feeling extremely happy!,0.7
+24,Nico,95,mood_swing,Feeling extremely happy!,0.7
+24,Nico,97,mood_swing,Feeling extremely happy!,0.7
+24,Nico,98,mood_swing,Feeling extremely happy!,0.7
+24,Nico,100,mood_swing,Feeling extremely happy!,0.7
+25,Ava,1,action,Searched for jobs - success!,0.8
+25,Ava,1,job_change,Found a job as worker!,1.0
+25,Ava,5,mood_swing,Feeling extremely happy!,0.7
+25,Ava,6,action,Searched for jobs - success!,0.8
+25,Ava,6,job_change,Found a job as worker!,1.0
+25,Ava,6,mood_swing,Feeling extremely happy!,0.7
+25,Ava,7,mood_swing,Feeling extremely happy!,0.7
+25,Ava,9,mood_swing,Feeling extremely happy!,0.7
+25,Ava,10,mood_swing,Feeling extremely happy!,0.7
+25,Ava,11,mood_swing,Feeling extremely happy!,0.7
+25,Ava,15,mood_swing,Feeling extremely happy!,0.7
+25,Ava,16,mood_swing,Feeling extremely happy!,0.7
+25,Ava,17,mood_swing,Feeling extremely happy!,0.7
+25,Ava,26,action,Searched for jobs - success!,0.8
+25,Ava,26,job_change,Found a job as worker!,1.0
+25,Ava,29,action,Searched for jobs - success!,0.8
+25,Ava,29,job_change,Found a job as worker!,1.0
+25,Ava,39,action,Searched for jobs - success!,0.8
+25,Ava,39,job_change,Found a job as worker!,1.0
+25,Ava,39,mood_swing,Feeling extremely happy!,0.7
+25,Ava,40,mood_swing,Feeling extremely happy!,0.7
+25,Ava,41,mood_swing,Feeling extremely happy!,0.7
+25,Ava,42,mood_swing,Feeling extremely happy!,0.7
+25,Ava,44,mood_swing,Feeling extremely happy!,0.7
+25,Ava,57,action,Searched for jobs - success!,0.8
+25,Ava,57,job_change,Found a job as worker!,1.0
+25,Ava,61,mood_swing,Feeling extremely happy!,0.7
+25,Ava,62,mood_swing,Feeling extremely happy!,0.7
+25,Ava,63,mood_swing,Feeling extremely happy!,0.7
+25,Ava,64,mood_swing,Feeling extremely happy!,0.7
+25,Ava,68,mood_swing,Feeling extremely happy!,0.7
+25,Ava,69,mood_swing,Feeling extremely happy!,0.7
+25,Ava,70,mood_swing,Feeling extremely happy!,0.7
+25,Ava,71,mood_swing,Feeling extremely happy!,0.7
+25,Ava,72,mood_swing,Feeling extremely happy!,0.7
+25,Ava,73,action,Searched for jobs - success!,0.8
+25,Ava,73,job_change,Found a job as worker!,1.0
+25,Ava,73,mood_swing,Feeling extremely happy!,0.7
+25,Ava,74,mood_swing,Feeling extremely happy!,0.7
+25,Ava,78,mood_swing,Feeling extremely happy!,0.7
+25,Ava,79,mood_swing,Feeling extremely happy!,0.7
+25,Ava,80,mood_swing,Feeling extremely happy!,0.7
+25,Ava,82,mood_swing,Feeling extremely happy!,0.7
+25,Ava,83,mood_swing,Feeling extremely happy!,0.7
+25,Ava,84,mood_swing,Feeling extremely happy!,0.7
+25,Ava,86,action,Searched for jobs - success!,0.8
+25,Ava,86,job_change,Found a job as worker!,1.0
+25,Ava,86,mood_swing,Feeling extremely happy!,0.7
+25,Ava,89,mood_swing,Feeling extremely happy!,0.7
+25,Ava,90,mood_swing,Feeling extremely happy!,0.7
+25,Ava,91,mood_swing,Feeling extremely happy!,0.7
+25,Ava,93,mood_swing,Feeling extremely happy!,0.7
+25,Ava,94,mood_swing,Feeling extremely happy!,0.7
+25,Ava,95,mood_swing,Feeling extremely happy!,0.7
+25,Ava,96,mood_swing,Feeling extremely happy!,0.7
+25,Ava,98,mood_swing,Feeling extremely happy!,0.7
+25,Ava,100,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,5,action,Searched for jobs - success!,0.8
+26,Benjamin,5,job_change,Found a job as worker!,1.0
+26,Benjamin,12,action,Searched for jobs - success!,0.8
+26,Benjamin,12,job_change,Found a job as worker!,1.0
+26,Benjamin,14,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,16,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,17,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,19,action,Searched for jobs - success!,0.8
+26,Benjamin,19,job_change,Found a job as worker!,1.0
+26,Benjamin,19,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,22,action,Searched for jobs - success!,0.8
+26,Benjamin,22,job_change,Found a job as worker!,1.0
+26,Benjamin,22,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,23,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,24,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,25,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,26,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,27,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,28,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,29,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,30,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,32,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,33,action,Searched for jobs - success!,0.8
+26,Benjamin,33,job_change,Found a job as worker!,1.0
+26,Benjamin,33,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,34,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,35,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,36,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,37,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,41,action,Searched for jobs - success!,0.8
+26,Benjamin,41,job_change,Found a job as worker!,1.0
+26,Benjamin,41,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,42,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,43,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,44,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,45,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,46,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,47,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,48,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,49,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,50,action,Searched for jobs - success!,0.8
+26,Benjamin,50,job_change,Found a job as worker!,1.0
+26,Benjamin,50,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,51,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,52,action,Searched for jobs - success!,0.8
+26,Benjamin,52,job_change,Found a job as worker!,1.0
+26,Benjamin,52,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,53,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,54,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,56,action,Searched for jobs - success!,0.8
+26,Benjamin,56,job_change,Found a job as worker!,1.0
+26,Benjamin,60,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,61,action,Searched for jobs - success!,0.8
+26,Benjamin,61,job_change,Found a job as worker!,1.0
+26,Benjamin,61,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,62,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,63,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,64,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,65,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,67,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,68,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,69,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,71,action,Searched for jobs - success!,0.8
+26,Benjamin,71,job_change,Found a job as worker!,1.0
+26,Benjamin,71,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,72,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,73,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,74,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,75,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,76,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,77,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,78,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,79,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,86,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,91,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,92,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,93,action,Searched for jobs - success!,0.8
+26,Benjamin,93,job_change,Found a job as worker!,1.0
+26,Benjamin,93,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,94,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,95,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,99,mood_swing,Feeling extremely happy!,0.7
+26,Benjamin,100,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,1,action,Searched for jobs - success!,0.8
+27,Phoenix,1,job_change,Found a job as worker!,1.0
+27,Phoenix,17,action,Searched for jobs - success!,0.8
+27,Phoenix,17,job_change,Found a job as worker!,1.0
+27,Phoenix,22,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,23,action,Searched for jobs - success!,0.8
+27,Phoenix,23,job_change,Found a job as worker!,1.0
+27,Phoenix,23,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,24,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,25,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,26,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,27,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,28,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,31,action,Searched for jobs - success!,0.8
+27,Phoenix,31,job_change,Found a job as worker!,1.0
+27,Phoenix,36,action,Searched for jobs - success!,0.8
+27,Phoenix,36,job_change,Found a job as worker!,1.0
+27,Phoenix,38,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,39,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,40,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,41,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,42,action,Searched for jobs - success!,0.8
+27,Phoenix,42,job_change,Found a job as worker!,1.0
+27,Phoenix,42,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,43,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,45,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,46,action,Searched for jobs - success!,0.8
+27,Phoenix,46,job_change,Found a job as worker!,1.0
+27,Phoenix,46,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,47,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,48,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,49,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,50,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,51,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,52,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,53,action,Searched for jobs - success!,0.8
+27,Phoenix,53,job_change,Found a job as worker!,1.0
+27,Phoenix,53,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,54,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,55,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,56,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,57,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,58,action,Searched for jobs - success!,0.8
+27,Phoenix,58,job_change,Found a job as worker!,1.0
+27,Phoenix,58,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,59,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,61,action,Searched for jobs - success!,0.8
+27,Phoenix,61,job_change,Found a job as worker!,1.0
+27,Phoenix,61,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,62,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,64,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,65,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,66,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,67,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,68,action,Searched for jobs - success!,0.8
+27,Phoenix,68,job_change,Found a job as worker!,1.0
+27,Phoenix,68,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,69,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,70,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,71,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,73,action,Searched for jobs - success!,0.8
+27,Phoenix,73,job_change,Found a job as worker!,1.0
+27,Phoenix,73,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,74,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,75,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,88,action,Searched for jobs - success!,0.8
+27,Phoenix,88,job_change,Found a job as worker!,1.0
+27,Phoenix,90,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,91,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,92,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,93,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,94,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,95,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,96,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,97,mood_swing,Feeling extremely happy!,0.7
+27,Phoenix,99,mood_swing,Feeling extremely happy!,0.7
+28,Gray,2,action,Searched for jobs - success!,0.8
+28,Gray,2,job_change,Found a job as worker!,1.0
+28,Gray,5,mood_swing,Feeling extremely happy!,0.7
+28,Gray,7,mood_swing,Feeling extremely happy!,0.7
+28,Gray,8,mood_swing,Feeling extremely happy!,0.7
+28,Gray,9,mood_swing,Feeling extremely happy!,0.7
+28,Gray,10,mood_swing,Feeling extremely happy!,0.7
+28,Gray,11,mood_swing,Feeling extremely happy!,0.7
+28,Gray,12,mood_swing,Feeling extremely happy!,0.7
+28,Gray,13,mood_swing,Feeling extremely happy!,0.7
+28,Gray,14,mood_swing,Feeling extremely happy!,0.7
+28,Gray,15,mood_swing,Feeling extremely happy!,0.7
+28,Gray,21,action,Searched for jobs - success!,0.8
+28,Gray,21,job_change,Found a job as worker!,1.0
+28,Gray,26,action,Searched for jobs - success!,0.8
+28,Gray,26,job_change,Found a job as worker!,1.0
+28,Gray,26,mood_swing,Feeling extremely happy!,0.7
+28,Gray,27,mood_swing,Feeling extremely happy!,0.7
+28,Gray,28,mood_swing,Feeling extremely happy!,0.7
+28,Gray,29,mood_swing,Feeling extremely happy!,0.7
+28,Gray,30,mood_swing,Feeling extremely happy!,0.7
+28,Gray,42,action,Searched for jobs - success!,0.8
+28,Gray,42,job_change,Found a job as worker!,1.0
+28,Gray,46,action,Searched for jobs - success!,0.8
+28,Gray,46,job_change,Found a job as worker!,1.0
+28,Gray,46,mood_swing,Feeling extremely happy!,0.7
+28,Gray,47,mood_swing,Feeling extremely happy!,0.7
+28,Gray,48,action,Searched for jobs - success!,0.8
+28,Gray,48,job_change,Found a job as worker!,1.0
+28,Gray,48,mood_swing,Feeling extremely happy!,0.7
+28,Gray,49,mood_swing,Feeling extremely happy!,0.7
+28,Gray,50,mood_swing,Feeling extremely happy!,0.7
+28,Gray,51,mood_swing,Feeling extremely happy!,0.7
+28,Gray,52,mood_swing,Feeling extremely happy!,0.7
+28,Gray,53,mood_swing,Feeling extremely happy!,0.7
+28,Gray,54,mood_swing,Feeling extremely happy!,0.7
+28,Gray,55,mood_swing,Feeling extremely happy!,0.7
+28,Gray,56,mood_swing,Feeling extremely happy!,0.7
+28,Gray,57,mood_swing,Feeling extremely happy!,0.7
+28,Gray,60,action,Searched for jobs - success!,0.8
+28,Gray,60,job_change,Found a job as worker!,1.0
+28,Gray,60,mood_swing,Feeling extremely happy!,0.7
+28,Gray,61,mood_swing,Feeling extremely happy!,0.7
+28,Gray,62,mood_swing,Feeling extremely happy!,0.7
+28,Gray,69,mood_swing,Feeling extremely happy!,0.7
+28,Gray,71,mood_swing,Feeling extremely happy!,0.7
+28,Gray,72,mood_swing,Feeling extremely happy!,0.7
+28,Gray,73,mood_swing,Feeling extremely happy!,0.7
+28,Gray,74,action,Searched for jobs - success!,0.8
+28,Gray,74,job_change,Found a job as worker!,1.0
+28,Gray,74,mood_swing,Feeling extremely happy!,0.7
+28,Gray,75,mood_swing,Feeling extremely happy!,0.7
+28,Gray,76,mood_swing,Feeling extremely happy!,0.7
+28,Gray,80,action,Searched for jobs - success!,0.8
+28,Gray,80,job_change,Found a job as worker!,1.0
+28,Gray,88,mood_swing,Feeling extremely happy!,0.7
+28,Gray,89,mood_swing,Feeling extremely happy!,0.7
+28,Gray,94,action,Searched for jobs - success!,0.8
+28,Gray,94,job_change,Found a job as worker!,1.0
+29,Rowan,2,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,3,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,5,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,6,action,Searched for jobs - success!,0.8
+29,Rowan,6,job_change,Found a job as worker!,1.0
+29,Rowan,6,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,7,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,8,action,Searched for jobs - success!,0.8
+29,Rowan,8,job_change,Found a job as worker!,1.0
+29,Rowan,8,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,9,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,10,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,12,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,13,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,14,action,Searched for jobs - success!,0.8
+29,Rowan,14,job_change,Found a job as worker!,1.0
+29,Rowan,14,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,15,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,16,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,17,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,18,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,20,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,21,action,Searched for jobs - success!,0.8
+29,Rowan,21,job_change,Found a job as worker!,1.0
+29,Rowan,21,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,22,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,23,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,24,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,26,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,27,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,29,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,30,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,32,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,38,action,Searched for jobs - success!,0.8
+29,Rowan,38,job_change,Found a job as worker!,1.0
+29,Rowan,39,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,44,action,Searched for jobs - success!,0.8
+29,Rowan,44,job_change,Found a job as worker!,1.0
+29,Rowan,46,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,47,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,48,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,49,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,51,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,52,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,53,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,56,action,Searched for jobs - success!,0.8
+29,Rowan,56,job_change,Found a job as worker!,1.0
+29,Rowan,57,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,59,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,63,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,64,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,65,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,67,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,68,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,69,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,70,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,71,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,72,action,Searched for jobs - success!,0.8
+29,Rowan,72,job_change,Found a job as worker!,1.0
+29,Rowan,72,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,73,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,74,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,75,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,76,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,77,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,78,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,79,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,80,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,81,action,Searched for jobs - success!,0.8
+29,Rowan,81,job_change,Found a job as worker!,1.0
+29,Rowan,81,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,82,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,83,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,84,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,85,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,86,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,87,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,88,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,89,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,90,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,92,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,94,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,95,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,96,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,97,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,98,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,99,mood_swing,Feeling extremely happy!,0.7
+29,Rowan,100,action,Searched for jobs - success!,0.8
+29,Rowan,100,job_change,Found a job as worker!,1.0
+29,Rowan,100,mood_swing,Feeling extremely happy!,0.7
+30,Emma,1,action,Searched for jobs - success!,0.8
+30,Emma,1,job_change,Found a job as worker!,1.0
+30,Emma,11,action,Searched for jobs - success!,0.8
+30,Emma,11,job_change,Found a job as worker!,1.0
+30,Emma,16,mood_swing,Feeling extremely happy!,0.7
+30,Emma,20,mood_swing,Feeling extremely happy!,0.7
+30,Emma,24,mood_swing,Feeling extremely happy!,0.7
+30,Emma,25,mood_swing,Feeling extremely happy!,0.7
+30,Emma,26,action,Searched for jobs - success!,0.8
+30,Emma,26,job_change,Found a job as worker!,1.0
+30,Emma,26,mood_swing,Feeling extremely happy!,0.7
+30,Emma,27,mood_swing,Feeling extremely happy!,0.7
+30,Emma,28,mood_swing,Feeling extremely happy!,0.7
+30,Emma,29,mood_swing,Feeling extremely happy!,0.7
+30,Emma,32,action,Searched for jobs - success!,0.8
+30,Emma,32,job_change,Found a job as worker!,1.0
+30,Emma,37,action,Searched for jobs - success!,0.8
+30,Emma,37,job_change,Found a job as worker!,1.0
+30,Emma,42,mood_swing,Feeling extremely happy!,0.7
+30,Emma,43,mood_swing,Feeling extremely happy!,0.7
+30,Emma,44,action,Searched for jobs - success!,0.8
+30,Emma,44,job_change,Found a job as worker!,1.0
+30,Emma,44,mood_swing,Feeling extremely happy!,0.7
+30,Emma,45,mood_swing,Feeling extremely happy!,0.7
+30,Emma,46,mood_swing,Feeling extremely happy!,0.7
+30,Emma,47,mood_swing,Feeling extremely happy!,0.7
+30,Emma,48,mood_swing,Feeling extremely happy!,0.7
+30,Emma,49,mood_swing,Feeling extremely happy!,0.7
+30,Emma,50,mood_swing,Feeling extremely happy!,0.7
+30,Emma,52,mood_swing,Feeling extremely happy!,0.7
+30,Emma,55,action,Searched for jobs - success!,0.8
+30,Emma,55,job_change,Found a job as worker!,1.0
+30,Emma,58,mood_swing,Feeling extremely happy!,0.7
+30,Emma,59,mood_swing,Feeling extremely happy!,0.7
+30,Emma,60,mood_swing,Feeling extremely happy!,0.7
+30,Emma,61,mood_swing,Feeling extremely happy!,0.7
+30,Emma,62,mood_swing,Feeling extremely happy!,0.7
+30,Emma,63,mood_swing,Feeling extremely happy!,0.7
+30,Emma,64,mood_swing,Feeling extremely happy!,0.7
+30,Emma,65,action,Searched for jobs - success!,0.8
+30,Emma,65,job_change,Found a job as worker!,1.0
+30,Emma,65,mood_swing,Feeling extremely happy!,0.7
+30,Emma,66,mood_swing,Feeling extremely happy!,0.7
+30,Emma,67,mood_swing,Feeling extremely happy!,0.7
+30,Emma,68,mood_swing,Feeling extremely happy!,0.7
+30,Emma,69,mood_swing,Feeling extremely happy!,0.7
+30,Emma,71,mood_swing,Feeling extremely happy!,0.7
+30,Emma,72,mood_swing,Feeling extremely happy!,0.7
+30,Emma,73,mood_swing,Feeling extremely happy!,0.7
+30,Emma,74,mood_swing,Feeling extremely happy!,0.7
+30,Emma,75,mood_swing,Feeling extremely happy!,0.7
+30,Emma,76,mood_swing,Feeling extremely happy!,0.7
+30,Emma,77,mood_swing,Feeling extremely happy!,0.7
+30,Emma,78,mood_swing,Feeling extremely happy!,0.7
+30,Emma,79,mood_swing,Feeling extremely happy!,0.7
+30,Emma,80,mood_swing,Feeling extremely happy!,0.7
+30,Emma,81,action,Searched for jobs - success!,0.8
+30,Emma,81,job_change,Found a job as worker!,1.0
+30,Emma,81,mood_swing,Feeling extremely happy!,0.7
+30,Emma,82,mood_swing,Feeling extremely happy!,0.7
+30,Emma,86,action,Searched for jobs - success!,0.8
+30,Emma,86,job_change,Found a job as worker!,1.0
+30,Emma,86,mood_swing,Feeling extremely happy!,0.7
+30,Emma,87,mood_swing,Feeling extremely happy!,0.7
+30,Emma,90,mood_swing,Feeling extremely happy!,0.7
+30,Emma,92,action,Searched for jobs - success!,0.8
+30,Emma,92,job_change,Found a job as worker!,1.0
+30,Emma,94,mood_swing,Feeling extremely happy!,0.7
+30,Emma,95,action,Searched for jobs - success!,0.8
+30,Emma,95,job_change,Found a job as worker!,1.0
+30,Emma,95,mood_swing,Feeling extremely happy!,0.7
+30,Emma,96,mood_swing,Feeling extremely happy!,0.7
+30,Emma,97,mood_swing,Feeling extremely happy!,0.7
+30,Emma,99,mood_swing,Feeling extremely happy!,0.7
+30,Emma,100,mood_swing,Feeling extremely happy!,0.7
+31,Parker,5,mood_swing,Feeling extremely happy!,0.7
+31,Parker,6,mood_swing,Feeling extremely happy!,0.7
+31,Parker,13,action,Searched for jobs - success!,0.8
+31,Parker,13,job_change,Found a job as worker!,1.0
+31,Parker,22,mood_swing,Feeling extremely happy!,0.7
+31,Parker,23,action,Searched for jobs - success!,0.8
+31,Parker,23,job_change,Found a job as worker!,1.0
+31,Parker,23,mood_swing,Feeling extremely happy!,0.7
+31,Parker,24,mood_swing,Feeling extremely happy!,0.7
+31,Parker,25,mood_swing,Feeling extremely happy!,0.7
+31,Parker,26,mood_swing,Feeling extremely happy!,0.7
+31,Parker,27,mood_swing,Feeling extremely happy!,0.7
+31,Parker,28,mood_swing,Feeling extremely happy!,0.7
+31,Parker,29,action,Searched for jobs - success!,0.8
+31,Parker,29,job_change,Found a job as worker!,1.0
+31,Parker,29,mood_swing,Feeling extremely happy!,0.7
+31,Parker,30,mood_swing,Feeling extremely happy!,0.7
+31,Parker,32,mood_swing,Feeling extremely happy!,0.7
+31,Parker,33,mood_swing,Feeling extremely happy!,0.7
+31,Parker,34,mood_swing,Feeling extremely happy!,0.7
+31,Parker,35,action,Searched for jobs - success!,0.8
+31,Parker,35,job_change,Found a job as worker!,1.0
+31,Parker,35,mood_swing,Feeling extremely happy!,0.7
+31,Parker,36,mood_swing,Feeling extremely happy!,0.7
+31,Parker,37,mood_swing,Feeling extremely happy!,0.7
+31,Parker,39,mood_swing,Feeling extremely happy!,0.7
+31,Parker,40,mood_swing,Feeling extremely happy!,0.7
+31,Parker,41,action,Searched for jobs - success!,0.8
+31,Parker,41,job_change,Found a job as worker!,1.0
+31,Parker,41,mood_swing,Feeling extremely happy!,0.7
+31,Parker,42,mood_swing,Feeling extremely happy!,0.7
+31,Parker,43,mood_swing,Feeling extremely happy!,0.7
+31,Parker,44,mood_swing,Feeling extremely happy!,0.7
+31,Parker,46,mood_swing,Feeling extremely happy!,0.7
+31,Parker,48,action,Searched for jobs - success!,0.8
+31,Parker,48,job_change,Found a job as worker!,1.0
+31,Parker,48,mood_swing,Feeling extremely happy!,0.7
+31,Parker,49,mood_swing,Feeling extremely happy!,0.7
+31,Parker,50,mood_swing,Feeling extremely happy!,0.7
+31,Parker,51,mood_swing,Feeling extremely happy!,0.7
+31,Parker,52,mood_swing,Feeling extremely happy!,0.7
+31,Parker,54,action,Searched for jobs - success!,0.8
+31,Parker,54,job_change,Found a job as worker!,1.0
+31,Parker,54,mood_swing,Feeling extremely happy!,0.7
+31,Parker,55,mood_swing,Feeling extremely happy!,0.7
+31,Parker,56,mood_swing,Feeling extremely happy!,0.7
+31,Parker,57,mood_swing,Feeling extremely happy!,0.7
+31,Parker,58,action,Searched for jobs - success!,0.8
+31,Parker,58,job_change,Found a job as worker!,1.0
+31,Parker,58,mood_swing,Feeling extremely happy!,0.7
+31,Parker,59,mood_swing,Feeling extremely happy!,0.7
+31,Parker,60,mood_swing,Feeling extremely happy!,0.7
+31,Parker,62,mood_swing,Feeling extremely happy!,0.7
+31,Parker,64,action,Searched for jobs - success!,0.8
+31,Parker,64,job_change,Found a job as worker!,1.0
+31,Parker,64,mood_swing,Feeling extremely happy!,0.7
+31,Parker,65,mood_swing,Feeling extremely happy!,0.7
+31,Parker,66,mood_swing,Feeling extremely happy!,0.7
+31,Parker,67,action,Searched for jobs - success!,0.8
+31,Parker,67,job_change,Found a job as worker!,1.0
+31,Parker,67,mood_swing,Feeling extremely happy!,0.7
+31,Parker,68,mood_swing,Feeling extremely happy!,0.7
+31,Parker,69,mood_swing,Feeling extremely happy!,0.7
+31,Parker,71,action,Searched for jobs - success!,0.8
+31,Parker,71,job_change,Found a job as worker!,1.0
+31,Parker,71,mood_swing,Feeling extremely happy!,0.7
+31,Parker,73,mood_swing,Feeling extremely happy!,0.7
+31,Parker,74,mood_swing,Feeling extremely happy!,0.7
+31,Parker,75,mood_swing,Feeling extremely happy!,0.7
+31,Parker,76,mood_swing,Feeling extremely happy!,0.7
+31,Parker,77,mood_swing,Feeling extremely happy!,0.7
+31,Parker,81,mood_swing,Feeling extremely happy!,0.7
+31,Parker,90,mood_swing,Feeling extremely happy!,0.7
+31,Parker,94,action,Searched for jobs - success!,0.8
+31,Parker,94,job_change,Found a job as worker!,1.0
+31,Parker,97,mood_swing,Feeling extremely happy!,0.7
+31,Parker,98,action,Searched for jobs - success!,0.8
+31,Parker,98,job_change,Found a job as worker!,1.0
+31,Parker,98,mood_swing,Feeling extremely happy!,0.7
+31,Parker,99,mood_swing,Feeling extremely happy!,0.7
+31,Parker,100,mood_swing,Feeling extremely happy!,0.7
+32,Blake,5,action,Searched for jobs - success!,0.8
+32,Blake,5,job_change,Found a job as worker!,1.0
+32,Blake,12,mood_swing,Feeling extremely happy!,0.7
+32,Blake,15,action,Searched for jobs - success!,0.8
+32,Blake,15,job_change,Found a job as worker!,1.0
+32,Blake,17,mood_swing,Feeling extremely happy!,0.7
+32,Blake,18,mood_swing,Feeling extremely happy!,0.7
+32,Blake,19,mood_swing,Feeling extremely happy!,0.7
+32,Blake,20,mood_swing,Feeling extremely happy!,0.7
+32,Blake,22,mood_swing,Feeling extremely happy!,0.7
+32,Blake,23,mood_swing,Feeling extremely happy!,0.7
+32,Blake,24,mood_swing,Feeling extremely happy!,0.7
+32,Blake,26,mood_swing,Feeling extremely happy!,0.7
+32,Blake,27,mood_swing,Feeling extremely happy!,0.7
+32,Blake,28,action,Searched for jobs - success!,0.8
+32,Blake,28,job_change,Found a job as worker!,1.0
+32,Blake,28,mood_swing,Feeling extremely happy!,0.7
+32,Blake,29,mood_swing,Feeling extremely happy!,0.7
+32,Blake,30,mood_swing,Feeling extremely happy!,0.7
+32,Blake,32,mood_swing,Feeling extremely happy!,0.7
+32,Blake,33,action,Searched for jobs - success!,0.8
+32,Blake,33,job_change,Found a job as worker!,1.0
+32,Blake,33,mood_swing,Feeling extremely happy!,0.7
+32,Blake,34,mood_swing,Feeling extremely happy!,0.7
+32,Blake,35,mood_swing,Feeling extremely happy!,0.7
+32,Blake,36,mood_swing,Feeling extremely happy!,0.7
+32,Blake,37,action,Searched for jobs - success!,0.8
+32,Blake,37,job_change,Found a job as worker!,1.0
+32,Blake,37,mood_swing,Feeling extremely happy!,0.7
+32,Blake,38,mood_swing,Feeling extremely happy!,0.7
+32,Blake,39,mood_swing,Feeling extremely happy!,0.7
+32,Blake,40,mood_swing,Feeling extremely happy!,0.7
+32,Blake,50,action,Searched for jobs - success!,0.8
+32,Blake,50,job_change,Found a job as worker!,1.0
+32,Blake,53,action,Searched for jobs - success!,0.8
+32,Blake,53,job_change,Found a job as worker!,1.0
+32,Blake,64,action,Searched for jobs - success!,0.8
+32,Blake,64,job_change,Found a job as worker!,1.0
+32,Blake,67,mood_swing,Feeling extremely happy!,0.7
+32,Blake,68,mood_swing,Feeling extremely happy!,0.7
+32,Blake,69,mood_swing,Feeling extremely happy!,0.7
+32,Blake,72,action,Searched for jobs - success!,0.8
+32,Blake,72,job_change,Found a job as worker!,1.0
+32,Blake,72,mood_swing,Feeling extremely happy!,0.7
+32,Blake,73,mood_swing,Feeling extremely happy!,0.7
+32,Blake,74,mood_swing,Feeling extremely happy!,0.7
+32,Blake,77,mood_swing,Feeling extremely happy!,0.7
+32,Blake,78,action,Searched for jobs - success!,0.8
+32,Blake,78,job_change,Found a job as worker!,1.0
+32,Blake,78,mood_swing,Feeling extremely happy!,0.7
+32,Blake,79,mood_swing,Feeling extremely happy!,0.7
+32,Blake,80,mood_swing,Feeling extremely happy!,0.7
+32,Blake,81,mood_swing,Feeling extremely happy!,0.7
+32,Blake,82,mood_swing,Feeling extremely happy!,0.7
+32,Blake,83,mood_swing,Feeling extremely happy!,0.7
+32,Blake,84,mood_swing,Feeling extremely happy!,0.7
+32,Blake,86,mood_swing,Feeling extremely happy!,0.7
+32,Blake,87,mood_swing,Feeling extremely happy!,0.7
+32,Blake,88,action,Searched for jobs - success!,0.8
+32,Blake,88,job_change,Found a job as worker!,1.0
+32,Blake,88,mood_swing,Feeling extremely happy!,0.7
+32,Blake,89,mood_swing,Feeling extremely happy!,0.7
+32,Blake,90,mood_swing,Feeling extremely happy!,0.7
+32,Blake,91,mood_swing,Feeling extremely happy!,0.7
+32,Blake,93,mood_swing,Feeling extremely happy!,0.7
+32,Blake,94,mood_swing,Feeling extremely happy!,0.7
+32,Blake,95,mood_swing,Feeling extremely happy!,0.7
+32,Blake,96,action,Searched for jobs - success!,0.8
+32,Blake,96,job_change,Found a job as worker!,1.0
+32,Blake,96,mood_swing,Feeling extremely happy!,0.7
+32,Blake,97,mood_swing,Feeling extremely happy!,0.7
+32,Blake,98,mood_swing,Feeling extremely happy!,0.7
+32,Blake,100,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,2,action,Searched for jobs - success!,0.8
+33,Charlotte,2,job_change,Found a job as worker!,1.0
+33,Charlotte,7,action,Searched for jobs - success!,0.8
+33,Charlotte,7,job_change,Found a job as worker!,1.0
+33,Charlotte,10,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,11,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,12,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,13,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,14,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,16,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,18,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,19,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,20,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,21,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,22,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,24,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,26,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,29,action,Searched for jobs - success!,0.8
+33,Charlotte,29,job_change,Found a job as worker!,1.0
+33,Charlotte,34,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,35,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,37,action,Searched for jobs - success!,0.8
+33,Charlotte,37,job_change,Found a job as worker!,1.0
+33,Charlotte,37,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,38,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,39,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,43,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,44,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,45,action,Searched for jobs - success!,0.8
+33,Charlotte,45,job_change,Found a job as worker!,1.0
+33,Charlotte,45,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,46,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,47,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,48,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,49,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,50,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,51,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,52,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,53,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,54,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,55,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,58,action,Searched for jobs - success!,0.8
+33,Charlotte,58,job_change,Found a job as worker!,1.0
+33,Charlotte,59,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,60,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,61,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,62,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,63,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,64,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,67,action,Searched for jobs - success!,0.8
+33,Charlotte,67,job_change,Found a job as worker!,1.0
+33,Charlotte,68,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,69,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,70,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,71,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,75,action,Searched for jobs - success!,0.8
+33,Charlotte,75,job_change,Found a job as worker!,1.0
+33,Charlotte,77,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,78,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,80,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,81,action,Searched for jobs - success!,0.8
+33,Charlotte,81,job_change,Found a job as worker!,1.0
+33,Charlotte,81,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,82,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,83,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,84,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,85,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,86,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,87,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,88,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,89,action,Searched for jobs - success!,0.8
+33,Charlotte,89,job_change,Found a job as worker!,1.0
+33,Charlotte,89,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,90,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,91,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,92,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,93,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,94,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,95,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,96,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,97,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,98,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,99,mood_swing,Feeling extremely happy!,0.7
+33,Charlotte,100,mood_swing,Feeling extremely happy!,0.7
+34,Elena,9,action,Searched for jobs - success!,0.8
+34,Elena,9,job_change,Found a job as worker!,1.0
+34,Elena,16,action,Searched for jobs - success!,0.8
+34,Elena,16,job_change,Found a job as worker!,1.0
+34,Elena,20,action,Searched for jobs - success!,0.8
+34,Elena,20,job_change,Found a job as worker!,1.0
+34,Elena,24,mood_swing,Feeling extremely happy!,0.7
+34,Elena,26,action,Searched for jobs - success!,0.8
+34,Elena,26,job_change,Found a job as worker!,1.0
+34,Elena,27,mood_swing,Feeling extremely happy!,0.7
+34,Elena,29,action,Searched for jobs - success!,0.8
+34,Elena,29,job_change,Found a job as worker!,1.0
+34,Elena,29,mood_swing,Feeling extremely happy!,0.7
+34,Elena,31,mood_swing,Feeling extremely happy!,0.7
+34,Elena,32,mood_swing,Feeling extremely happy!,0.7
+34,Elena,33,mood_swing,Feeling extremely happy!,0.7
+34,Elena,34,mood_swing,Feeling extremely happy!,0.7
+34,Elena,35,mood_swing,Feeling extremely happy!,0.7
+34,Elena,36,mood_swing,Feeling extremely happy!,0.7
+34,Elena,37,mood_swing,Feeling extremely happy!,0.7
+34,Elena,38,mood_swing,Feeling extremely happy!,0.7
+34,Elena,39,mood_swing,Feeling extremely happy!,0.7
+34,Elena,40,mood_swing,Feeling extremely happy!,0.7
+34,Elena,41,mood_swing,Feeling extremely happy!,0.7
+34,Elena,42,mood_swing,Feeling extremely happy!,0.7
+34,Elena,43,action,Searched for jobs - success!,0.8
+34,Elena,43,job_change,Found a job as worker!,1.0
+34,Elena,43,mood_swing,Feeling extremely happy!,0.7
+34,Elena,44,mood_swing,Feeling extremely happy!,0.7
+34,Elena,45,mood_swing,Feeling extremely happy!,0.7
+34,Elena,47,mood_swing,Feeling extremely happy!,0.7
+34,Elena,48,mood_swing,Feeling extremely happy!,0.7
+34,Elena,49,action,Searched for jobs - success!,0.8
+34,Elena,49,job_change,Found a job as worker!,1.0
+34,Elena,49,mood_swing,Feeling extremely happy!,0.7
+34,Elena,50,mood_swing,Feeling extremely happy!,0.7
+34,Elena,51,mood_swing,Feeling extremely happy!,0.7
+34,Elena,52,mood_swing,Feeling extremely happy!,0.7
+34,Elena,53,mood_swing,Feeling extremely happy!,0.7
+34,Elena,54,mood_swing,Feeling extremely happy!,0.7
+34,Elena,61,mood_swing,Feeling extremely happy!,0.7
+34,Elena,63,mood_swing,Feeling extremely happy!,0.7
+34,Elena,64,mood_swing,Feeling extremely happy!,0.7
+34,Elena,65,mood_swing,Feeling extremely happy!,0.7
+34,Elena,66,mood_swing,Feeling extremely happy!,0.7
+34,Elena,70,mood_swing,Feeling extremely happy!,0.7
+34,Elena,71,mood_swing,Feeling extremely happy!,0.7
+34,Elena,72,mood_swing,Feeling extremely happy!,0.7
+34,Elena,74,mood_swing,Feeling extremely happy!,0.7
+34,Elena,75,mood_swing,Feeling extremely happy!,0.7
+34,Elena,76,action,Searched for jobs - success!,0.8
+34,Elena,76,job_change,Found a job as worker!,1.0
+34,Elena,76,mood_swing,Feeling extremely happy!,0.7
+34,Elena,77,mood_swing,Feeling extremely happy!,0.7
+34,Elena,78,mood_swing,Feeling extremely happy!,0.7
+34,Elena,79,mood_swing,Feeling extremely happy!,0.7
+34,Elena,80,action,Searched for jobs - success!,0.8
+34,Elena,80,job_change,Found a job as worker!,1.0
+34,Elena,80,mood_swing,Feeling extremely happy!,0.7
+34,Elena,81,mood_swing,Feeling extremely happy!,0.7
+34,Elena,82,mood_swing,Feeling extremely happy!,0.7
+34,Elena,83,action,Searched for jobs - success!,0.8
+34,Elena,83,job_change,Found a job as worker!,1.0
+34,Elena,83,mood_swing,Feeling extremely happy!,0.7
+34,Elena,84,mood_swing,Feeling extremely happy!,0.7
+34,Elena,85,mood_swing,Feeling extremely happy!,0.7
+34,Elena,86,mood_swing,Feeling extremely happy!,0.7
+34,Elena,88,action,Searched for jobs - success!,0.8
+34,Elena,88,job_change,Found a job as worker!,1.0
+34,Elena,88,mood_swing,Feeling extremely happy!,0.7
+34,Elena,89,mood_swing,Feeling extremely happy!,0.7
+34,Elena,90,mood_swing,Feeling extremely happy!,0.7
+34,Elena,91,mood_swing,Feeling extremely happy!,0.7
+34,Elena,92,mood_swing,Feeling extremely happy!,0.7
+34,Elena,93,action,Searched for jobs - success!,0.8
+34,Elena,93,job_change,Found a job as worker!,1.0
+34,Elena,93,mood_swing,Feeling extremely happy!,0.7
+34,Elena,94,mood_swing,Feeling extremely happy!,0.7
+34,Elena,95,mood_swing,Feeling extremely happy!,0.7
+34,Elena,96,mood_swing,Feeling extremely happy!,0.7
+34,Elena,97,mood_swing,Feeling extremely happy!,0.7
+34,Elena,99,mood_swing,Feeling extremely happy!,0.7
+34,Elena,100,action,Searched for jobs - success!,0.8
+34,Elena,100,job_change,Found a job as worker!,1.0
+34,Elena,100,mood_swing,Feeling extremely happy!,0.7
+35,Avery,2,mood_swing,Feeling extremely happy!,0.7
+35,Avery,3,mood_swing,Feeling extremely happy!,0.7
+35,Avery,4,mood_swing,Feeling extremely happy!,0.7
+35,Avery,5,mood_swing,Feeling extremely happy!,0.7
+35,Avery,6,mood_swing,Feeling extremely happy!,0.7
+35,Avery,7,mood_swing,Feeling extremely happy!,0.7
+35,Avery,14,action,Searched for jobs - success!,0.8
+35,Avery,14,job_change,Found a job as worker!,1.0
+35,Avery,18,action,Searched for jobs - success!,0.8
+35,Avery,18,job_change,Found a job as worker!,1.0
+35,Avery,19,mood_swing,Feeling extremely happy!,0.7
+35,Avery,20,mood_swing,Feeling extremely happy!,0.7
+35,Avery,21,mood_swing,Feeling extremely happy!,0.7
+35,Avery,27,mood_swing,Feeling extremely happy!,0.7
+35,Avery,28,mood_swing,Feeling extremely happy!,0.7
+35,Avery,32,action,Searched for jobs - success!,0.8
+35,Avery,32,job_change,Found a job as worker!,1.0
+35,Avery,32,mood_swing,Feeling extremely happy!,0.7
+35,Avery,33,mood_swing,Feeling extremely happy!,0.7
+35,Avery,44,action,Searched for jobs - success!,0.8
+35,Avery,44,job_change,Found a job as worker!,1.0
+35,Avery,45,mood_swing,Feeling extremely happy!,0.7
+35,Avery,46,mood_swing,Feeling extremely happy!,0.7
+35,Avery,47,mood_swing,Feeling extremely happy!,0.7
+35,Avery,49,mood_swing,Feeling extremely happy!,0.7
+35,Avery,50,mood_swing,Feeling extremely happy!,0.7
+35,Avery,51,mood_swing,Feeling extremely happy!,0.7
+35,Avery,53,mood_swing,Feeling extremely happy!,0.7
+35,Avery,54,mood_swing,Feeling extremely happy!,0.7
+35,Avery,55,action,Searched for jobs - success!,0.8
+35,Avery,55,job_change,Found a job as worker!,1.0
+35,Avery,55,mood_swing,Feeling extremely happy!,0.7
+35,Avery,56,mood_swing,Feeling extremely happy!,0.7
+35,Avery,57,mood_swing,Feeling extremely happy!,0.7
+35,Avery,58,mood_swing,Feeling extremely happy!,0.7
+35,Avery,59,mood_swing,Feeling extremely happy!,0.7
+35,Avery,61,mood_swing,Feeling extremely happy!,0.7
+35,Avery,62,mood_swing,Feeling extremely happy!,0.7
+35,Avery,63,mood_swing,Feeling extremely happy!,0.7
+35,Avery,64,mood_swing,Feeling extremely happy!,0.7
+35,Avery,65,mood_swing,Feeling extremely happy!,0.7
+35,Avery,67,mood_swing,Feeling extremely happy!,0.7
+35,Avery,68,mood_swing,Feeling extremely happy!,0.7
+35,Avery,70,mood_swing,Feeling extremely happy!,0.7
+35,Avery,72,action,Searched for jobs - success!,0.8
+35,Avery,72,job_change,Found a job as worker!,1.0
+35,Avery,72,mood_swing,Feeling extremely happy!,0.7
+35,Avery,73,mood_swing,Feeling extremely happy!,0.7
+35,Avery,74,mood_swing,Feeling extremely happy!,0.7
+35,Avery,76,mood_swing,Feeling extremely happy!,0.7
+35,Avery,77,action,Searched for jobs - success!,0.8
+35,Avery,77,job_change,Found a job as worker!,1.0
+35,Avery,77,mood_swing,Feeling extremely happy!,0.7
+35,Avery,78,mood_swing,Feeling extremely happy!,0.7
+35,Avery,81,mood_swing,Feeling extremely happy!,0.7
+35,Avery,82,mood_swing,Feeling extremely happy!,0.7
+35,Avery,83,mood_swing,Feeling extremely happy!,0.7
+35,Avery,84,action,Searched for jobs - success!,0.8
+35,Avery,84,job_change,Found a job as worker!,1.0
+35,Avery,84,mood_swing,Feeling extremely happy!,0.7
+35,Avery,85,mood_swing,Feeling extremely happy!,0.7
+35,Avery,86,mood_swing,Feeling extremely happy!,0.7
+35,Avery,87,mood_swing,Feeling extremely happy!,0.7
+35,Avery,89,action,Searched for jobs - success!,0.8
+35,Avery,89,job_change,Found a job as worker!,1.0
+35,Avery,89,mood_swing,Feeling extremely happy!,0.7
+35,Avery,90,mood_swing,Feeling extremely happy!,0.7
+35,Avery,91,mood_swing,Feeling extremely happy!,0.7
+35,Avery,96,action,Searched for jobs - success!,0.8
+35,Avery,96,job_change,Found a job as worker!,1.0
+35,Avery,100,mood_swing,Feeling extremely happy!,0.7
+36,Blake,5,mood_swing,Feeling extremely happy!,0.7
+36,Blake,7,action,Searched for jobs - success!,0.8
+36,Blake,7,job_change,Found a job as worker!,1.0
+36,Blake,8,mood_swing,Feeling extremely happy!,0.7
+36,Blake,9,mood_swing,Feeling extremely happy!,0.7
+36,Blake,16,mood_swing,Feeling extremely happy!,0.7
+36,Blake,17,mood_swing,Feeling extremely happy!,0.7
+36,Blake,18,action,Searched for jobs - success!,0.8
+36,Blake,18,job_change,Found a job as worker!,1.0
+36,Blake,18,mood_swing,Feeling extremely happy!,0.7
+36,Blake,19,mood_swing,Feeling extremely happy!,0.7
+36,Blake,20,mood_swing,Feeling extremely happy!,0.7
+36,Blake,21,mood_swing,Feeling extremely happy!,0.7
+36,Blake,22,mood_swing,Feeling extremely happy!,0.7
+36,Blake,23,action,Searched for jobs - success!,0.8
+36,Blake,23,job_change,Found a job as worker!,1.0
+36,Blake,23,mood_swing,Feeling extremely happy!,0.7
+36,Blake,24,mood_swing,Feeling extremely happy!,0.7
+36,Blake,25,mood_swing,Feeling extremely happy!,0.7
+36,Blake,26,mood_swing,Feeling extremely happy!,0.7
+36,Blake,27,mood_swing,Feeling extremely happy!,0.7
+36,Blake,29,action,Searched for jobs - success!,0.8
+36,Blake,29,job_change,Found a job as worker!,1.0
+36,Blake,29,mood_swing,Feeling extremely happy!,0.7
+36,Blake,30,mood_swing,Feeling extremely happy!,0.7
+36,Blake,31,mood_swing,Feeling extremely happy!,0.7
+36,Blake,32,mood_swing,Feeling extremely happy!,0.7
+36,Blake,33,mood_swing,Feeling extremely happy!,0.7
+36,Blake,34,mood_swing,Feeling extremely happy!,0.7
+36,Blake,35,mood_swing,Feeling extremely happy!,0.7
+36,Blake,36,mood_swing,Feeling extremely happy!,0.7
+36,Blake,37,mood_swing,Feeling extremely happy!,0.7
+36,Blake,38,action,Searched for jobs - success!,0.8
+36,Blake,38,job_change,Found a job as worker!,1.0
+36,Blake,38,mood_swing,Feeling extremely happy!,0.7
+36,Blake,39,mood_swing,Feeling extremely happy!,0.7
+36,Blake,40,mood_swing,Feeling extremely happy!,0.7
+36,Blake,41,mood_swing,Feeling extremely happy!,0.7
+36,Blake,42,mood_swing,Feeling extremely happy!,0.7
+36,Blake,43,mood_swing,Feeling extremely happy!,0.7
+36,Blake,45,action,Searched for jobs - success!,0.8
+36,Blake,45,job_change,Found a job as worker!,1.0
+36,Blake,45,mood_swing,Feeling extremely happy!,0.7
+36,Blake,46,mood_swing,Feeling extremely happy!,0.7
+36,Blake,47,mood_swing,Feeling extremely happy!,0.7
+36,Blake,48,mood_swing,Feeling extremely happy!,0.7
+36,Blake,49,mood_swing,Feeling extremely happy!,0.7
+36,Blake,50,mood_swing,Feeling extremely happy!,0.7
+36,Blake,51,mood_swing,Feeling extremely happy!,0.7
+36,Blake,52,mood_swing,Feeling extremely happy!,0.7
+36,Blake,53,mood_swing,Feeling extremely happy!,0.7
+36,Blake,54,mood_swing,Feeling extremely happy!,0.7
+36,Blake,58,mood_swing,Feeling extremely happy!,0.7
+36,Blake,59,mood_swing,Feeling extremely happy!,0.7
+36,Blake,60,action,Searched for jobs - success!,0.8
+36,Blake,60,job_change,Found a job as worker!,1.0
+36,Blake,60,mood_swing,Feeling extremely happy!,0.7
+36,Blake,61,mood_swing,Feeling extremely happy!,0.7
+36,Blake,62,mood_swing,Feeling extremely happy!,0.7
+36,Blake,63,mood_swing,Feeling extremely happy!,0.7
+36,Blake,64,mood_swing,Feeling extremely happy!,0.7
+36,Blake,65,mood_swing,Feeling extremely happy!,0.7
+36,Blake,67,mood_swing,Feeling extremely happy!,0.7
+36,Blake,68,action,Searched for jobs - success!,0.8
+36,Blake,68,job_change,Found a job as worker!,1.0
+36,Blake,68,mood_swing,Feeling extremely happy!,0.7
+36,Blake,69,mood_swing,Feeling extremely happy!,0.7
+36,Blake,70,mood_swing,Feeling extremely happy!,0.7
+36,Blake,71,mood_swing,Feeling extremely happy!,0.7
+36,Blake,72,mood_swing,Feeling extremely happy!,0.7
+36,Blake,73,action,Searched for jobs - success!,0.8
+36,Blake,73,job_change,Found a job as worker!,1.0
+36,Blake,73,mood_swing,Feeling extremely happy!,0.7
+36,Blake,74,mood_swing,Feeling extremely happy!,0.7
+36,Blake,75,mood_swing,Feeling extremely happy!,0.7
+36,Blake,76,action,Searched for jobs - success!,0.8
+36,Blake,76,job_change,Found a job as worker!,1.0
+36,Blake,76,mood_swing,Feeling extremely happy!,0.7
+36,Blake,77,mood_swing,Feeling extremely happy!,0.7
+36,Blake,78,mood_swing,Feeling extremely happy!,0.7
+36,Blake,79,mood_swing,Feeling extremely happy!,0.7
+36,Blake,80,action,Searched for jobs - success!,0.8
+36,Blake,80,job_change,Found a job as worker!,1.0
+36,Blake,80,mood_swing,Feeling extremely happy!,0.7
+36,Blake,81,mood_swing,Feeling extremely happy!,0.7
+36,Blake,82,mood_swing,Feeling extremely happy!,0.7
+36,Blake,86,action,Searched for jobs - success!,0.8
+36,Blake,86,job_change,Found a job as worker!,1.0
+36,Blake,89,action,Searched for jobs - success!,0.8
+36,Blake,89,job_change,Found a job as worker!,1.0
+36,Blake,91,mood_swing,Feeling extremely happy!,0.7
+36,Blake,92,mood_swing,Feeling extremely happy!,0.7
+36,Blake,93,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,4,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,5,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,6,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,10,action,Searched for jobs - success!,0.8
+37,Indigo,10,job_change,Found a job as worker!,1.0
+37,Indigo,23,action,Searched for jobs - success!,0.8
+37,Indigo,23,job_change,Found a job as worker!,1.0
+37,Indigo,27,action,Searched for jobs - success!,0.8
+37,Indigo,27,job_change,Found a job as worker!,1.0
+37,Indigo,38,action,Searched for jobs - success!,0.8
+37,Indigo,38,job_change,Found a job as worker!,1.0
+37,Indigo,43,action,Searched for jobs - success!,0.8
+37,Indigo,43,job_change,Found a job as worker!,1.0
+37,Indigo,48,action,Searched for jobs - success!,0.8
+37,Indigo,48,job_change,Found a job as worker!,1.0
+37,Indigo,55,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,56,action,Searched for jobs - success!,0.8
+37,Indigo,56,job_change,Found a job as worker!,1.0
+37,Indigo,56,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,58,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,59,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,60,action,Searched for jobs - success!,0.8
+37,Indigo,60,job_change,Found a job as worker!,1.0
+37,Indigo,60,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,61,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,62,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,63,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,64,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,65,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,66,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,68,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,69,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,70,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,71,action,Searched for jobs - success!,0.8
+37,Indigo,71,job_change,Found a job as worker!,1.0
+37,Indigo,71,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,72,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,73,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,74,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,75,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,79,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,80,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,88,action,Searched for jobs - success!,0.8
+37,Indigo,88,job_change,Found a job as worker!,1.0
+37,Indigo,91,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,92,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,93,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,94,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,96,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,97,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,98,mood_swing,Feeling extremely happy!,0.7
+37,Indigo,100,mood_swing,Feeling extremely happy!,0.7
+38,Emma,5,action,Searched for jobs - success!,0.8
+38,Emma,5,job_change,Found a job as worker!,1.0
+38,Emma,9,action,Searched for jobs - success!,0.8
+38,Emma,9,job_change,Found a job as worker!,1.0
+38,Emma,12,mood_swing,Feeling extremely happy!,0.7
+38,Emma,13,mood_swing,Feeling extremely happy!,0.7
+38,Emma,22,action,Searched for jobs - success!,0.8
+38,Emma,22,job_change,Found a job as worker!,1.0
+38,Emma,26,mood_swing,Feeling extremely happy!,0.7
+38,Emma,31,action,Searched for jobs - success!,0.8
+38,Emma,31,job_change,Found a job as worker!,1.0
+38,Emma,39,action,Searched for jobs - success!,0.8
+38,Emma,39,job_change,Found a job as worker!,1.0
+38,Emma,42,mood_swing,Feeling extremely happy!,0.7
+38,Emma,43,mood_swing,Feeling extremely happy!,0.7
+38,Emma,44,mood_swing,Feeling extremely happy!,0.7
+38,Emma,45,mood_swing,Feeling extremely happy!,0.7
+38,Emma,46,mood_swing,Feeling extremely happy!,0.7
+38,Emma,47,mood_swing,Feeling extremely happy!,0.7
+38,Emma,48,mood_swing,Feeling extremely happy!,0.7
+38,Emma,49,action,Searched for jobs - success!,0.8
+38,Emma,49,job_change,Found a job as worker!,1.0
+38,Emma,49,mood_swing,Feeling extremely happy!,0.7
+38,Emma,50,mood_swing,Feeling extremely happy!,0.7
+38,Emma,52,mood_swing,Feeling extremely happy!,0.7
+38,Emma,53,mood_swing,Feeling extremely happy!,0.7
+38,Emma,54,mood_swing,Feeling extremely happy!,0.7
+38,Emma,55,mood_swing,Feeling extremely happy!,0.7
+38,Emma,59,mood_swing,Feeling extremely happy!,0.7
+38,Emma,60,action,Searched for jobs - success!,0.8
+38,Emma,60,job_change,Found a job as worker!,1.0
+38,Emma,60,mood_swing,Feeling extremely happy!,0.7
+38,Emma,61,mood_swing,Feeling extremely happy!,0.7
+38,Emma,62,mood_swing,Feeling extremely happy!,0.7
+38,Emma,69,action,Searched for jobs - success!,0.8
+38,Emma,69,job_change,Found a job as worker!,1.0
+38,Emma,75,action,Searched for jobs - success!,0.8
+38,Emma,75,job_change,Found a job as worker!,1.0
+38,Emma,76,mood_swing,Feeling extremely happy!,0.7
+38,Emma,77,mood_swing,Feeling extremely happy!,0.7
+38,Emma,78,mood_swing,Feeling extremely happy!,0.7
+38,Emma,79,mood_swing,Feeling extremely happy!,0.7
+38,Emma,80,mood_swing,Feeling extremely happy!,0.7
+38,Emma,82,mood_swing,Feeling extremely happy!,0.7
+38,Emma,83,mood_swing,Feeling extremely happy!,0.7
+38,Emma,84,action,Searched for jobs - success!,0.8
+38,Emma,84,job_change,Found a job as worker!,1.0
+38,Emma,84,mood_swing,Feeling extremely happy!,0.7
+38,Emma,85,mood_swing,Feeling extremely happy!,0.7
+38,Emma,86,mood_swing,Feeling extremely happy!,0.7
+38,Emma,88,action,Searched for jobs - success!,0.8
+38,Emma,88,job_change,Found a job as worker!,1.0
+38,Emma,88,mood_swing,Feeling extremely happy!,0.7
+38,Emma,89,mood_swing,Feeling extremely happy!,0.7
+38,Emma,91,mood_swing,Feeling extremely happy!,0.7
+38,Emma,93,mood_swing,Feeling extremely happy!,0.7
+38,Emma,94,mood_swing,Feeling extremely happy!,0.7
+38,Emma,95,mood_swing,Feeling extremely happy!,0.7
+38,Emma,96,mood_swing,Feeling extremely happy!,0.7
+38,Emma,97,mood_swing,Feeling extremely happy!,0.7
+38,Emma,98,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,2,action,Searched for jobs - success!,0.8
+39,Dakota,2,job_change,Found a job as worker!,1.0
+39,Dakota,4,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,5,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,6,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,7,action,Searched for jobs - success!,0.8
+39,Dakota,7,job_change,Found a job as worker!,1.0
+39,Dakota,7,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,8,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,9,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,13,action,Searched for jobs - success!,0.8
+39,Dakota,13,job_change,Found a job as worker!,1.0
+39,Dakota,14,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,15,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,16,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,17,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,18,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,19,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,22,action,Searched for jobs - success!,0.8
+39,Dakota,22,job_change,Found a job as worker!,1.0
+39,Dakota,26,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,27,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,28,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,30,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,31,action,Searched for jobs - success!,0.8
+39,Dakota,31,job_change,Found a job as worker!,1.0
+39,Dakota,31,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,32,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,33,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,34,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,35,action,Searched for jobs - success!,0.8
+39,Dakota,35,job_change,Found a job as worker!,1.0
+39,Dakota,35,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,36,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,37,action,Searched for jobs - success!,0.8
+39,Dakota,37,job_change,Found a job as worker!,1.0
+39,Dakota,37,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,38,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,39,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,40,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,41,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,42,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,43,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,44,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,45,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,47,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,48,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,50,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,51,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,52,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,54,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,55,action,Searched for jobs - success!,0.8
+39,Dakota,55,job_change,Found a job as worker!,1.0
+39,Dakota,55,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,56,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,57,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,58,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,59,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,60,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,61,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,62,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,63,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,64,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,65,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,66,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,67,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,69,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,70,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,71,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,72,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,73,action,Searched for jobs - success!,0.8
+39,Dakota,73,job_change,Found a job as worker!,1.0
+39,Dakota,73,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,74,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,75,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,76,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,77,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,78,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,79,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,80,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,81,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,82,action,Searched for jobs - success!,0.8
+39,Dakota,82,job_change,Found a job as worker!,1.0
+39,Dakota,82,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,83,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,84,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,85,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,86,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,87,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,88,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,89,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,90,action,Searched for jobs - success!,0.8
+39,Dakota,90,job_change,Found a job as worker!,1.0
+39,Dakota,90,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,91,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,92,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,93,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,94,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,95,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,96,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,99,mood_swing,Feeling extremely happy!,0.7
+39,Dakota,100,mood_swing,Feeling extremely happy!,0.7
+40,Gray,2,action,Searched for jobs - success!,0.8
+40,Gray,2,job_change,Found a job as worker!,1.0
+40,Gray,6,mood_swing,Feeling extremely happy!,0.7
+40,Gray,20,action,Searched for jobs - success!,0.8
+40,Gray,20,job_change,Found a job as worker!,1.0
+40,Gray,25,action,Searched for jobs - success!,0.8
+40,Gray,25,job_change,Found a job as worker!,1.0
+40,Gray,35,action,Searched for jobs - success!,0.8
+40,Gray,35,job_change,Found a job as worker!,1.0
+40,Gray,41,action,Searched for jobs - success!,0.8
+40,Gray,41,job_change,Found a job as worker!,1.0
+40,Gray,51,action,Searched for jobs - success!,0.8
+40,Gray,51,job_change,Found a job as worker!,1.0
+40,Gray,56,mood_swing,Feeling extremely happy!,0.7
+40,Gray,58,action,Searched for jobs - success!,0.8
+40,Gray,58,job_change,Found a job as worker!,1.0
+40,Gray,58,mood_swing,Feeling extremely happy!,0.7
+40,Gray,59,mood_swing,Feeling extremely happy!,0.7
+40,Gray,60,mood_swing,Feeling extremely happy!,0.7
+40,Gray,61,action,Searched for jobs - success!,0.8
+40,Gray,61,job_change,Found a job as worker!,1.0
+40,Gray,61,mood_swing,Feeling extremely happy!,0.7
+40,Gray,62,mood_swing,Feeling extremely happy!,0.7
+40,Gray,63,mood_swing,Feeling extremely happy!,0.7
+40,Gray,64,mood_swing,Feeling extremely happy!,0.7
+40,Gray,65,mood_swing,Feeling extremely happy!,0.7
+40,Gray,67,mood_swing,Feeling extremely happy!,0.7
+40,Gray,68,mood_swing,Feeling extremely happy!,0.7
+40,Gray,69,mood_swing,Feeling extremely happy!,0.7
+40,Gray,70,mood_swing,Feeling extremely happy!,0.7
+40,Gray,74,action,Searched for jobs - success!,0.8
+40,Gray,74,job_change,Found a job as worker!,1.0
+40,Gray,74,mood_swing,Feeling extremely happy!,0.7
+40,Gray,78,mood_swing,Feeling extremely happy!,0.7
+40,Gray,79,mood_swing,Feeling extremely happy!,0.7
+40,Gray,80,mood_swing,Feeling extremely happy!,0.7
+40,Gray,81,mood_swing,Feeling extremely happy!,0.7
+40,Gray,85,mood_swing,Feeling extremely happy!,0.7
+40,Gray,86,mood_swing,Feeling extremely happy!,0.7
+40,Gray,87,mood_swing,Feeling extremely happy!,0.7
+40,Gray,89,mood_swing,Feeling extremely happy!,0.7
+40,Gray,91,action,Searched for jobs - success!,0.8
+40,Gray,91,job_change,Found a job as worker!,1.0
+40,Gray,91,mood_swing,Feeling extremely happy!,0.7
+40,Gray,92,mood_swing,Feeling extremely happy!,0.7
+40,Gray,93,mood_swing,Feeling extremely happy!,0.7
+40,Gray,94,mood_swing,Feeling extremely happy!,0.7
+40,Gray,95,mood_swing,Feeling extremely happy!,0.7
+40,Gray,96,action,Searched for jobs - success!,0.8
+40,Gray,96,job_change,Found a job as worker!,1.0
+40,Gray,96,mood_swing,Feeling extremely happy!,0.7
+40,Gray,97,mood_swing,Feeling extremely happy!,0.7
+40,Gray,98,mood_swing,Feeling extremely happy!,0.7
+40,Gray,99,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,1,action,Searched for jobs - success!,0.8
+41,Morgan,1,job_change,Found a job as worker!,1.0
+41,Morgan,9,action,Searched for jobs - success!,0.8
+41,Morgan,9,job_change,Found a job as worker!,1.0
+41,Morgan,12,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,13,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,16,action,Searched for jobs - success!,0.8
+41,Morgan,16,job_change,Found a job as worker!,1.0
+41,Morgan,29,action,Searched for jobs - success!,0.8
+41,Morgan,29,job_change,Found a job as worker!,1.0
+41,Morgan,44,action,Searched for jobs - success!,0.8
+41,Morgan,44,job_change,Found a job as worker!,1.0
+41,Morgan,55,action,Searched for jobs - success!,0.8
+41,Morgan,55,job_change,Found a job as worker!,1.0
+41,Morgan,76,action,Searched for jobs - success!,0.8
+41,Morgan,76,job_change,Found a job as worker!,1.0
+41,Morgan,84,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,86,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,87,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,88,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,89,action,Searched for jobs - success!,0.8
+41,Morgan,89,job_change,Found a job as worker!,1.0
+41,Morgan,89,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,90,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,91,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,92,action,Searched for jobs - success!,0.8
+41,Morgan,92,job_change,Found a job as worker!,1.0
+41,Morgan,92,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,93,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,94,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,95,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,96,action,Searched for jobs - success!,0.8
+41,Morgan,96,job_change,Found a job as worker!,1.0
+41,Morgan,96,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,97,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,98,mood_swing,Feeling extremely happy!,0.7
+41,Morgan,100,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,3,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,4,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,9,action,Searched for jobs - success!,0.8
+42,Morgan,9,job_change,Found a job as worker!,1.0
+42,Morgan,14,action,Searched for jobs - success!,0.8
+42,Morgan,14,job_change,Found a job as worker!,1.0
+42,Morgan,14,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,15,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,16,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,17,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,18,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,19,action,Searched for jobs - success!,0.8
+42,Morgan,19,job_change,Found a job as worker!,1.0
+42,Morgan,19,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,20,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,21,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,22,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,23,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,24,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,25,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,26,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,27,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,28,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,30,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,31,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,32,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,33,action,Searched for jobs - success!,0.8
+42,Morgan,33,job_change,Found a job as worker!,1.0
+42,Morgan,33,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,34,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,35,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,46,action,Searched for jobs - success!,0.8
+42,Morgan,46,job_change,Found a job as worker!,1.0
+42,Morgan,51,action,Searched for jobs - success!,0.8
+42,Morgan,51,job_change,Found a job as worker!,1.0
+42,Morgan,64,action,Searched for jobs - success!,0.8
+42,Morgan,64,job_change,Found a job as worker!,1.0
+42,Morgan,72,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,73,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,74,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,75,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,76,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,77,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,78,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,80,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,81,action,Searched for jobs - success!,0.8
+42,Morgan,81,job_change,Found a job as worker!,1.0
+42,Morgan,81,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,82,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,83,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,84,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,85,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,86,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,87,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,88,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,90,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,91,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,92,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,93,action,Searched for jobs - success!,0.8
+42,Morgan,93,job_change,Found a job as worker!,1.0
+42,Morgan,93,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,94,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,95,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,96,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,97,mood_swing,Feeling extremely happy!,0.7
+42,Morgan,100,action,Searched for jobs - success!,0.8
+42,Morgan,100,job_change,Found a job as worker!,1.0
+43,Casey,4,action,Searched for jobs - success!,0.8
+43,Casey,4,job_change,Found a job as worker!,1.0
+43,Casey,9,action,Searched for jobs - success!,0.8
+43,Casey,9,job_change,Found a job as worker!,1.0
+43,Casey,21,action,Searched for jobs - success!,0.8
+43,Casey,21,job_change,Found a job as worker!,1.0
+43,Casey,29,action,Searched for jobs - success!,0.8
+43,Casey,29,job_change,Found a job as worker!,1.0
+43,Casey,36,action,Searched for jobs - success!,0.8
+43,Casey,36,job_change,Found a job as worker!,1.0
+43,Casey,62,action,Searched for jobs - success!,0.8
+43,Casey,62,job_change,Found a job as worker!,1.0
+43,Casey,68,action,Searched for jobs - success!,0.8
+43,Casey,68,job_change,Found a job as worker!,1.0
+43,Casey,74,action,Searched for jobs - success!,0.8
+43,Casey,74,job_change,Found a job as worker!,1.0
+43,Casey,81,action,Searched for jobs - success!,0.8
+43,Casey,81,job_change,Found a job as worker!,1.0
+43,Casey,88,action,Searched for jobs - success!,0.8
+43,Casey,88,job_change,Found a job as worker!,1.0
+43,Casey,98,action,Searched for jobs - success!,0.8
+43,Casey,98,job_change,Found a job as worker!,1.0
+44,Winter,4,mood_swing,Feeling extremely happy!,0.7
+44,Winter,5,mood_swing,Feeling extremely happy!,0.7
+44,Winter,7,mood_swing,Feeling extremely happy!,0.7
+44,Winter,9,action,Searched for jobs - success!,0.8
+44,Winter,9,job_change,Found a job as worker!,1.0
+44,Winter,9,mood_swing,Feeling extremely happy!,0.7
+44,Winter,10,mood_swing,Feeling extremely happy!,0.7
+44,Winter,11,mood_swing,Feeling extremely happy!,0.7
+44,Winter,12,action,Searched for jobs - success!,0.8
+44,Winter,12,job_change,Found a job as worker!,1.0
+44,Winter,12,mood_swing,Feeling extremely happy!,0.7
+44,Winter,13,mood_swing,Feeling extremely happy!,0.7
+44,Winter,14,mood_swing,Feeling extremely happy!,0.7
+44,Winter,15,mood_swing,Feeling extremely happy!,0.7
+44,Winter,16,mood_swing,Feeling extremely happy!,0.7
+44,Winter,18,mood_swing,Feeling extremely happy!,0.7
+44,Winter,20,mood_swing,Feeling extremely happy!,0.7
+44,Winter,21,mood_swing,Feeling extremely happy!,0.7
+44,Winter,22,mood_swing,Feeling extremely happy!,0.7
+44,Winter,23,action,Searched for jobs - success!,0.8
+44,Winter,23,job_change,Found a job as worker!,1.0
+44,Winter,23,mood_swing,Feeling extremely happy!,0.7
+44,Winter,24,mood_swing,Feeling extremely happy!,0.7
+44,Winter,25,mood_swing,Feeling extremely happy!,0.7
+44,Winter,26,mood_swing,Feeling extremely happy!,0.7
+44,Winter,27,mood_swing,Feeling extremely happy!,0.7
+44,Winter,31,action,Searched for jobs - success!,0.8
+44,Winter,31,job_change,Found a job as worker!,1.0
+44,Winter,35,mood_swing,Feeling extremely happy!,0.7
+44,Winter,36,mood_swing,Feeling extremely happy!,0.7
+44,Winter,37,mood_swing,Feeling extremely happy!,0.7
+44,Winter,38,mood_swing,Feeling extremely happy!,0.7
+44,Winter,39,mood_swing,Feeling extremely happy!,0.7
+44,Winter,40,mood_swing,Feeling extremely happy!,0.7
+44,Winter,41,mood_swing,Feeling extremely happy!,0.7
+44,Winter,42,mood_swing,Feeling extremely happy!,0.7
+44,Winter,43,mood_swing,Feeling extremely happy!,0.7
+44,Winter,45,mood_swing,Feeling extremely happy!,0.7
+44,Winter,47,mood_swing,Feeling extremely happy!,0.7
+44,Winter,48,action,Searched for jobs - success!,0.8
+44,Winter,48,job_change,Found a job as worker!,1.0
+44,Winter,48,mood_swing,Feeling extremely happy!,0.7
+44,Winter,49,mood_swing,Feeling extremely happy!,0.7
+44,Winter,50,mood_swing,Feeling extremely happy!,0.7
+44,Winter,54,action,Searched for jobs - success!,0.8
+44,Winter,54,job_change,Found a job as worker!,1.0
+44,Winter,54,mood_swing,Feeling extremely happy!,0.7
+44,Winter,55,mood_swing,Feeling extremely happy!,0.7
+44,Winter,58,action,Searched for jobs - success!,0.8
+44,Winter,58,job_change,Found a job as worker!,1.0
+44,Winter,58,mood_swing,Feeling extremely happy!,0.7
+44,Winter,59,mood_swing,Feeling extremely happy!,0.7
+44,Winter,60,mood_swing,Feeling extremely happy!,0.7
+44,Winter,61,mood_swing,Feeling extremely happy!,0.7
+44,Winter,62,mood_swing,Feeling extremely happy!,0.7
+44,Winter,63,mood_swing,Feeling extremely happy!,0.7
+44,Winter,64,mood_swing,Feeling extremely happy!,0.7
+44,Winter,65,mood_swing,Feeling extremely happy!,0.7
+44,Winter,66,mood_swing,Feeling extremely happy!,0.7
+44,Winter,67,mood_swing,Feeling extremely happy!,0.7
+44,Winter,68,mood_swing,Feeling extremely happy!,0.7
+44,Winter,69,mood_swing,Feeling extremely happy!,0.7
+44,Winter,70,mood_swing,Feeling extremely happy!,0.7
+44,Winter,71,mood_swing,Feeling extremely happy!,0.7
+44,Winter,72,mood_swing,Feeling extremely happy!,0.7
+44,Winter,73,mood_swing,Feeling extremely happy!,0.7
+44,Winter,74,mood_swing,Feeling extremely happy!,0.7
+44,Winter,75,mood_swing,Feeling extremely happy!,0.7
+44,Winter,76,mood_swing,Feeling extremely happy!,0.7
+44,Winter,77,mood_swing,Feeling extremely happy!,0.7
+44,Winter,78,mood_swing,Feeling extremely happy!,0.7
+44,Winter,79,mood_swing,Feeling extremely happy!,0.7
+44,Winter,80,action,Searched for jobs - success!,0.8
+44,Winter,80,job_change,Found a job as worker!,1.0
+44,Winter,80,mood_swing,Feeling extremely happy!,0.7
+44,Winter,81,mood_swing,Feeling extremely happy!,0.7
+44,Winter,82,mood_swing,Feeling extremely happy!,0.7
+44,Winter,83,mood_swing,Feeling extremely happy!,0.7
+44,Winter,84,mood_swing,Feeling extremely happy!,0.7
+44,Winter,85,mood_swing,Feeling extremely happy!,0.7
+44,Winter,86,mood_swing,Feeling extremely happy!,0.7
+44,Winter,87,mood_swing,Feeling extremely happy!,0.7
+44,Winter,88,action,Searched for jobs - success!,0.8
+44,Winter,88,job_change,Found a job as worker!,1.0
+44,Winter,88,mood_swing,Feeling extremely happy!,0.7
+44,Winter,89,mood_swing,Feeling extremely happy!,0.7
+44,Winter,90,mood_swing,Feeling extremely happy!,0.7
+44,Winter,91,mood_swing,Feeling extremely happy!,0.7
+44,Winter,92,mood_swing,Feeling extremely happy!,0.7
+44,Winter,93,mood_swing,Feeling extremely happy!,0.7
+44,Winter,94,mood_swing,Feeling extremely happy!,0.7
+44,Winter,95,mood_swing,Feeling extremely happy!,0.7
+44,Winter,96,mood_swing,Feeling extremely happy!,0.7
+44,Winter,98,action,Searched for jobs - success!,0.8
+44,Winter,98,job_change,Found a job as worker!,1.0
+44,Winter,98,mood_swing,Feeling extremely happy!,0.7
+44,Winter,99,mood_swing,Feeling extremely happy!,0.7
+44,Winter,100,mood_swing,Feeling extremely happy!,0.7
+45,Blake,4,mood_swing,Feeling extremely happy!,0.7
+45,Blake,5,action,Searched for jobs - success!,0.8
+45,Blake,5,job_change,Found a job as worker!,1.0
+45,Blake,5,mood_swing,Feeling extremely happy!,0.7
+45,Blake,6,mood_swing,Feeling extremely happy!,0.7
+45,Blake,8,action,Searched for jobs - success!,0.8
+45,Blake,8,job_change,Found a job as worker!,1.0
+45,Blake,8,mood_swing,Feeling extremely happy!,0.7
+45,Blake,14,mood_swing,Feeling extremely happy!,0.7
+45,Blake,18,action,Searched for jobs - success!,0.8
+45,Blake,18,job_change,Found a job as worker!,1.0
+45,Blake,19,mood_swing,Feeling extremely happy!,0.7
+45,Blake,25,action,Searched for jobs - success!,0.8
+45,Blake,25,job_change,Found a job as worker!,1.0
+45,Blake,29,mood_swing,Feeling extremely happy!,0.7
+45,Blake,32,action,Searched for jobs - success!,0.8
+45,Blake,32,job_change,Found a job as worker!,1.0
+45,Blake,35,mood_swing,Feeling extremely happy!,0.7
+45,Blake,44,mood_swing,Feeling extremely happy!,0.7
+45,Blake,45,action,Searched for jobs - success!,0.8
+45,Blake,45,job_change,Found a job as worker!,1.0
+45,Blake,45,mood_swing,Feeling extremely happy!,0.7
+45,Blake,46,mood_swing,Feeling extremely happy!,0.7
+45,Blake,47,mood_swing,Feeling extremely happy!,0.7
+45,Blake,49,action,Searched for jobs - success!,0.8
+45,Blake,49,job_change,Found a job as worker!,1.0
+45,Blake,49,mood_swing,Feeling extremely happy!,0.7
+45,Blake,52,mood_swing,Feeling extremely happy!,0.7
+45,Blake,53,mood_swing,Feeling extremely happy!,0.7
+45,Blake,57,mood_swing,Feeling extremely happy!,0.7
+45,Blake,58,action,Searched for jobs - success!,0.8
+45,Blake,58,job_change,Found a job as worker!,1.0
+45,Blake,58,mood_swing,Feeling extremely happy!,0.7
+45,Blake,59,mood_swing,Feeling extremely happy!,0.7
+45,Blake,60,mood_swing,Feeling extremely happy!,0.7
+45,Blake,61,mood_swing,Feeling extremely happy!,0.7
+45,Blake,62,mood_swing,Feeling extremely happy!,0.7
+45,Blake,63,action,Searched for jobs - success!,0.8
+45,Blake,63,job_change,Found a job as worker!,1.0
+45,Blake,63,mood_swing,Feeling extremely happy!,0.7
+45,Blake,64,mood_swing,Feeling extremely happy!,0.7
+45,Blake,65,mood_swing,Feeling extremely happy!,0.7
+45,Blake,66,mood_swing,Feeling extremely happy!,0.7
+45,Blake,68,mood_swing,Feeling extremely happy!,0.7
+45,Blake,69,mood_swing,Feeling extremely happy!,0.7
+45,Blake,71,mood_swing,Feeling extremely happy!,0.7
+45,Blake,72,action,Searched for jobs - success!,0.8
+45,Blake,72,job_change,Found a job as worker!,1.0
+45,Blake,72,mood_swing,Feeling extremely happy!,0.7
+45,Blake,73,mood_swing,Feeling extremely happy!,0.7
+45,Blake,75,mood_swing,Feeling extremely happy!,0.7
+45,Blake,76,mood_swing,Feeling extremely happy!,0.7
+45,Blake,79,mood_swing,Feeling extremely happy!,0.7
+45,Blake,80,mood_swing,Feeling extremely happy!,0.7
+45,Blake,81,mood_swing,Feeling extremely happy!,0.7
+45,Blake,82,mood_swing,Feeling extremely happy!,0.7
+45,Blake,83,mood_swing,Feeling extremely happy!,0.7
+45,Blake,84,mood_swing,Feeling extremely happy!,0.7
+45,Blake,85,action,Searched for jobs - success!,0.8
+45,Blake,85,job_change,Found a job as worker!,1.0
+45,Blake,85,mood_swing,Feeling extremely happy!,0.7
+45,Blake,86,mood_swing,Feeling extremely happy!,0.7
+45,Blake,87,mood_swing,Feeling extremely happy!,0.7
+45,Blake,90,action,Searched for jobs - success!,0.8
+45,Blake,90,job_change,Found a job as worker!,1.0
+45,Blake,90,mood_swing,Feeling extremely happy!,0.7
+45,Blake,91,mood_swing,Feeling extremely happy!,0.7
+45,Blake,92,mood_swing,Feeling extremely happy!,0.7
+45,Blake,93,mood_swing,Feeling extremely happy!,0.7
+45,Blake,94,mood_swing,Feeling extremely happy!,0.7
+45,Blake,95,mood_swing,Feeling extremely happy!,0.7
+45,Blake,97,mood_swing,Feeling extremely happy!,0.7
+45,Blake,98,mood_swing,Feeling extremely happy!,0.7
+45,Blake,100,mood_swing,Feeling extremely happy!,0.7
+46,Leo,2,action,Searched for jobs - success!,0.8
+46,Leo,2,job_change,Found a job as worker!,1.0
+46,Leo,4,mood_swing,Feeling extremely happy!,0.7
+46,Leo,5,mood_swing,Feeling extremely happy!,0.7
+46,Leo,7,mood_swing,Feeling extremely happy!,0.7
+46,Leo,8,action,Searched for jobs - success!,0.8
+46,Leo,8,job_change,Found a job as worker!,1.0
+46,Leo,8,mood_swing,Feeling extremely happy!,0.7
+46,Leo,9,mood_swing,Feeling extremely happy!,0.7
+46,Leo,10,mood_swing,Feeling extremely happy!,0.7
+46,Leo,11,mood_swing,Feeling extremely happy!,0.7
+46,Leo,12,mood_swing,Feeling extremely happy!,0.7
+46,Leo,13,mood_swing,Feeling extremely happy!,0.7
+46,Leo,15,mood_swing,Feeling extremely happy!,0.7
+46,Leo,16,action,Searched for jobs - success!,0.8
+46,Leo,16,job_change,Found a job as worker!,1.0
+46,Leo,16,mood_swing,Feeling extremely happy!,0.7
+46,Leo,17,mood_swing,Feeling extremely happy!,0.7
+46,Leo,18,mood_swing,Feeling extremely happy!,0.7
+46,Leo,19,mood_swing,Feeling extremely happy!,0.7
+46,Leo,20,mood_swing,Feeling extremely happy!,0.7
+46,Leo,21,mood_swing,Feeling extremely happy!,0.7
+46,Leo,22,mood_swing,Feeling extremely happy!,0.7
+46,Leo,24,mood_swing,Feeling extremely happy!,0.7
+46,Leo,27,action,Searched for jobs - success!,0.8
+46,Leo,27,job_change,Found a job as worker!,1.0
+46,Leo,30,mood_swing,Feeling extremely happy!,0.7
+46,Leo,40,action,Searched for jobs - success!,0.8
+46,Leo,40,job_change,Found a job as worker!,1.0
+46,Leo,46,mood_swing,Feeling extremely happy!,0.7
+46,Leo,47,mood_swing,Feeling extremely happy!,0.7
+46,Leo,48,mood_swing,Feeling extremely happy!,0.7
+46,Leo,49,mood_swing,Feeling extremely happy!,0.7
+46,Leo,50,mood_swing,Feeling extremely happy!,0.7
+46,Leo,51,mood_swing,Feeling extremely happy!,0.7
+46,Leo,53,action,Searched for jobs - success!,0.8
+46,Leo,53,job_change,Found a job as worker!,1.0
+46,Leo,53,mood_swing,Feeling extremely happy!,0.7
+46,Leo,55,mood_swing,Feeling extremely happy!,0.7
+46,Leo,56,mood_swing,Feeling extremely happy!,0.7
+46,Leo,58,mood_swing,Feeling extremely happy!,0.7
+46,Leo,59,mood_swing,Feeling extremely happy!,0.7
+46,Leo,60,mood_swing,Feeling extremely happy!,0.7
+46,Leo,64,mood_swing,Feeling extremely happy!,0.7
+46,Leo,66,mood_swing,Feeling extremely happy!,0.7
+46,Leo,67,mood_swing,Feeling extremely happy!,0.7
+46,Leo,68,mood_swing,Feeling extremely happy!,0.7
+46,Leo,70,mood_swing,Feeling extremely happy!,0.7
+46,Leo,72,action,Searched for jobs - success!,0.8
+46,Leo,72,job_change,Found a job as worker!,1.0
+46,Leo,72,mood_swing,Feeling extremely happy!,0.7
+46,Leo,73,mood_swing,Feeling extremely happy!,0.7
+46,Leo,74,mood_swing,Feeling extremely happy!,0.7
+46,Leo,75,mood_swing,Feeling extremely happy!,0.7
+46,Leo,77,mood_swing,Feeling extremely happy!,0.7
+46,Leo,78,action,Searched for jobs - success!,0.8
+46,Leo,78,job_change,Found a job as worker!,1.0
+46,Leo,78,mood_swing,Feeling extremely happy!,0.7
+46,Leo,79,mood_swing,Feeling extremely happy!,0.7
+46,Leo,80,mood_swing,Feeling extremely happy!,0.7
+46,Leo,81,mood_swing,Feeling extremely happy!,0.7
+46,Leo,82,mood_swing,Feeling extremely happy!,0.7
+46,Leo,83,action,Searched for jobs - success!,0.8
+46,Leo,83,job_change,Found a job as worker!,1.0
+46,Leo,83,mood_swing,Feeling extremely happy!,0.7
+46,Leo,84,mood_swing,Feeling extremely happy!,0.7
+46,Leo,85,mood_swing,Feeling extremely happy!,0.7
+46,Leo,86,mood_swing,Feeling extremely happy!,0.7
+46,Leo,87,mood_swing,Feeling extremely happy!,0.7
+46,Leo,90,action,Searched for jobs - success!,0.8
+46,Leo,90,job_change,Found a job as worker!,1.0
+46,Leo,98,mood_swing,Feeling extremely happy!,0.7
+46,Leo,99,mood_swing,Feeling extremely happy!,0.7
+46,Leo,100,mood_swing,Feeling extremely happy!,0.7
+47,Nico,1,action,Searched for jobs - success!,0.8
+47,Nico,1,job_change,Found a job as worker!,1.0
+47,Nico,8,action,Searched for jobs - success!,0.8
+47,Nico,8,job_change,Found a job as worker!,1.0
+47,Nico,8,mood_swing,Feeling extremely happy!,0.7
+47,Nico,9,mood_swing,Feeling extremely happy!,0.7
+47,Nico,10,mood_swing,Feeling extremely happy!,0.7
+47,Nico,11,mood_swing,Feeling extremely happy!,0.7
+47,Nico,12,mood_swing,Feeling extremely happy!,0.7
+47,Nico,13,mood_swing,Feeling extremely happy!,0.7
+47,Nico,14,mood_swing,Feeling extremely happy!,0.7
+47,Nico,15,mood_swing,Feeling extremely happy!,0.7
+47,Nico,16,mood_swing,Feeling extremely happy!,0.7
+47,Nico,17,mood_swing,Feeling extremely happy!,0.7
+47,Nico,18,action,Searched for jobs - success!,0.8
+47,Nico,18,job_change,Found a job as worker!,1.0
+47,Nico,18,mood_swing,Feeling extremely happy!,0.7
+47,Nico,19,mood_swing,Feeling extremely happy!,0.7
+47,Nico,20,mood_swing,Feeling extremely happy!,0.7
+47,Nico,21,mood_swing,Feeling extremely happy!,0.7
+47,Nico,22,mood_swing,Feeling extremely happy!,0.7
+47,Nico,23,mood_swing,Feeling extremely happy!,0.7
+47,Nico,24,mood_swing,Feeling extremely happy!,0.7
+47,Nico,25,mood_swing,Feeling extremely happy!,0.7
+47,Nico,27,action,Searched for jobs - success!,0.8
+47,Nico,27,job_change,Found a job as worker!,1.0
+47,Nico,27,mood_swing,Feeling extremely happy!,0.7
+47,Nico,28,mood_swing,Feeling extremely happy!,0.7
+47,Nico,30,mood_swing,Feeling extremely happy!,0.7
+47,Nico,32,mood_swing,Feeling extremely happy!,0.7
+47,Nico,39,action,Searched for jobs - success!,0.8
+47,Nico,39,job_change,Found a job as worker!,1.0
+47,Nico,39,mood_swing,Feeling extremely happy!,0.7
+47,Nico,40,mood_swing,Feeling extremely happy!,0.7
+47,Nico,42,action,Searched for jobs - success!,0.8
+47,Nico,42,job_change,Found a job as worker!,1.0
+47,Nico,43,mood_swing,Feeling extremely happy!,0.7
+47,Nico,44,mood_swing,Feeling extremely happy!,0.7
+47,Nico,45,mood_swing,Feeling extremely happy!,0.7
+47,Nico,47,mood_swing,Feeling extremely happy!,0.7
+47,Nico,51,action,Searched for jobs - success!,0.8
+47,Nico,51,job_change,Found a job as worker!,1.0
+47,Nico,52,mood_swing,Feeling extremely happy!,0.7
+47,Nico,53,mood_swing,Feeling extremely happy!,0.7
+47,Nico,56,mood_swing,Feeling extremely happy!,0.7
+47,Nico,58,mood_swing,Feeling extremely happy!,0.7
+47,Nico,59,mood_swing,Feeling extremely happy!,0.7
+47,Nico,60,mood_swing,Feeling extremely happy!,0.7
+47,Nico,61,mood_swing,Feeling extremely happy!,0.7
+47,Nico,62,action,Searched for jobs - success!,0.8
+47,Nico,62,job_change,Found a job as worker!,1.0
+47,Nico,62,mood_swing,Feeling extremely happy!,0.7
+47,Nico,63,mood_swing,Feeling extremely happy!,0.7
+47,Nico,64,mood_swing,Feeling extremely happy!,0.7
+47,Nico,65,action,Searched for jobs - success!,0.8
+47,Nico,65,job_change,Found a job as worker!,1.0
+47,Nico,65,mood_swing,Feeling extremely happy!,0.7
+47,Nico,66,mood_swing,Feeling extremely happy!,0.7
+47,Nico,67,mood_swing,Feeling extremely happy!,0.7
+47,Nico,68,mood_swing,Feeling extremely happy!,0.7
+47,Nico,69,mood_swing,Feeling extremely happy!,0.7
+47,Nico,71,action,Searched for jobs - success!,0.8
+47,Nico,71,job_change,Found a job as worker!,1.0
+47,Nico,71,mood_swing,Feeling extremely happy!,0.7
+47,Nico,72,mood_swing,Feeling extremely happy!,0.7
+47,Nico,73,mood_swing,Feeling extremely happy!,0.7
+47,Nico,74,mood_swing,Feeling extremely happy!,0.7
+47,Nico,75,mood_swing,Feeling extremely happy!,0.7
+47,Nico,76,action,Searched for jobs - success!,0.8
+47,Nico,76,job_change,Found a job as worker!,1.0
+47,Nico,76,mood_swing,Feeling extremely happy!,0.7
+47,Nico,77,mood_swing,Feeling extremely happy!,0.7
+47,Nico,78,mood_swing,Feeling extremely happy!,0.7
+47,Nico,79,mood_swing,Feeling extremely happy!,0.7
+47,Nico,81,mood_swing,Feeling extremely happy!,0.7
+47,Nico,82,mood_swing,Feeling extremely happy!,0.7
+47,Nico,83,action,Searched for jobs - success!,0.8
+47,Nico,83,job_change,Found a job as worker!,1.0
+47,Nico,83,mood_swing,Feeling extremely happy!,0.7
+47,Nico,84,mood_swing,Feeling extremely happy!,0.7
+47,Nico,85,mood_swing,Feeling extremely happy!,0.7
+47,Nico,88,mood_swing,Feeling extremely happy!,0.7
+47,Nico,89,mood_swing,Feeling extremely happy!,0.7
+47,Nico,90,mood_swing,Feeling extremely happy!,0.7
+47,Nico,91,action,Searched for jobs - success!,0.8
+47,Nico,91,job_change,Found a job as worker!,1.0
+47,Nico,91,mood_swing,Feeling extremely happy!,0.7
+47,Nico,92,mood_swing,Feeling extremely happy!,0.7
+47,Nico,93,mood_swing,Feeling extremely happy!,0.7
+47,Nico,94,mood_swing,Feeling extremely happy!,0.7
+47,Nico,95,mood_swing,Feeling extremely happy!,0.7
+47,Nico,96,mood_swing,Feeling extremely happy!,0.7
+47,Nico,98,mood_swing,Feeling extremely happy!,0.7
+47,Nico,99,action,Searched for jobs - success!,0.8
+47,Nico,99,job_change,Found a job as worker!,1.0
+47,Nico,99,mood_swing,Feeling extremely happy!,0.7
+47,Nico,100,mood_swing,Feeling extremely happy!,0.7
+48,William,4,mood_swing,Feeling extremely happy!,0.7
+48,William,5,action,Searched for jobs - success!,0.8
+48,William,5,job_change,Found a job as worker!,1.0
+48,William,5,mood_swing,Feeling extremely happy!,0.7
+48,William,6,mood_swing,Feeling extremely happy!,0.7
+48,William,7,mood_swing,Feeling extremely happy!,0.7
+48,William,11,mood_swing,Feeling extremely happy!,0.7
+48,William,13,mood_swing,Feeling extremely happy!,0.7
+48,William,15,action,Searched for jobs - success!,0.8
+48,William,15,job_change,Found a job as worker!,1.0
+48,William,17,mood_swing,Feeling extremely happy!,0.7
+48,William,19,mood_swing,Feeling extremely happy!,0.7
+48,William,22,mood_swing,Feeling extremely happy!,0.7
+48,William,23,mood_swing,Feeling extremely happy!,0.7
+48,William,25,mood_swing,Feeling extremely happy!,0.7
+48,William,26,mood_swing,Feeling extremely happy!,0.7
+48,William,30,mood_swing,Feeling extremely happy!,0.7
+48,William,32,mood_swing,Feeling extremely happy!,0.7
+48,William,33,mood_swing,Feeling extremely happy!,0.7
+48,William,42,action,Searched for jobs - success!,0.8
+48,William,42,job_change,Found a job as worker!,1.0
+48,William,49,action,Searched for jobs - success!,0.8
+48,William,49,job_change,Found a job as worker!,1.0
+48,William,55,action,Searched for jobs - success!,0.8
+48,William,55,job_change,Found a job as worker!,1.0
+48,William,65,action,Searched for jobs - success!,0.8
+48,William,65,job_change,Found a job as worker!,1.0
+48,William,80,action,Searched for jobs - success!,0.8
+48,William,80,job_change,Found a job as worker!,1.0
+48,William,80,mood_swing,Feeling extremely happy!,0.7
+48,William,84,mood_swing,Feeling extremely happy!,0.7
+48,William,86,mood_swing,Feeling extremely happy!,0.7
+48,William,87,action,Searched for jobs - success!,0.8
+48,William,87,job_change,Found a job as worker!,1.0
+48,William,87,mood_swing,Feeling extremely happy!,0.7
+48,William,88,mood_swing,Feeling extremely happy!,0.7
+48,William,89,mood_swing,Feeling extremely happy!,0.7
+48,William,90,mood_swing,Feeling extremely happy!,0.7
+48,William,91,mood_swing,Feeling extremely happy!,0.7
+48,William,92,mood_swing,Feeling extremely happy!,0.7
+48,William,94,action,Searched for jobs - success!,0.8
+48,William,94,job_change,Found a job as worker!,1.0
+48,William,94,mood_swing,Feeling extremely happy!,0.7
+48,William,95,mood_swing,Feeling extremely happy!,0.7
+48,William,96,mood_swing,Feeling extremely happy!,0.7
+48,William,97,mood_swing,Feeling extremely happy!,0.7
+48,William,98,mood_swing,Feeling extremely happy!,0.7
+48,William,99,action,Searched for jobs - success!,0.8
+48,William,99,job_change,Found a job as worker!,1.0
+48,William,99,mood_swing,Feeling extremely happy!,0.7
+49,David,1,action,Searched for jobs - success!,0.8
+49,David,1,job_change,Found a job as worker!,1.0
+49,David,4,action,Searched for jobs - success!,0.8
+49,David,4,job_change,Found a job as worker!,1.0
+49,David,8,action,Searched for jobs - success!,0.8
+49,David,8,job_change,Found a job as worker!,1.0
+49,David,9,mood_swing,Feeling extremely happy!,0.7
+49,David,10,mood_swing,Feeling extremely happy!,0.7
+49,David,11,mood_swing,Feeling extremely happy!,0.7
+49,David,12,mood_swing,Feeling extremely happy!,0.7
+49,David,14,mood_swing,Feeling extremely happy!,0.7
+49,David,16,mood_swing,Feeling extremely happy!,0.7
+49,David,26,action,Searched for jobs - success!,0.8
+49,David,26,job_change,Found a job as worker!,1.0
+49,David,44,action,Searched for jobs - success!,0.8
+49,David,44,job_change,Found a job as worker!,1.0
+49,David,46,mood_swing,Feeling extremely happy!,0.7
+49,David,48,mood_swing,Feeling extremely happy!,0.7
+49,David,49,mood_swing,Feeling extremely happy!,0.7
+49,David,50,mood_swing,Feeling extremely happy!,0.7
+49,David,51,mood_swing,Feeling extremely happy!,0.7
+49,David,55,mood_swing,Feeling extremely happy!,0.7
+49,David,80,action,Searched for jobs - success!,0.8
+49,David,80,job_change,Found a job as worker!,1.0
+49,David,86,action,Searched for jobs - success!,0.8
+49,David,86,job_change,Found a job as worker!,1.0
+49,David,94,mood_swing,Feeling extremely happy!,0.7
+49,David,96,mood_swing,Feeling extremely happy!,0.7
+49,David,98,mood_swing,Feeling extremely happy!,0.7
+49,David,99,mood_swing,Feeling extremely happy!,0.7
+49,David,100,mood_swing,Feeling extremely happy!,0.7

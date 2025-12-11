@@ -1,0 +1,73 @@
+agent_id,agent_name,day,event_type,description,emotional_weight
+0,Mia,11,action,Searched for jobs - success!,0.8
+0,Mia,11,job_change,Found a job as worker!,1.0
+1,Jules,3,action,Searched for jobs - success!,0.8
+1,Jules,3,job_change,Found a job as worker!,1.0
+1,Jules,9,action,Searched for jobs - success!,0.8
+1,Jules,9,job_change,Found a job as worker!,1.0
+1,Jules,9,mood_swing,Feeling extremely happy!,0.7
+1,Jules,10,mood_swing,Feeling extremely happy!,0.7
+1,Jules,11,mood_swing,Feeling extremely happy!,0.7
+1,Jules,12,mood_swing,Feeling extremely happy!,0.7
+1,Jules,13,mood_swing,Feeling extremely happy!,0.7
+1,Jules,14,mood_swing,Feeling extremely happy!,0.7
+2,Blake,4,mood_swing,Feeling extremely happy!,0.7
+2,Blake,7,action,Searched for jobs - success!,0.8
+2,Blake,7,job_change,Found a job as worker!,1.0
+2,Blake,10,mood_swing,Feeling extremely happy!,0.7
+3,Dakota,7,action,Searched for jobs - success!,0.8
+3,Dakota,7,job_change,Found a job as worker!,1.0
+3,Dakota,15,mood_swing,Feeling extremely happy!,0.7
+4,Ava,3,action,Searched for jobs - success!,0.8
+4,Ava,3,job_change,Found a job as worker!,1.0
+4,Ava,8,action,Searched for jobs - success!,0.8
+4,Ava,8,job_change,Found a job as worker!,1.0
+4,Ava,14,action,Searched for jobs - success!,0.8
+4,Ava,14,job_change,Found a job as worker!,1.0
+5,Sophie,2,action,Searched for jobs - success!,0.8
+5,Sophie,2,job_change,Found a job as worker!,1.0
+5,Sophie,7,action,Searched for jobs - success!,0.8
+5,Sophie,7,job_change,Found a job as worker!,1.0
+5,Sophie,10,mood_swing,Feeling extremely happy!,0.7
+5,Sophie,11,mood_swing,Feeling extremely happy!,0.7
+5,Sophie,12,mood_swing,Feeling extremely happy!,0.7
+5,Sophie,14,mood_swing,Feeling extremely happy!,0.7
+5,Sophie,15,mood_swing,Feeling extremely happy!,0.7
+6,Max,2,action,Searched for jobs - success!,0.8
+6,Max,2,job_change,Found a job as worker!,1.0
+6,Max,9,mood_swing,Feeling extremely happy!,0.7
+6,Max,10,mood_swing,Feeling extremely happy!,0.7
+6,Max,11,mood_swing,Feeling extremely happy!,0.7
+6,Max,13,mood_swing,Feeling extremely happy!,0.7
+6,Max,14,mood_swing,Feeling extremely happy!,0.7
+6,Max,15,mood_swing,Feeling extremely happy!,0.7
+7,Ava,2,action,Searched for jobs - success!,0.8
+7,Ava,2,job_change,Found a job as worker!,1.0
+7,Ava,14,action,Searched for jobs - success!,0.8
+7,Ava,14,job_change,Found a job as worker!,1.0
+8,Taylor,5,action,Searched for jobs - success!,0.8
+8,Taylor,5,job_change,Found a job as worker!,1.0
+8,Taylor,6,mood_swing,Feeling extremely happy!,0.7
+8,Taylor,9,mood_swing,Feeling extremely happy!,0.7
+8,Taylor,11,action,Searched for jobs - success!,0.8
+8,Taylor,11,job_change,Found a job as worker!,1.0
+8,Taylor,12,mood_swing,Feeling extremely happy!,0.7
+8,Taylor,14,mood_swing,Feeling extremely happy!,0.7
+9,Cameron,3,action,Searched for jobs - success!,0.8
+9,Cameron,3,job_change,Found a job as worker!,1.0
+9,Cameron,4,mood_swing,Feeling extremely happy!,0.7
+9,Cameron,5,mood_swing,Feeling extremely happy!,0.7
+9,Cameron,6,mood_swing,Feeling extremely happy!,0.7
+9,Cameron,7,mood_swing,Feeling extremely happy!,0.7
+9,Cameron,8,mood_swing,Feeling extremely happy!,0.7
+9,Cameron,9,mood_swing,Feeling extremely happy!,0.7
+9,Cameron,10,mood_swing,Feeling extremely happy!,0.7
+9,Cameron,11,action,Searched for jobs - success!,0.8
+9,Cameron,11,job_change,Found a job as worker!,1.0
+9,Cameron,11,mood_swing,Feeling extremely happy!,0.7
+9,Cameron,12,mood_swing,Feeling extremely happy!,0.7
+9,Cameron,13,mood_swing,Feeling extremely happy!,0.7
+9,Cameron,14,action,Searched for jobs - success!,0.8
+9,Cameron,14,job_change,Found a job as worker!,1.0
+9,Cameron,14,mood_swing,Feeling extremely happy!,0.7
+9,Cameron,15,mood_swing,Feeling extremely happy!,0.7
